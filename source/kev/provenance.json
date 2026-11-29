@@ -11,7 +11,7 @@
   "parsed_unique_records": 1808,
   "raw_record_count": 1808,
   "requested_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "retrieved_at": "2026-11-28T16:34:09Z",
+  "retrieved_at": "2026-11-29T16:40:39Z",
   "schema_version": "1.0.0",
   "source": "cisa-kev",
   "status_code": 200,
