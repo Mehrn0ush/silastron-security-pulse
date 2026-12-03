@@ -7,7 +7,7 @@
   },
   "binding": {
     "collector_commit_sha": "4e71d06091edffc6acd37f23861ecb49cfa74f14",
-    "source_state_revision": "2026.11.30:2026-12-02T04:59:03.601Z:6d33d0b0c8c4a1a64cc9fd20b9a01020e0faa99d9f492cda3e0087a092e37373"
+    "source_state_revision": "2026.11.30:2026-12-03T09:34:43.153Z:6d33d0b0c8c4a1a64cc9fd20b9a01020e0faa99d9f492cda3e0087a092e37373"
   },
   "changes": {
     "changed_cve_information": [
@@ -60,11 +60,14 @@
       "CVE-2019-11539",
       "CVE-2019-1652",
       "CVE-2019-18187",
+      "CVE-2019-2215",
       "CVE-2019-3568",
       "CVE-2019-3929",
       "CVE-2019-4716",
       "CVE-2019-7609",
       "CVE-2019-8394",
+      "CVE-2020-0041",
+      "CVE-2020-0069",
       "CVE-2020-0618",
       "CVE-2020-0878",
       "CVE-2020-10148",
@@ -81,6 +84,7 @@
       "CVE-2020-1464",
       "CVE-2020-1472",
       "CVE-2020-1631",
+      "CVE-2020-16846",
       "CVE-2020-17087",
       "CVE-2020-17144",
       "CVE-2020-17519",
@@ -135,7 +139,6 @@
       "CVE-2021-27059",
       "CVE-2021-27065",
       "CVE-2021-27085",
-      "CVE-2021-27137",
       "CVE-2021-27860",
       "CVE-2021-27876",
       "CVE-2021-27877",
@@ -143,15 +146,15 @@
       "CVE-2021-28310",
       "CVE-2021-28799",
       "CVE-2021-30116",
-      "CVE-2021-30533",
       "CVE-2021-30663",
-      "CVE-2021-30869",
       "CVE-2021-30952",
+      "CVE-2021-31010",
       "CVE-2021-31166",
       "CVE-2021-31196",
       "CVE-2021-31199",
       "CVE-2021-31201",
       "CVE-2021-31207",
+      "CVE-2021-3129",
       "CVE-2021-31955",
       "CVE-2021-31956",
       "CVE-2021-31979",
@@ -168,27 +171,12 @@
       "CVE-2021-3493",
       "CVE-2021-35211",
       "CVE-2021-35247",
-      "CVE-2021-35394",
-      "CVE-2021-35395",
-      "CVE-2021-35464",
-      "CVE-2021-35587",
       "CVE-2021-3560",
-      "CVE-2021-36260",
-      "CVE-2021-36380",
-      "CVE-2021-36741",
-      "CVE-2021-36742",
       "CVE-2021-36934",
       "CVE-2021-36942",
       "CVE-2021-36948",
       "CVE-2021-36955",
-      "CVE-2021-37415",
-      "CVE-2021-37973",
-      "CVE-2021-37975",
-      "CVE-2021-37976",
-      "CVE-2021-38000",
-      "CVE-2021-38003",
       "CVE-2021-38163",
-      "CVE-2021-38406",
       "CVE-2021-38645",
       "CVE-2021-38646",
       "CVE-2021-38647",
@@ -196,58 +184,33 @@
       "CVE-2021-38649",
       "CVE-2021-39144",
       "CVE-2021-39226",
-      "CVE-2021-39793",
       "CVE-2021-39935",
       "CVE-2021-4034",
-      "CVE-2021-40407",
-      "CVE-2021-40438",
       "CVE-2021-40444",
       "CVE-2021-40449",
       "CVE-2021-40450",
-      "CVE-2021-40539",
-      "CVE-2021-40655",
-      "CVE-2021-40870",
-      "CVE-2021-4102",
-      "CVE-2021-41277",
       "CVE-2021-41357",
       "CVE-2021-41379",
       "CVE-2021-41773",
-      "CVE-2021-42013",
-      "CVE-2021-42237",
-      "CVE-2021-42258",
       "CVE-2021-42278",
       "CVE-2021-42287",
       "CVE-2021-42292",
       "CVE-2021-42321",
       "CVE-2021-43226",
-      "CVE-2021-43798",
       "CVE-2021-43890",
-      "CVE-2021-44077",
+      "CVE-2021-44026",
       "CVE-2021-44168",
-      "CVE-2021-44207",
       "CVE-2021-44228",
-      "CVE-2021-44515",
-      "CVE-2021-44529",
-      "CVE-2021-45382",
-      "CVE-2022-0028",
+      "CVE-2021-45046",
       "CVE-2022-0185",
       "CVE-2022-0492",
-      "CVE-2022-0543",
-      "CVE-2022-0609",
-      "CVE-2022-0847",
-      "CVE-2022-0995",
-      "CVE-2022-1096",
-      "CVE-2022-1364",
-      "CVE-2022-1388",
+      "CVE-2022-1040",
       "CVE-2022-20699",
       "CVE-2022-20700",
       "CVE-2022-20701",
       "CVE-2022-20703",
       "CVE-2022-20708",
       "CVE-2022-20775",
-      "CVE-2022-20821",
-      "CVE-2022-21445",
-      "CVE-2022-21587",
       "CVE-2022-21882",
       "CVE-2022-21919",
       "CVE-2022-21971",
@@ -256,29 +219,81 @@
       "CVE-2022-22071",
       "CVE-2022-22265",
       "CVE-2022-22536",
-      "CVE-2022-22620",
-      "CVE-2022-22674",
+      "CVE-2022-22587",
+      "CVE-2022-22675",
+      "CVE-2022-22706",
       "CVE-2022-22718",
+      "CVE-2022-2294",
       "CVE-2022-22947",
+      "CVE-2022-22948",
+      "CVE-2022-22954",
+      "CVE-2022-22960",
       "CVE-2022-22963",
+      "CVE-2022-22965",
       "CVE-2022-23131",
       "CVE-2022-23134",
+      "CVE-2022-23176",
+      "CVE-2022-23227",
       "CVE-2022-23748",
+      "CVE-2022-24086",
+      "CVE-2022-24112",
       "CVE-2022-24521",
+      "CVE-2022-24682",
+      "CVE-2022-24706",
+      "CVE-2022-24816",
       "CVE-2022-24990",
       "CVE-2022-2586",
+      "CVE-2022-26134",
+      "CVE-2022-26138",
+      "CVE-2022-26143",
+      "CVE-2022-26258",
+      "CVE-2022-26318",
+      "CVE-2022-26352",
+      "CVE-2022-26485",
+      "CVE-2022-26486",
+      "CVE-2022-26500",
+      "CVE-2022-26501",
+      "CVE-2022-26871",
       "CVE-2022-26904",
       "CVE-2022-26923",
       "CVE-2022-26925",
+      "CVE-2022-27518",
       "CVE-2022-27593",
       "CVE-2022-27924",
+      "CVE-2022-27925",
+      "CVE-2022-27926",
+      "CVE-2022-2856",
+      "CVE-2022-28810",
+      "CVE-2022-29303",
       "CVE-2022-29464",
+      "CVE-2022-29499",
       "CVE-2022-30190",
       "CVE-2022-30333",
+      "CVE-2022-3038",
+      "CVE-2022-30525",
+      "CVE-2022-3075",
+      "CVE-2022-31199",
+      "CVE-2022-3236",
+      "CVE-2022-32893",
+      "CVE-2022-32894",
+      "CVE-2022-32917",
+      "CVE-2022-33891",
       "CVE-2022-34713",
+      "CVE-2022-35405",
+      "CVE-2022-35914",
+      "CVE-2022-36537",
+      "CVE-2022-36804",
+      "CVE-2022-37042",
+      "CVE-2022-37055",
+      "CVE-2022-3723",
       "CVE-2022-37969",
       "CVE-2022-38028",
+      "CVE-2022-38181",
+      "CVE-2022-39197",
+      "CVE-2022-40139",
       "CVE-2022-40684",
+      "CVE-2022-40765",
+      "CVE-2022-40799",
       "CVE-2022-41033",
       "CVE-2022-41040",
       "CVE-2022-41049",
@@ -288,7 +303,10 @@
       "CVE-2022-41091",
       "CVE-2022-41125",
       "CVE-2022-41128",
+      "CVE-2022-41223",
       "CVE-2022-41328",
+      "CVE-2022-4135",
+      "CVE-2022-41352",
       "CVE-2022-42475",
       "CVE-2022-43769",
       "CVE-2022-43939",
@@ -862,11 +880,11 @@
       "CVE-2024-10441"
     ]
   },
-  "collection_completed_at": "2026-12-02T05:32:21Z",
-  "collection_started_at": "2026-12-02T05:19:11Z",
+  "collection_completed_at": "2026-12-03T09:57:48Z",
+  "collection_started_at": "2026-12-03T09:44:36Z",
   "composite_risk_score": null,
   "consumer_note": "This snapshot is public vulnerability intelligence. status is collection outcome (ok, degraded, or failed), not freshness and not per-record completeness. records[].completeness describes extracted inventory completeness; a complete extraction does not prove complete real-world product affectedness. Freshness must be recomputed at viewing time. Confirmed exploitation, estimated probability, severity, product affectedness, and deployment exposure are separate signals.",
-  "generated_at": "2026-12-02T05:32:21Z",
+  "generated_at": "2026-12-03T09:57:48Z",
   "limits": {
     "max_cve_bytes": 3000000,
     "max_cve_enrichments": 3000,
@@ -576335,13 +576353,13 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:45:29.242Z",
+              "source_updated_at": "2026-12-03T04:56:55.759Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
-          "source_updated_at": "2025-10-21T23:45:29.242Z",
+          "source_updated_at": "2026-12-03T04:56:55.759Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:04:20.328785Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -576351,7 +576369,7 @@
           "status": "available"
         },
         "assigner_short_name": "google_android",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [],
           "cwes": [],
@@ -576440,9 +576458,9 @@
           ]
         },
         "cve_id": "CVE-2019-2215",
-        "data_version": "5.1",
+        "data_version": "5.2",
         "date_published": "2019-10-11T18:16:48.000Z",
-        "date_updated": "2025-10-21T23:45:29.242Z",
+        "date_updated": "2026-12-03T04:56:55.759Z",
         "description": "A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -576451,8 +576469,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"3def355b9893fccd249246dbfcf721a5b91649e566253c118b92ce4eafb50749\"",
-        "last_checked_at": "2026-11-30T20:45:41Z",
+        "etag": "W/\"19e83ce8689beeaa1a8143beed70739f83c88686275252bcd702cb29eb85f166\"",
+        "last_checked_at": "2026-12-03T09:44:38Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -576466,7 +576484,7 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2019-2215",
-        "record_sha256": "48b5271bc16a0019acca10ede8347fb5432291a13a74399f6591bbbf8d3d6226",
+        "record_sha256": "6de717c73dc65632c5f5084ebf029241cca4f1db2dfda3530c9c5e1e43a5cc88",
         "remediation_items": [
           {
             "attribution": "CVE List V5 CNA vendor-advisory",
@@ -576476,7 +576494,7 @@
             "url": "https://usn.ubuntu.com/4186-1/"
           }
         ],
-        "retrieved_at": "2026-11-30T20:45:41Z",
+        "retrieved_at": "2026-12-03T09:44:38Z",
         "severity": null,
         "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2019/2xxx/CVE-2019-2215.json",
         "state": "PUBLISHED",
@@ -579589,9 +579607,9 @@
         },
         "cisa_adp": {
           "note": "CISA ADP (Vulnrichment) assertions copied from the CVE List V5 record. SSVC decision points are shown separately and are not a risk score. Absence means CISA has not added ADP data, not that the CVE is low impact.",
-          "source_updated_at": "2025-10-21T23:45:29.242Z",
+          "source_updated_at": "2026-12-03T04:56:55.759Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:04:20.328785Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -580276,7 +580294,7 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:45:29.242Z",
+              "source_updated_at": "2026-12-03T04:56:55.759Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
@@ -580322,7 +580340,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2025-10-21T23:45:29.242Z",
+            "source_updated_at": "2026-12-03T04:56:55.759Z",
             "text": "A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095"
           },
           {
@@ -580336,7 +580354,7 @@
           "cve_id": "CVE-2019-2215",
           "cve_published_at": "2019-10-11T18:16:48.000Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2025-10-21T23:45:29.242Z",
+          "cve_updated_at": "2026-12-03T04:56:55.759Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2019-2215",
@@ -580516,9 +580534,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:45:41Z",
+            "retrieved_at": "2026-12-03T09:44:38Z",
             "status": "ok",
-            "upstream_modified_at": "2025-10-21T23:45:29.242Z"
+            "upstream_modified_at": "2026-12-03T04:56:55.759Z"
           },
           "nvd": {
             "completeness": "available",
@@ -609561,13 +609579,13 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:49.368Z",
+              "source_updated_at": "2026-12-03T04:56:54.580Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
-          "source_updated_at": "2025-10-21T23:35:49.368Z",
+          "source_updated_at": "2026-12-03T04:56:54.580Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:03:57.242837Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -609577,7 +609595,7 @@
           "status": "available"
         },
         "assigner_short_name": "google_android",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [],
           "cwes": [],
@@ -609617,9 +609635,9 @@
           ]
         },
         "cve_id": "CVE-2020-0041",
-        "data_version": "5.1",
+        "data_version": "5.2",
         "date_published": "2020-03-10T19:56:22.000Z",
-        "date_updated": "2025-10-21T23:35:49.368Z",
+        "date_updated": "2026-12-03T04:56:54.580Z",
         "description": "In binder_transaction of binder.c, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-145988638References: Upstream kernel",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -609628,8 +609646,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"d14753e39e5619cb9c5e6239a548d0f21f0122b071e7c272f1dcfa651cdfbcba\"",
-        "last_checked_at": "2026-11-30T20:45:44Z",
+        "etag": "W/\"faa9db65636b88fa1a58196acaedbb65020e5423990cc8084a54c69bd012293f\"",
+        "last_checked_at": "2026-12-03T09:44:38Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -609643,9 +609661,9 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2020-0041",
-        "record_sha256": "f3ec7296fbce1d7316052093ba5f433eccf30af7d4cf5ab313da01359ce05f19",
+        "record_sha256": "3cfc50f64b6c5e9f82bdc008aa0857e26fff57a6d4079b0a63e8433fd6badfd6",
         "remediation_items": [],
-        "retrieved_at": "2026-11-30T20:45:44Z",
+        "retrieved_at": "2026-12-03T09:44:38Z",
         "severity": null,
         "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/0xxx/CVE-2020-0041.json",
         "state": "PUBLISHED",
@@ -609710,9 +609728,9 @@
         },
         "cisa_adp": {
           "note": "CISA ADP (Vulnrichment) assertions copied from the CVE List V5 record. SSVC decision points are shown separately and are not a risk score. Absence means CISA has not added ADP data, not that the CVE is low impact.",
-          "source_updated_at": "2025-10-21T23:35:49.368Z",
+          "source_updated_at": "2026-12-03T04:56:54.580Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:03:57.242837Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -609821,7 +609839,7 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:49.368Z",
+              "source_updated_at": "2026-12-03T04:56:54.580Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
@@ -609867,7 +609885,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2025-10-21T23:35:49.368Z",
+            "source_updated_at": "2026-12-03T04:56:54.580Z",
             "text": "In binder_transaction of binder.c, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-145988638References: Upstream kernel"
           },
           {
@@ -609881,7 +609899,7 @@
           "cve_id": "CVE-2020-0041",
           "cve_published_at": "2020-03-10T19:56:22.000Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2025-10-21T23:35:49.368Z",
+          "cve_updated_at": "2026-12-03T04:56:54.580Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2020-0041",
@@ -609954,9 +609972,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:45:44Z",
+            "retrieved_at": "2026-12-03T09:44:38Z",
             "status": "ok",
-            "upstream_modified_at": "2025-10-21T23:35:49.368Z"
+            "upstream_modified_at": "2026-12-03T04:56:54.580Z"
           },
           "nvd": {
             "completeness": "available",
@@ -610094,13 +610112,13 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:49.217Z",
+              "source_updated_at": "2026-12-03T04:56:56.897Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
-          "source_updated_at": "2025-10-21T23:35:49.217Z",
+          "source_updated_at": "2026-12-03T04:56:56.897Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:03:30.656110Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -610110,7 +610128,7 @@
           "status": "available"
         },
         "assigner_short_name": "google_android",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [],
           "cwes": [],
@@ -610150,9 +610168,9 @@
           ]
         },
         "cve_id": "CVE-2020-0069",
-        "data_version": "5.1",
+        "data_version": "5.2",
         "date_published": "2020-03-10T19:56:37.000Z",
-        "date_updated": "2025-10-21T23:35:49.217Z",
+        "date_updated": "2026-12-03T04:56:56.897Z",
         "description": "In the ioctl handlers of the Mediatek Command Queue driver, there is a possible out of bounds write due to insufficient input sanitization and missing SELinux restrictions. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-147882143References: M-ALPS04356754",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -610161,8 +610179,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"3fc9f89f344705d42313ff7aa4941a6551cbfa4f4162bdc7a4338ef148906f60\"",
-        "last_checked_at": "2026-11-30T20:45:45Z",
+        "etag": "W/\"8da0833da46ae5b36aa8b2ae8fa226fd2e46330469076cfff3f09785b0fbfcca\"",
+        "last_checked_at": "2026-12-03T09:44:38Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -610176,9 +610194,9 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2020-0069",
-        "record_sha256": "969f43ee7f2295411badd36be824011b78b44d00d33b5b8712f1edfd14043889",
+        "record_sha256": "0d6677f6c795d9885e0c520bb1873ccc143ac7be427714149bd4925ba1413416",
         "remediation_items": [],
-        "retrieved_at": "2026-11-30T20:45:45Z",
+        "retrieved_at": "2026-12-03T09:44:38Z",
         "severity": null,
         "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/0xxx/CVE-2020-0069.json",
         "state": "PUBLISHED",
@@ -611603,9 +611621,9 @@
         },
         "cisa_adp": {
           "note": "CISA ADP (Vulnrichment) assertions copied from the CVE List V5 record. SSVC decision points are shown separately and are not a risk score. Absence means CISA has not added ADP data, not that the CVE is low impact.",
-          "source_updated_at": "2025-10-21T23:35:49.217Z",
+          "source_updated_at": "2026-12-03T04:56:56.897Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:03:30.656110Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "no",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -611938,7 +611956,7 @@
               },
               "severity": "HIGH",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:49.217Z",
+              "source_updated_at": "2026-12-03T04:56:56.897Z",
               "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
@@ -611984,7 +612002,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2025-10-21T23:35:49.217Z",
+            "source_updated_at": "2026-12-03T04:56:56.897Z",
             "text": "In the ioctl handlers of the Mediatek Command Queue driver, there is a possible out of bounds write due to insufficient input sanitization and missing SELinux restrictions. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-147882143References: M-ALPS04356754"
           },
           {
@@ -611998,7 +612016,7 @@
           "cve_id": "CVE-2020-0069",
           "cve_published_at": "2020-03-10T19:56:37.000Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2025-10-21T23:35:49.217Z",
+          "cve_updated_at": "2026-12-03T04:56:56.897Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2020-0069",
@@ -612071,9 +612089,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:45:45Z",
+            "retrieved_at": "2026-12-03T09:44:38Z",
             "status": "ok",
-            "upstream_modified_at": "2025-10-21T23:35:49.217Z"
+            "upstream_modified_at": "2026-12-03T04:56:56.897Z"
           },
           "nvd": {
             "completeness": "available",
@@ -694177,13 +694195,13 @@
               },
               "severity": "CRITICAL",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:33.124Z",
+              "source_updated_at": "2026-12-03T04:56:58.998Z",
               "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
-          "source_updated_at": "2025-10-21T23:35:33.124Z",
+          "source_updated_at": "2026-12-03T04:56:58.998Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:49:59.119196Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "yes",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -694193,7 +694211,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [],
           "cwes": [],
@@ -694337,9 +694355,9 @@
           ]
         },
         "cve_id": "CVE-2020-16846",
-        "data_version": "5.1",
+        "data_version": "5.2",
         "date_published": "2020-11-06T07:27:24.000Z",
-        "date_updated": "2025-10-21T23:35:33.124Z",
+        "date_updated": "2026-12-03T04:56:58.998Z",
         "description": "An issue was discovered in SaltStack Salt through 3002. Sending crafted web requests to the Salt API, with the SSH client enabled, can result in shell injection.",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -694348,8 +694366,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"e8ca25f0d9d6620a78f90c1b5a1b2d62ef745d95d4317482ab746a80a967e861\"",
-        "last_checked_at": "2026-11-30T20:45:49Z",
+        "etag": "W/\"64bd4e24df6fd146e3aa581b4711e1e9b0cc0dada5f233854ddc6f9b044d9489\"",
+        "last_checked_at": "2026-12-03T09:44:38Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -694363,7 +694381,7 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2020-16846",
-        "record_sha256": "98049020e3ef1c83e75624f8ada3e5b344a22e5d858e05712419b048a3c96f56",
+        "record_sha256": "58fb1a0405dba1452c75a32a54d39e6975288d0e12ba0457b670c85f730ef906",
         "remediation_items": [
           {
             "attribution": "CVE List V5 CNA vendor-advisory",
@@ -694387,7 +694405,7 @@
             "url": "https://www.debian.org/security/2021/dsa-4837"
           }
         ],
-        "retrieved_at": "2026-11-30T20:45:49Z",
+        "retrieved_at": "2026-12-03T09:44:38Z",
         "severity": null,
         "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/16xxx/CVE-2020-16846.json",
         "state": "PUBLISHED",
@@ -694692,9 +694710,9 @@
         },
         "cisa_adp": {
           "note": "CISA ADP (Vulnrichment) assertions copied from the CVE List V5 record. SSVC decision points are shown separately and are not a risk score. Absence means CISA has not added ADP data, not that the CVE is low impact.",
-          "source_updated_at": "2025-10-21T23:35:33.124Z",
+          "source_updated_at": "2026-12-03T04:56:58.998Z",
           "ssvc": {
-            "assessed_at": "2025-02-07T13:49:59.119196Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "yes",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -694815,7 +694833,7 @@
               },
               "severity": "CRITICAL",
               "source": "cisa_adp",
-              "source_updated_at": "2025-10-21T23:35:33.124Z",
+              "source_updated_at": "2026-12-03T04:56:58.998Z",
               "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
@@ -694861,7 +694879,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2025-10-21T23:35:33.124Z",
+            "source_updated_at": "2026-12-03T04:56:58.998Z",
             "text": "An issue was discovered in SaltStack Salt through 3002. Sending crafted web requests to the Salt API, with the SSH client enabled, can result in shell injection."
           },
           {
@@ -694875,7 +694893,7 @@
           "cve_id": "CVE-2020-16846",
           "cve_published_at": "2020-11-06T07:27:24.000Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2025-10-21T23:35:33.124Z",
+          "cve_updated_at": "2026-12-03T04:56:58.998Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2020-16846",
@@ -695190,9 +695208,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:45:49Z",
+            "retrieved_at": "2026-12-03T09:44:38Z",
             "status": "ok",
-            "upstream_modified_at": "2025-10-21T23:35:33.124Z"
+            "upstream_modified_at": "2026-12-03T04:56:58.998Z"
           },
           "nvd": {
             "completeness": "available",
@@ -820032,13 +820050,13 @@
               },
               "severity": "CRITICAL",
               "source": "cisa_adp",
-              "source_updated_at": "2026-10-01T20:01:35.946Z",
+              "source_updated_at": "2026-12-03T04:56:53.499Z",
               "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
-          "source_updated_at": "2026-10-01T20:01:35.946Z",
+          "source_updated_at": "2026-12-03T04:56:53.499Z",
           "ssvc": {
-            "assessed_at": "2026-08-12T03:55:26.929010Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "yes",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -820048,7 +820066,7 @@
           "status": "available"
         },
         "assigner_short_name": "vmware",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [],
           "cwes": [],
@@ -820090,7 +820108,7 @@
         "cve_id": "CVE-2021-21975",
         "data_version": "5.2",
         "date_published": "2021-03-31T17:51:51.000Z",
-        "date_updated": "2026-10-01T20:01:35.946Z",
+        "date_updated": "2026-12-03T04:56:53.499Z",
         "description": "Server Side Request Forgery in vRealize Operations Manager API (CVE-2021-21975) prior to 8.4 may allow a malicious actor with network access to the vRealize Operations Manager API can perform a Server Side Request Forgery attack to steal administrative credentials.",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -820099,8 +820117,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"e916baf78e49b49de9fa7e92cb9dcb046fcf45acd4711ec7a35df2d4cfdb1834\"",
-        "last_checked_at": "2026-11-30T20:45:59Z",
+        "etag": "W/\"da329bde1b59a6ec3e20295253e4671f593b910ced97ba9438274e1ec1ca7aa4\"",
+        "last_checked_at": "2026-12-03T09:44:38Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -820114,9 +820132,9 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2021-21975",
-        "record_sha256": "c4b2eb61c104143786eb26b53296903e7c42bdb3be134ce3d6a588b6719d97ad",
+        "record_sha256": "58d9d5ff7c0a34c3ec0c7d47a28f23a6ab571b431279437060eea41dd790cab3",
         "remediation_items": [],
-        "retrieved_at": "2026-11-30T20:45:59Z",
+        "retrieved_at": "2026-12-03T09:44:38Z",
         "severity": null,
         "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2021/21xxx/CVE-2021-21975.json",
         "state": "PUBLISHED",
@@ -820509,9 +820527,9 @@
         },
         "cisa_adp": {
           "note": "CISA ADP (Vulnrichment) assertions copied from the CVE List V5 record. SSVC decision points are shown separately and are not a risk score. Absence means CISA has not added ADP data, not that the CVE is low impact.",
-          "source_updated_at": "2026-10-01T20:01:35.946Z",
+          "source_updated_at": "2026-12-03T04:56:53.499Z",
           "ssvc": {
-            "assessed_at": "2026-08-12T03:55:26.929010Z",
+            "assessed_at": "2026-12-02T00:00:00+00:00",
             "automatable": "yes",
             "exploitation": "active",
             "role": "CISA Coordinator",
@@ -820653,7 +820671,7 @@
               },
               "severity": "CRITICAL",
               "source": "cisa_adp",
-              "source_updated_at": "2026-10-01T20:01:35.946Z",
+              "source_updated_at": "2026-12-03T04:56:53.499Z",
               "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
             }
           ],
@@ -820699,7 +820717,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2026-10-01T20:01:35.946Z",
+            "source_updated_at": "2026-12-03T04:56:53.499Z",
             "text": "Server Side Request Forgery in vRealize Operations Manager API (CVE-2021-21975) prior to 8.4 may allow a malicious actor with network access to the vRealize Operations Manager API can perform a Server Side Request Forgery attack to steal administrative credentials."
           },
           {
@@ -820713,7 +820731,7 @@
           "cve_id": "CVE-2021-21975",
           "cve_published_at": "2021-03-31T17:51:51.000Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2026-10-01T20:01:35.946Z",
+          "cve_updated_at": "2026-12-03T04:56:53.499Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2021-21975",
@@ -820785,9 +820803,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:45:59Z",
+            "retrieved_at": "2026-12-03T09:44:38Z",
             "status": "ok",
-            "upstream_modified_at": "2026-10-01T20:01:35.946Z"
+            "upstream_modified_at": "2026-12-03T04:56:53.499Z"
           },
           "nvd": {
             "completeness": "available",
@@ -898571,9 +898589,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:48:44Z",
-            "retrieved_at": "2026-11-16T17:48:44Z",
-            "source_timestamp": "2026-11-16T17:48:44.479",
+            "last_checked_at": "2026-12-03T09:50:07Z",
+            "retrieved_at": "2026-12-03T09:50:07Z",
+            "source_timestamp": "2026-12-03T09:50:07.112",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T03:51:18.307"
           }
@@ -906672,9 +906690,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:48:50Z",
-            "retrieved_at": "2026-11-16T17:48:50Z",
-            "source_timestamp": "2026-11-16T17:48:50.916",
+            "last_checked_at": "2026-12-03T09:50:13Z",
+            "retrieved_at": "2026-12-03T09:50:13Z",
+            "source_timestamp": "2026-12-03T09:50:13.385",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:04:43.133"
           }
@@ -979367,9 +979385,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:48:57Z",
-            "retrieved_at": "2026-11-16T17:48:57Z",
-            "source_timestamp": "2026-11-16T17:48:57.242",
+            "last_checked_at": "2026-12-03T09:50:19Z",
+            "retrieved_at": "2026-12-03T09:50:19Z",
+            "source_timestamp": "2026-12-03T09:50:19.682",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T20:19:30.393"
           }
@@ -1004529,9 +1004547,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:03Z",
-            "retrieved_at": "2026-11-16T17:49:03Z",
-            "source_timestamp": "2026-11-16T17:49:03.949",
+            "last_checked_at": "2026-12-03T09:50:25Z",
+            "retrieved_at": "2026-12-03T09:50:25Z",
+            "source_timestamp": "2026-12-03T09:50:25.972",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:11:48.777"
           }
@@ -1019460,9 +1019478,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:10Z",
-            "retrieved_at": "2026-11-16T17:49:10Z",
-            "source_timestamp": "2026-11-16T17:49:10.391",
+            "last_checked_at": "2026-12-03T09:50:32Z",
+            "retrieved_at": "2026-12-03T09:50:32Z",
+            "source_timestamp": "2026-12-03T09:50:32.260",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:13:05.570"
           }
@@ -1029269,9 +1029287,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:16Z",
-            "retrieved_at": "2026-11-16T17:49:16Z",
-            "source_timestamp": "2026-11-16T17:49:16.861",
+            "last_checked_at": "2026-12-03T09:50:38Z",
+            "retrieved_at": "2026-12-03T09:50:38Z",
+            "source_timestamp": "2026-12-03T09:50:38.547",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:21:42.953"
           }
@@ -1035894,9 +1035912,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:23Z",
-            "retrieved_at": "2026-11-16T17:49:23Z",
-            "source_timestamp": "2026-11-16T17:49:23.306",
+            "last_checked_at": "2026-12-03T09:50:44Z",
+            "retrieved_at": "2026-12-03T09:50:44Z",
+            "source_timestamp": "2026-12-03T09:50:44.827",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:24:53.813"
           }
@@ -1071134,9 +1071152,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:29Z",
-            "retrieved_at": "2026-11-16T17:49:29Z",
-            "source_timestamp": "2026-11-16T17:49:29.620",
+            "last_checked_at": "2026-12-03T09:50:51Z",
+            "retrieved_at": "2026-12-03T09:50:51Z",
+            "source_timestamp": "2026-12-03T09:50:51.099",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:28:33.183"
           }
@@ -1071953,9 +1071971,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:35Z",
-            "retrieved_at": "2026-11-16T17:49:35Z",
-            "source_timestamp": "2026-11-16T17:49:35.891",
+            "last_checked_at": "2026-12-03T09:50:57Z",
+            "retrieved_at": "2026-12-03T09:50:57Z",
+            "source_timestamp": "2026-12-03T09:50:57.369",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:28:38.310"
           }
@@ -1074774,9 +1074792,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:31:24Z",
-            "retrieved_at": "2026-11-15T15:31:24Z",
-            "source_timestamp": "2026-11-15T15:31:40.590",
+            "last_checked_at": "2026-12-03T09:47:11Z",
+            "retrieved_at": "2026-12-03T09:47:11Z",
+            "source_timestamp": "2026-12-03T09:47:11.091",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:28:47.750"
           }
@@ -1075427,9 +1075445,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:42Z",
-            "retrieved_at": "2026-11-16T17:49:42Z",
-            "source_timestamp": "2026-11-16T17:49:42.219",
+            "last_checked_at": "2026-12-03T09:51:03Z",
+            "retrieved_at": "2026-12-03T09:51:03Z",
+            "source_timestamp": "2026-12-03T09:51:23.247",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:28:50.043"
           }
@@ -1077711,9 +1077729,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:48Z",
-            "retrieved_at": "2026-11-16T17:49:48Z",
-            "source_timestamp": "2026-11-16T17:49:48.532",
+            "last_checked_at": "2026-12-03T09:51:29Z",
+            "retrieved_at": "2026-12-03T09:51:29Z",
+            "source_timestamp": "2026-12-03T09:51:49.255",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:28:51.470"
           }
@@ -1079189,9 +1079207,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:32:05Z",
-            "retrieved_at": "2026-11-15T15:32:05Z",
-            "source_timestamp": "2026-11-15T15:32:13.387",
+            "last_checked_at": "2026-12-03T09:47:17Z",
+            "retrieved_at": "2026-12-03T09:47:17Z",
+            "source_timestamp": "2026-12-03T09:47:17.476",
             "status": "ok",
             "upstream_modified_at": "2026-08-04T05:16:28.260"
           }
@@ -1080138,9 +1080156,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:32:19Z",
-            "retrieved_at": "2026-11-15T15:32:19Z",
-            "source_timestamp": "2026-11-15T15:32:28.983",
+            "last_checked_at": "2026-12-03T09:47:23Z",
+            "retrieved_at": "2026-12-03T09:47:23Z",
+            "source_timestamp": "2026-12-03T09:47:23.779",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:13.420"
           }
@@ -1081080,9 +1081098,9 @@
           "nvd": {
             "completeness": "partial",
             "error": null,
-            "last_checked_at": "2026-11-15T15:32:35Z",
-            "retrieved_at": "2026-11-15T15:32:35Z",
-            "source_timestamp": "2026-11-15T15:32:47.898",
+            "last_checked_at": "2026-12-03T09:47:30Z",
+            "retrieved_at": "2026-12-03T09:47:30Z",
+            "source_timestamp": "2026-12-03T09:47:30.051",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:13.573"
           }
@@ -1081810,9 +1081828,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:49:54Z",
-            "retrieved_at": "2026-11-16T17:49:54Z",
-            "source_timestamp": "2026-11-16T17:49:54.807",
+            "last_checked_at": "2026-12-03T09:51:55Z",
+            "retrieved_at": "2026-12-03T09:51:55Z",
+            "source_timestamp": "2026-12-03T09:51:55.601",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:14.263"
           }
@@ -1082532,9 +1082550,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:33:03Z",
-            "retrieved_at": "2026-11-15T15:33:03Z",
-            "source_timestamp": "2026-11-15T15:33:07.592",
+            "last_checked_at": "2026-12-03T09:47:36Z",
+            "retrieved_at": "2026-12-03T09:47:36Z",
+            "source_timestamp": "2026-12-03T09:47:36.330",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:14.960"
           }
@@ -1084093,9 +1084111,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:33:13Z",
-            "retrieved_at": "2026-11-15T15:33:13Z",
-            "source_timestamp": "2026-11-15T15:33:21.224",
+            "last_checked_at": "2026-12-03T09:47:42Z",
+            "retrieved_at": "2026-12-03T09:47:42Z",
+            "source_timestamp": "2026-12-03T09:47:42.591",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:15.340"
           }
@@ -1086437,9 +1086455,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:33:27Z",
-            "retrieved_at": "2026-11-15T15:33:27Z",
-            "source_timestamp": "2026-11-15T15:33:37.451",
+            "last_checked_at": "2026-12-03T09:47:48Z",
+            "retrieved_at": "2026-12-03T09:47:48Z",
+            "source_timestamp": "2026-12-03T09:47:48.885",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:15.610"
           }
@@ -1087072,9 +1087090,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:33:43Z",
-            "retrieved_at": "2026-11-15T15:33:43Z",
-            "source_timestamp": "2026-11-15T15:33:54.457",
+            "last_checked_at": "2026-12-03T09:47:55Z",
+            "retrieved_at": "2026-12-03T09:47:55Z",
+            "source_timestamp": "2026-12-03T09:47:55.156",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:34.147"
           }
@@ -1088010,9 +1088028,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:34:00Z",
-            "retrieved_at": "2026-11-15T15:34:00Z",
-            "source_timestamp": "2026-11-15T15:34:11.588",
+            "last_checked_at": "2026-12-03T09:48:01Z",
+            "retrieved_at": "2026-12-03T09:48:01Z",
+            "source_timestamp": "2026-12-03T09:48:01.442",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:34.653"
           }
@@ -1088680,9 +1088698,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:34:20Z",
-            "retrieved_at": "2026-11-15T15:34:20Z",
-            "source_timestamp": "2026-11-15T15:34:21.940",
+            "last_checked_at": "2026-12-03T09:48:07Z",
+            "retrieved_at": "2026-12-03T09:48:07Z",
+            "source_timestamp": "2026-12-03T09:48:07.759",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:37.677"
           }
@@ -1089309,9 +1089327,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:34:28Z",
-            "retrieved_at": "2026-11-15T15:34:28Z",
-            "source_timestamp": "2026-11-15T15:34:33.739",
+            "last_checked_at": "2026-12-03T09:48:13Z",
+            "retrieved_at": "2026-12-03T09:48:13Z",
+            "source_timestamp": "2026-12-03T09:48:14.030",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:29:42.067"
           }
@@ -1089910,9 +1089928,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:34:40Z",
-            "retrieved_at": "2026-11-15T15:34:40Z",
-            "source_timestamp": "2026-11-15T15:34:46.733",
+            "last_checked_at": "2026-12-03T09:48:20Z",
+            "retrieved_at": "2026-12-03T09:48:20Z",
+            "source_timestamp": "2026-12-03T09:48:20.321",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:30:45.160"
           }
@@ -1090664,9 +1090682,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:34:53Z",
-            "retrieved_at": "2026-11-15T15:34:53Z",
-            "source_timestamp": "2026-11-15T15:35:02.431",
+            "last_checked_at": "2026-12-03T09:48:26Z",
+            "retrieved_at": "2026-12-03T09:48:26Z",
+            "source_timestamp": "2026-12-03T09:48:26.601",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:31:16.010"
           }
@@ -1091283,9 +1091301,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:35:08Z",
-            "retrieved_at": "2026-11-15T15:35:08Z",
-            "source_timestamp": "2026-11-15T15:35:24.252",
+            "last_checked_at": "2026-12-03T09:48:32Z",
+            "retrieved_at": "2026-12-03T09:48:32Z",
+            "source_timestamp": "2026-12-03T09:48:32.881",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:31:18.883"
           }
@@ -1093592,9 +1093610,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:01Z",
-            "retrieved_at": "2026-11-16T17:50:01Z",
-            "source_timestamp": "2026-11-16T17:50:01.088",
+            "last_checked_at": "2026-12-03T09:52:01Z",
+            "retrieved_at": "2026-12-03T09:52:01Z",
+            "source_timestamp": "2026-12-03T09:52:01.913",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:32:02.300"
           }
@@ -1094869,9 +1094887,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:35:41Z",
-            "retrieved_at": "2026-11-15T15:35:41Z",
-            "source_timestamp": "2026-11-15T15:35:42.594",
+            "last_checked_at": "2026-12-03T09:48:39Z",
+            "retrieved_at": "2026-12-03T09:48:39Z",
+            "source_timestamp": "2026-12-03T09:48:39.153",
             "status": "ok",
             "upstream_modified_at": "2026-08-07T05:16:55.740"
           }
@@ -1095466,9 +1095484,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:35:48Z",
-            "retrieved_at": "2026-11-15T15:35:48Z",
-            "source_timestamp": "2026-11-15T15:35:54.187",
+            "last_checked_at": "2026-12-03T09:48:45Z",
+            "retrieved_at": "2026-12-03T09:48:45Z",
+            "source_timestamp": "2026-12-03T09:48:45.419",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:32:20.160"
           }
@@ -1096054,9 +1096072,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:36:00Z",
-            "retrieved_at": "2026-11-15T15:36:00Z",
-            "source_timestamp": "2026-11-15T15:36:08.235",
+            "last_checked_at": "2026-12-03T09:48:51Z",
+            "retrieved_at": "2026-12-03T09:48:51Z",
+            "source_timestamp": "2026-12-03T09:48:51.740",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:32:35.060"
           }
@@ -1097355,9 +1097373,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:36:14Z",
-            "retrieved_at": "2026-11-15T15:36:14Z",
-            "source_timestamp": "2026-11-15T15:36:25.135",
+            "last_checked_at": "2026-12-03T09:48:57Z",
+            "retrieved_at": "2026-12-03T09:48:57Z",
+            "source_timestamp": "2026-12-03T09:48:58.020",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:32:54.773"
           }
@@ -1098739,9 +1098757,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:36:31Z",
-            "retrieved_at": "2026-11-15T15:36:31Z",
-            "source_timestamp": "2026-11-15T15:36:43.167",
+            "last_checked_at": "2026-12-03T09:49:04Z",
+            "retrieved_at": "2026-12-03T09:49:04Z",
+            "source_timestamp": "2026-12-03T09:49:04.303",
             "status": "ok",
             "upstream_modified_at": "2026-10-14T18:25:45.050"
           }
@@ -1100193,9 +1100211,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:07Z",
-            "retrieved_at": "2026-11-16T17:50:07Z",
-            "source_timestamp": "2026-11-16T17:50:08.003",
+            "last_checked_at": "2026-12-03T09:52:08Z",
+            "retrieved_at": "2026-12-03T09:52:08Z",
+            "source_timestamp": "2026-12-03T09:52:08.225",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:34:44.940"
           }
@@ -1100917,9 +1100935,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:36:58Z",
-            "retrieved_at": "2026-11-15T15:36:58Z",
-            "source_timestamp": "2026-11-15T15:37:01.413",
+            "last_checked_at": "2026-12-03T09:49:10Z",
+            "retrieved_at": "2026-12-03T09:49:10Z",
+            "source_timestamp": "2026-12-03T09:49:10.569",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:34:46.187"
           }
@@ -1101680,9 +1101698,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:37:07Z",
-            "retrieved_at": "2026-11-15T15:37:07Z",
-            "source_timestamp": "2026-11-15T15:37:17.356",
+            "last_checked_at": "2026-12-03T09:49:16Z",
+            "retrieved_at": "2026-12-03T09:49:16Z",
+            "source_timestamp": "2026-12-03T09:49:16.839",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:34:46.337"
           }
@@ -1102284,9 +1102302,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:37:23Z",
-            "retrieved_at": "2026-11-15T15:37:23Z",
-            "source_timestamp": "2026-11-15T15:37:36.064",
+            "last_checked_at": "2026-12-03T09:49:23Z",
+            "retrieved_at": "2026-12-03T09:49:23Z",
+            "source_timestamp": "2026-12-03T09:49:23.110",
             "status": "ok",
             "upstream_modified_at": "2026-07-09T13:57:20.300"
           }
@@ -1102922,9 +1102940,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:37:42Z",
-            "retrieved_at": "2026-11-15T15:37:42Z",
-            "source_timestamp": "2026-11-15T15:37:55.826",
+            "last_checked_at": "2026-12-03T09:49:29Z",
+            "retrieved_at": "2026-12-03T09:49:29Z",
+            "source_timestamp": "2026-12-03T09:49:29.400",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:34:58.110"
           }
@@ -1103444,9 +1103462,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:38:02Z",
-            "retrieved_at": "2026-11-15T15:38:02Z",
-            "source_timestamp": "2026-11-15T15:38:02.808",
+            "last_checked_at": "2026-12-03T09:49:35Z",
+            "retrieved_at": "2026-12-03T09:49:35Z",
+            "source_timestamp": "2026-12-03T09:49:35.663",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:35:02.220"
           }
@@ -1104285,9 +1104303,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:38:09Z",
-            "retrieved_at": "2026-11-15T15:38:09Z",
-            "source_timestamp": "2026-11-15T15:38:31.061",
+            "last_checked_at": "2026-12-03T09:49:41Z",
+            "retrieved_at": "2026-12-03T09:49:41Z",
+            "source_timestamp": "2026-12-03T09:49:42.004",
             "status": "ok",
             "upstream_modified_at": "2026-08-19T15:29:21.807"
           }
@@ -1105157,9 +1105175,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:38:37Z",
-            "retrieved_at": "2026-11-15T15:38:37Z",
-            "source_timestamp": "2026-11-15T15:38:44.973",
+            "last_checked_at": "2026-12-03T09:49:48Z",
+            "retrieved_at": "2026-12-03T09:49:48Z",
+            "source_timestamp": "2026-12-03T09:49:48.286",
             "status": "ok",
             "upstream_modified_at": "2026-08-19T15:29:21.807"
           }
@@ -1105869,9 +1105887,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:38:51Z",
-            "retrieved_at": "2026-11-15T15:38:51Z",
-            "source_timestamp": "2026-11-15T15:39:01.823",
+            "last_checked_at": "2026-12-03T09:49:54Z",
+            "retrieved_at": "2026-12-03T09:49:54Z",
+            "source_timestamp": "2026-12-03T09:49:54.559",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:35:18.530"
           }
@@ -1106527,9 +1106545,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-15T15:39:08Z",
-            "retrieved_at": "2026-11-15T15:39:08Z",
-            "source_timestamp": "2026-11-15T15:39:23.399",
+            "last_checked_at": "2026-12-03T09:50:00Z",
+            "retrieved_at": "2026-12-03T09:50:00Z",
+            "source_timestamp": "2026-12-03T09:50:00.836",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:35:18.700"
           }
@@ -1107225,9 +1107243,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:14Z",
-            "retrieved_at": "2026-11-16T17:50:14Z",
-            "source_timestamp": "2026-11-16T17:50:14.775",
+            "last_checked_at": "2026-12-03T09:52:14Z",
+            "retrieved_at": "2026-12-03T09:52:14Z",
+            "source_timestamp": "2026-12-03T09:52:14.530",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:36:02.593"
           }
@@ -1109515,9 +1109533,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:21Z",
-            "retrieved_at": "2026-11-16T17:50:21Z",
-            "source_timestamp": "2026-11-16T17:50:21.147",
+            "last_checked_at": "2026-12-03T09:52:20Z",
+            "retrieved_at": "2026-12-03T09:52:20Z",
+            "source_timestamp": "2026-12-03T09:52:20.803",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:36:05.480"
           }
@@ -1111502,9 +1111520,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:27Z",
-            "retrieved_at": "2026-11-16T17:50:27Z",
-            "source_timestamp": "2026-11-16T17:50:27.417",
+            "last_checked_at": "2026-12-03T09:52:27Z",
+            "retrieved_at": "2026-12-03T09:52:27Z",
+            "source_timestamp": "2026-12-03T09:52:27.089",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:36:07.943"
           }
@@ -1114008,9 +1114026,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:33Z",
-            "retrieved_at": "2026-11-16T17:50:33Z",
-            "source_timestamp": "2026-11-16T17:50:33.739",
+            "last_checked_at": "2026-12-03T09:52:33Z",
+            "retrieved_at": "2026-12-03T09:52:33Z",
+            "source_timestamp": "2026-12-03T09:52:33.416",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:36:08.233"
           }
@@ -1114948,9 +1114966,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:39Z",
-            "retrieved_at": "2026-11-16T17:50:39Z",
-            "source_timestamp": "2026-11-16T17:50:40.171",
+            "last_checked_at": "2026-12-03T09:52:39Z",
+            "retrieved_at": "2026-12-03T09:52:39Z",
+            "source_timestamp": "2026-12-03T09:52:39.687",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:37:09.663"
           }
@@ -1115887,9 +1115905,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:46Z",
-            "retrieved_at": "2026-11-16T17:50:46Z",
-            "source_timestamp": "2026-11-16T17:50:46.494",
+            "last_checked_at": "2026-12-03T09:52:45Z",
+            "retrieved_at": "2026-12-03T09:52:45Z",
+            "source_timestamp": "2026-12-03T09:52:45.963",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:37:19.550"
           }
@@ -1116947,9 +1116965,9 @@
           "nvd": {
             "completeness": "partial",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:52Z",
-            "retrieved_at": "2026-11-16T17:50:52Z",
-            "source_timestamp": "2026-11-16T17:50:52.973",
+            "last_checked_at": "2026-12-03T09:52:52Z",
+            "retrieved_at": "2026-12-03T09:52:52Z",
+            "source_timestamp": "2026-12-03T09:52:52.229",
             "status": "ok",
             "upstream_modified_at": "2026-10-02T14:55:01.717"
           }
@@ -1117925,9 +1117943,9 @@
           "nvd": {
             "completeness": "partial",
             "error": null,
-            "last_checked_at": "2026-11-16T17:50:59Z",
-            "retrieved_at": "2026-11-16T17:50:59Z",
-            "source_timestamp": "2026-11-16T17:50:59.349",
+            "last_checked_at": "2026-12-03T09:52:58Z",
+            "retrieved_at": "2026-12-03T09:52:58Z",
+            "source_timestamp": "2026-12-03T09:52:58.492",
             "status": "ok",
             "upstream_modified_at": "2026-10-01T19:17:14.417"
           }
@@ -1118818,9 +1118836,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:05Z",
-            "retrieved_at": "2026-11-16T17:51:05Z",
-            "source_timestamp": "2026-11-16T17:51:05.694",
+            "last_checked_at": "2026-12-03T09:53:04Z",
+            "retrieved_at": "2026-12-03T09:53:04Z",
+            "source_timestamp": "2026-12-03T09:53:04.791",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:37:45.020"
           }
@@ -1119560,9 +1119578,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:11Z",
-            "retrieved_at": "2026-11-16T17:51:11Z",
-            "source_timestamp": "2026-11-16T17:51:12.132",
+            "last_checked_at": "2026-12-03T09:53:11Z",
+            "retrieved_at": "2026-12-03T09:53:11Z",
+            "source_timestamp": "2026-12-03T09:53:11.089",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:42:42.850"
           }
@@ -1120453,9 +1120471,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:18Z",
-            "retrieved_at": "2026-11-16T17:51:18Z",
-            "source_timestamp": "2026-11-16T17:51:18.420",
+            "last_checked_at": "2026-12-03T09:53:17Z",
+            "retrieved_at": "2026-12-03T09:53:17Z",
+            "source_timestamp": "2026-12-03T09:53:17.390",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:39:06.870"
           }
@@ -1121007,9 +1121025,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:24Z",
-            "retrieved_at": "2026-11-16T17:51:24Z",
-            "source_timestamp": "2026-11-16T17:51:24.799",
+            "last_checked_at": "2026-12-03T09:53:23Z",
+            "retrieved_at": "2026-12-03T09:53:23Z",
+            "source_timestamp": "2026-12-03T09:53:23.662",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:39:59.293"
           }
@@ -1121800,9 +1121818,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:31Z",
-            "retrieved_at": "2026-11-16T17:51:31Z",
-            "source_timestamp": "2026-11-16T17:51:31.094",
+            "last_checked_at": "2026-12-03T09:53:29Z",
+            "retrieved_at": "2026-12-03T09:53:29Z",
+            "source_timestamp": "2026-12-03T09:53:29.963",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:40:13.993"
           }
@@ -1122332,9 +1122350,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:37Z",
-            "retrieved_at": "2026-11-16T17:51:37Z",
-            "source_timestamp": "2026-11-16T17:51:37.422",
+            "last_checked_at": "2026-12-03T09:53:36Z",
+            "retrieved_at": "2026-12-03T09:53:36Z",
+            "source_timestamp": "2026-12-03T09:53:36.227",
             "status": "ok",
             "upstream_modified_at": "2026-08-06T05:16:37.230"
           }
@@ -1124420,9 +1124438,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:51:43Z",
-            "retrieved_at": "2026-11-16T17:51:43Z",
-            "source_timestamp": "2026-11-16T17:51:43.740",
+            "last_checked_at": "2026-12-03T09:53:42Z",
+            "retrieved_at": "2026-12-03T09:53:42Z",
+            "source_timestamp": "2026-12-03T09:53:42.541",
             "status": "ok",
             "upstream_modified_at": "2026-08-06T05:16:37.550"
           }
@@ -1125371,9 +1125389,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:52:21Z",
-            "retrieved_at": "2026-11-16T17:52:21Z",
-            "source_timestamp": "2026-11-16T17:52:21.206",
+            "last_checked_at": "2026-12-03T09:53:48Z",
+            "retrieved_at": "2026-12-03T09:53:48Z",
+            "source_timestamp": "2026-12-03T09:53:48.812",
             "status": "ok",
             "upstream_modified_at": "2026-10-02T14:54:55.840"
           }
@@ -1126052,9 +1126070,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:52:27Z",
-            "retrieved_at": "2026-11-16T17:52:27Z",
-            "source_timestamp": "2026-11-16T17:52:42.770",
+            "last_checked_at": "2026-12-03T09:53:55Z",
+            "retrieved_at": "2026-12-03T09:53:55Z",
+            "source_timestamp": "2026-12-03T09:53:55.085",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:58:41.230"
           }
@@ -1127729,9 +1127747,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:52:49Z",
-            "retrieved_at": "2026-11-16T17:52:49Z",
-            "source_timestamp": "2026-11-16T17:52:49.085",
+            "last_checked_at": "2026-12-03T09:54:01Z",
+            "retrieved_at": "2026-12-03T09:54:01Z",
+            "source_timestamp": "2026-12-03T09:54:01.354",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:43:46.390"
           }
@@ -1128448,9 +1128466,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:52:55Z",
-            "retrieved_at": "2026-11-16T17:52:55Z",
-            "source_timestamp": "2026-11-16T17:52:55.406",
+            "last_checked_at": "2026-12-03T09:54:07Z",
+            "retrieved_at": "2026-12-03T09:54:07Z",
+            "source_timestamp": "2026-12-03T09:54:07.637",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:58:46.630"
           }
@@ -1128976,9 +1128994,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:01Z",
-            "retrieved_at": "2026-11-16T17:53:01Z",
-            "source_timestamp": "2026-11-16T17:53:01.686",
+            "last_checked_at": "2026-12-03T09:54:13Z",
+            "retrieved_at": "2026-12-03T09:54:13Z",
+            "source_timestamp": "2026-12-03T09:54:14.229",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:45:01.133"
           }
@@ -1129548,9 +1129566,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:07Z",
-            "retrieved_at": "2026-11-16T17:53:07Z",
-            "source_timestamp": "2026-11-16T17:53:07.960",
+            "last_checked_at": "2026-12-03T09:54:20Z",
+            "retrieved_at": "2026-12-03T09:54:20Z",
+            "source_timestamp": "2026-12-03T09:54:20.505",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:59:07.653"
           }
@@ -1130672,9 +1130690,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:14Z",
-            "retrieved_at": "2026-11-16T17:53:14Z",
-            "source_timestamp": "2026-11-16T17:53:14.232",
+            "last_checked_at": "2026-12-03T09:54:26Z",
+            "retrieved_at": "2026-12-03T09:54:26Z",
+            "source_timestamp": "2026-12-03T09:54:26.764",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:48:09.370"
           }
@@ -1131467,9 +1131485,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:20Z",
-            "retrieved_at": "2026-11-16T17:53:20Z",
-            "source_timestamp": "2026-11-16T17:53:20.523",
+            "last_checked_at": "2026-12-03T09:54:32Z",
+            "retrieved_at": "2026-12-03T09:54:32Z",
+            "source_timestamp": "2026-12-03T09:54:33.035",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:48:09.577"
           }
@@ -1132312,9 +1132330,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:26Z",
-            "retrieved_at": "2026-11-16T17:53:26Z",
-            "source_timestamp": "2026-11-16T17:53:26.885",
+            "last_checked_at": "2026-12-03T09:54:39Z",
+            "retrieved_at": "2026-12-03T09:54:39Z",
+            "source_timestamp": "2026-12-03T09:54:39.299",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:48:12.837"
           }
@@ -1132942,9 +1132960,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:33Z",
-            "retrieved_at": "2026-11-16T17:53:33Z",
-            "source_timestamp": "2026-11-16T17:53:33.275",
+            "last_checked_at": "2026-12-03T09:54:45Z",
+            "retrieved_at": "2026-12-03T09:54:45Z",
+            "source_timestamp": "2026-12-03T09:54:45.559",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:49:25.943"
           }
@@ -1134992,9 +1135010,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:39Z",
-            "retrieved_at": "2026-11-16T17:53:39Z",
-            "source_timestamp": "2026-11-16T17:53:39.593",
+            "last_checked_at": "2026-12-03T09:54:51Z",
+            "retrieved_at": "2026-12-03T09:54:51Z",
+            "source_timestamp": "2026-12-03T09:54:51.830",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:50:46.483"
           }
@@ -1135821,9 +1135839,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:45Z",
-            "retrieved_at": "2026-11-16T17:53:45Z",
-            "source_timestamp": "2026-11-16T17:53:45.899",
+            "last_checked_at": "2026-12-03T09:54:58Z",
+            "retrieved_at": "2026-12-03T09:54:58Z",
+            "source_timestamp": "2026-12-03T09:54:58.089",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:51:46.637"
           }
@@ -1136429,9 +1136447,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:52Z",
-            "retrieved_at": "2026-11-16T17:53:52Z",
-            "source_timestamp": "2026-11-16T17:53:52.244",
+            "last_checked_at": "2026-12-03T09:55:04Z",
+            "retrieved_at": "2026-12-03T09:55:04Z",
+            "source_timestamp": "2026-12-03T09:55:04.410",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:52:30.600"
           }
@@ -1136998,9 +1137016,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:53:58Z",
-            "retrieved_at": "2026-11-16T17:53:58Z",
-            "source_timestamp": "2026-11-16T17:53:58.556",
+            "last_checked_at": "2026-12-03T09:55:10Z",
+            "retrieved_at": "2026-12-03T09:55:10Z",
+            "source_timestamp": "2026-12-03T09:55:10.686",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:53:38.087"
           }
@@ -1138306,9 +1138324,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:04Z",
-            "retrieved_at": "2026-11-16T17:54:04Z",
-            "source_timestamp": "2026-11-16T17:54:04.828",
+            "last_checked_at": "2026-12-03T09:55:16Z",
+            "retrieved_at": "2026-12-03T09:55:16Z",
+            "source_timestamp": "2026-12-03T09:55:16.976",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:54:00.640"
           }
@@ -1139269,9 +1139287,9 @@
           "nvd": {
             "completeness": "partial",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:11Z",
-            "retrieved_at": "2026-11-16T17:54:11Z",
-            "source_timestamp": "2026-11-16T17:54:11.147",
+            "last_checked_at": "2026-12-03T09:55:23Z",
+            "retrieved_at": "2026-12-03T09:55:23Z",
+            "source_timestamp": "2026-12-03T09:55:23.246",
             "status": "ok",
             "upstream_modified_at": "2026-08-04T05:16:29.020"
           }
@@ -1139895,9 +1139913,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:17Z",
-            "retrieved_at": "2026-11-16T17:54:17Z",
-            "source_timestamp": "2026-11-16T17:54:17.461",
+            "last_checked_at": "2026-12-03T09:55:29Z",
+            "retrieved_at": "2026-12-03T09:55:29Z",
+            "source_timestamp": "2026-12-03T09:55:29.512",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:54:32.267"
           }
@@ -1140481,9 +1140499,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:23Z",
-            "retrieved_at": "2026-11-16T17:54:23Z",
-            "source_timestamp": "2026-11-16T17:54:23.743",
+            "last_checked_at": "2026-12-03T09:55:35Z",
+            "retrieved_at": "2026-12-03T09:55:35Z",
+            "source_timestamp": "2026-12-03T09:55:35.789",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:00:10.620"
           }
@@ -1142616,9 +1142634,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:29Z",
-            "retrieved_at": "2026-11-16T17:54:29Z",
-            "source_timestamp": "2026-11-16T17:54:30.135",
+            "last_checked_at": "2026-12-03T09:55:42Z",
+            "retrieved_at": "2026-12-03T09:55:42Z",
+            "source_timestamp": "2026-12-03T09:55:42.070",
             "status": "ok",
             "upstream_modified_at": "2026-09-10T04:17:35.097"
           }
@@ -1144622,9 +1144640,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:36Z",
-            "retrieved_at": "2026-11-16T17:54:36Z",
-            "source_timestamp": "2026-11-16T17:54:36.614",
+            "last_checked_at": "2026-12-03T09:55:48Z",
+            "retrieved_at": "2026-12-03T09:55:48Z",
+            "source_timestamp": "2026-12-03T09:55:48.339",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:55:56.497"
           }
@@ -1145453,9 +1145471,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:42Z",
-            "retrieved_at": "2026-11-16T17:54:42Z",
-            "source_timestamp": "2026-11-16T17:54:42.960",
+            "last_checked_at": "2026-12-03T09:55:54Z",
+            "retrieved_at": "2026-12-03T09:55:54Z",
+            "source_timestamp": "2026-12-03T09:55:54.648",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:56:14.803"
           }
@@ -1146014,9 +1146032,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:49Z",
-            "retrieved_at": "2026-11-16T17:54:49Z",
-            "source_timestamp": "2026-11-16T17:54:49.237",
+            "last_checked_at": "2026-12-03T09:56:00Z",
+            "retrieved_at": "2026-12-03T09:56:00Z",
+            "source_timestamp": "2026-12-03T09:56:00.916",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T04:57:53.710"
           }
@@ -1146568,9 +1146586,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:54:55Z",
-            "retrieved_at": "2026-11-16T17:54:55Z",
-            "source_timestamp": "2026-11-16T17:54:55.514",
+            "last_checked_at": "2026-12-03T09:56:07Z",
+            "retrieved_at": "2026-12-03T09:56:07Z",
+            "source_timestamp": "2026-12-03T09:56:07.176",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:01:01.087"
           }
@@ -1147198,9 +1147216,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:01Z",
-            "retrieved_at": "2026-11-16T17:55:01Z",
-            "source_timestamp": "2026-11-16T17:55:01.814",
+            "last_checked_at": "2026-12-03T09:56:13Z",
+            "retrieved_at": "2026-12-03T09:56:13Z",
+            "source_timestamp": "2026-12-03T09:56:13.438",
             "status": "ok",
             "upstream_modified_at": "2026-08-06T05:16:37.827"
           }
@@ -1147744,9 +1147762,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:08Z",
-            "retrieved_at": "2026-11-16T17:55:08Z",
-            "source_timestamp": "2026-11-16T17:55:08.084",
+            "last_checked_at": "2026-12-03T09:56:19Z",
+            "retrieved_at": "2026-12-03T09:56:19Z",
+            "source_timestamp": "2026-12-03T09:56:19.736",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:00.547"
           }
@@ -1148280,9 +1148298,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:14Z",
-            "retrieved_at": "2026-11-16T17:55:14Z",
-            "source_timestamp": "2026-11-16T17:55:14.363",
+            "last_checked_at": "2026-12-03T09:56:25Z",
+            "retrieved_at": "2026-12-03T09:56:25Z",
+            "source_timestamp": "2026-12-03T09:56:26.004",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:02.970"
           }
@@ -1150498,9 +1150516,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:20Z",
-            "retrieved_at": "2026-11-16T17:55:20Z",
-            "source_timestamp": "2026-11-16T17:55:20.760",
+            "last_checked_at": "2026-12-03T09:56:32Z",
+            "retrieved_at": "2026-12-03T09:56:32Z",
+            "source_timestamp": "2026-12-03T09:56:32.268",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:27.533"
           }
@@ -1151545,9 +1151563,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:27Z",
-            "retrieved_at": "2026-11-16T17:55:27Z",
-            "source_timestamp": "2026-11-16T17:55:27.271",
+            "last_checked_at": "2026-12-03T09:56:38Z",
+            "retrieved_at": "2026-12-03T09:56:38Z",
+            "source_timestamp": "2026-12-03T09:56:38.562",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:28.500"
           }
@@ -1153091,9 +1153109,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:33Z",
-            "retrieved_at": "2026-11-16T17:55:33Z",
-            "source_timestamp": "2026-11-16T17:55:33.569",
+            "last_checked_at": "2026-12-03T09:56:44Z",
+            "retrieved_at": "2026-12-03T09:56:44Z",
+            "source_timestamp": "2026-12-03T09:56:44.886",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:15.733"
           }
@@ -1155489,9 +1155507,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:39Z",
-            "retrieved_at": "2026-11-16T17:55:39Z",
-            "source_timestamp": "2026-11-16T17:55:40.011",
+            "last_checked_at": "2026-12-03T09:56:51Z",
+            "retrieved_at": "2026-12-03T09:56:51Z",
+            "source_timestamp": "2026-12-03T09:56:51.209",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:19.340"
           }
@@ -1156525,9 +1156543,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:46Z",
-            "retrieved_at": "2026-11-16T17:55:46Z",
-            "source_timestamp": "2026-11-16T17:55:46.431",
+            "last_checked_at": "2026-12-03T09:56:57Z",
+            "retrieved_at": "2026-12-03T09:56:57Z",
+            "source_timestamp": "2026-12-03T09:56:57.470",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:19.843"
           }
@@ -1157395,9 +1157413,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:52Z",
-            "retrieved_at": "2026-11-16T17:55:52Z",
-            "source_timestamp": "2026-11-16T17:55:52.729",
+            "last_checked_at": "2026-12-03T09:57:03Z",
+            "retrieved_at": "2026-12-03T09:57:03Z",
+            "source_timestamp": "2026-12-03T09:57:03.739",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:33.460"
           }
@@ -1158947,9 +1158965,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:55:58Z",
-            "retrieved_at": "2026-11-16T17:55:58Z",
-            "source_timestamp": "2026-11-16T17:55:59.049",
+            "last_checked_at": "2026-12-03T09:57:09Z",
+            "retrieved_at": "2026-12-03T09:57:09Z",
+            "source_timestamp": "2026-12-03T09:57:10.040",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:20.797"
           }
@@ -1160921,9 +1160939,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:05Z",
-            "retrieved_at": "2026-11-16T17:56:05Z",
-            "source_timestamp": "2026-11-16T17:56:05.486",
+            "last_checked_at": "2026-12-03T09:57:16Z",
+            "retrieved_at": "2026-12-03T09:57:16Z",
+            "source_timestamp": "2026-12-03T09:57:16.320",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:24.687"
           }
@@ -1162936,9 +1162954,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:11Z",
-            "retrieved_at": "2026-11-16T17:56:11Z",
-            "source_timestamp": "2026-11-16T17:56:11.810",
+            "last_checked_at": "2026-12-03T09:57:22Z",
+            "retrieved_at": "2026-12-03T09:57:22Z",
+            "source_timestamp": "2026-12-03T09:57:22.613",
             "status": "ok",
             "upstream_modified_at": "2026-08-10T16:18:24.890"
           }
@@ -1163649,9 +1163667,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:18Z",
-            "retrieved_at": "2026-11-16T17:56:18Z",
-            "source_timestamp": "2026-11-16T17:56:18.070",
+            "last_checked_at": "2026-12-03T09:57:28Z",
+            "retrieved_at": "2026-12-03T09:57:28Z",
+            "source_timestamp": "2026-12-03T09:57:28.884",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:02:49.103"
           }
@@ -1164358,9 +1164376,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:24Z",
-            "retrieved_at": "2026-11-16T17:56:24Z",
-            "source_timestamp": "2026-11-16T17:56:24.476",
+            "last_checked_at": "2026-12-03T09:57:35Z",
+            "retrieved_at": "2026-12-03T09:57:35Z",
+            "source_timestamp": "2026-12-03T09:57:35.147",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:03:02.417"
           }
@@ -1164998,9 +1165016,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:30Z",
-            "retrieved_at": "2026-11-16T17:56:30Z",
-            "source_timestamp": "2026-11-16T17:56:30.788",
+            "last_checked_at": "2026-12-03T09:57:41Z",
+            "retrieved_at": "2026-12-03T09:57:41Z",
+            "source_timestamp": "2026-12-03T09:57:41.442",
             "status": "ok",
             "upstream_modified_at": "2026-06-17T05:20:03.057"
           }
@@ -1165982,9 +1166000,9 @@
           "nvd": {
             "completeness": "partial",
             "error": null,
-            "last_checked_at": "2026-11-16T17:56:37Z",
-            "retrieved_at": "2026-11-16T17:56:37Z",
-            "source_timestamp": "2026-11-16T17:56:37.093",
+            "last_checked_at": "2026-12-03T09:57:47Z",
+            "retrieved_at": "2026-12-03T09:57:47Z",
+            "source_timestamp": "2026-12-03T09:57:47.711",
             "status": "ok",
             "upstream_modified_at": "2026-09-10T04:17:37.410"
           }
@@ -1246227,7 +1246245,7 @@
           "status": "available"
         },
         "assigner_short_name": "DIVD",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1246673,9 +1246691,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:46Z",
-            "retrieved_at": "2026-12-02T05:19:46Z",
-            "source_timestamp": "2026-12-02T05:19:46.815",
+            "last_checked_at": "2026-12-03T09:45:11Z",
+            "retrieved_at": "2026-12-03T09:45:11Z",
+            "source_timestamp": "2026-12-03T09:45:11.359",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:17:41.930"
           }
@@ -1246827,7 +1246845,7 @@
           "status": "available"
         },
         "assigner_short_name": "DIVD",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1247298,9 +1247316,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:53Z",
-            "retrieved_at": "2026-12-02T05:19:53Z",
-            "source_timestamp": "2026-12-02T05:19:53.622",
+            "last_checked_at": "2026-12-03T09:45:17Z",
+            "retrieved_at": "2026-12-03T09:45:17Z",
+            "source_timestamp": "2026-12-03T09:45:17.797",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:17:43.117"
           }
@@ -1794400,7 +1794418,7 @@
           "status": "available"
         },
         "assigner_short_name": "Danfoss",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1794853,9 +1794871,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:59Z",
-            "retrieved_at": "2026-12-02T05:19:59Z",
-            "source_timestamp": "2026-12-02T05:20:00.063",
+            "last_checked_at": "2026-12-03T09:45:24Z",
+            "retrieved_at": "2026-12-03T09:45:24Z",
+            "source_timestamp": "2026-12-03T09:45:24.114",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:17:43.283"
           }
@@ -1795953,9 +1795971,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:22Z",
-            "retrieved_at": "2026-12-02T05:21:22Z",
-            "source_timestamp": "2026-12-02T05:21:23.136",
+            "last_checked_at": "2026-12-03T09:46:45Z",
+            "retrieved_at": "2026-12-03T09:46:45Z",
+            "source_timestamp": "2026-12-03T09:46:45.966",
             "status": "ok",
             "upstream_modified_at": "2026-11-21T05:18:10.650"
           }
@@ -1869517,7 +1869535,7 @@
           "status": "available"
         },
         "assigner_short_name": "juniper",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1869992,9 +1870010,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:44Z",
-            "retrieved_at": "2026-12-02T05:20:44Z",
-            "source_timestamp": "2026-12-02T05:20:44.785",
+            "last_checked_at": "2026-12-03T09:46:08Z",
+            "retrieved_at": "2026-12-03T09:46:08Z",
+            "source_timestamp": "2026-12-03T09:46:08.280",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:17:43.990"
           }
@@ -1898885,9 +1898903,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:27Z",
-            "retrieved_at": "2026-12-02T05:19:27Z",
-            "source_timestamp": "2026-12-02T05:19:27.489",
+            "last_checked_at": "2026-12-03T09:44:51Z",
+            "retrieved_at": "2026-12-03T09:44:51Z",
+            "source_timestamp": "2026-12-03T09:44:52.053",
             "status": "ok",
             "upstream_modified_at": "2026-11-30T20:55:31.557"
           }
@@ -1904359,9 +1904377,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:29Z",
-            "retrieved_at": "2026-12-02T05:21:29Z",
-            "source_timestamp": "2026-12-02T05:21:29.603",
+            "last_checked_at": "2026-12-03T09:46:52Z",
+            "retrieved_at": "2026-12-03T09:46:52Z",
+            "source_timestamp": "2026-12-03T09:46:52.258",
             "status": "ok",
             "upstream_modified_at": "2026-11-21T05:18:10.817"
           }
@@ -1904532,7 +1904550,7 @@
           "status": "available"
         },
         "assigner_short_name": "microsoft",
-        "cached": true,
+        "cached": false,
         "cna_assertions": {
           "assessments": [
             {
@@ -1904631,7 +1904649,7 @@
         "cve_id": "CVE-2026-124194",
         "data_version": "5.2",
         "date_published": "2026-11-10T18:22:22.493Z",
-        "date_updated": "2026-11-30T16:14:56.328Z",
+        "date_updated": "2026-12-02T19:36:28.392Z",
         "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
         "enrichment_availability": {
           "constructed_path_valid": true,
@@ -1904640,8 +1904658,8 @@
           "state": "available"
         },
         "error": null,
-        "etag": "W/\"e142b9d1bce0337e73fc052016f0fde4fe24f14a27e7491aa371561c24915e38\"",
-        "last_checked_at": "2026-11-30T20:47:12Z",
+        "etag": "W/\"2771d9f8cfb413ba85c889002412080bd11aa169e3ce28b4f0ea202e8325eb60\"",
+        "last_checked_at": "2026-12-03T09:44:39Z",
         "omitted_product_count": 0,
         "omitted_version_count": 0,
         "products": [
@@ -1904671,7 +1904689,7 @@
           }
         ],
         "record_page_url": "https://www.cve.org/CVERecord?id=CVE-2026-124194",
-        "record_sha256": "5acd25b9befefddca2699c03056373f38c341811a0623a1ec1d7b8a9c114cc73",
+        "record_sha256": "c7c8b5f704707b5afa915643d6b6b43c31fa49184fb09ce3e99a453de64574f4",
         "remediation_items": [
           {
             "attribution": "CVE List V5 CNA vendor-advisory",
@@ -1904681,7 +1904699,7 @@
             "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124194"
           }
         ],
-        "retrieved_at": "2026-11-30T20:47:12Z",
+        "retrieved_at": "2026-12-03T09:44:39Z",
         "severity": {
           "base_score": 6.5,
           "base_severity": "MEDIUM",
@@ -1905010,7 +1905028,7 @@
         "descriptions": [
           {
             "source": "cve_cna",
-            "source_updated_at": "2026-11-30T16:14:56.328Z",
+            "source_updated_at": "2026-12-02T19:36:28.392Z",
             "text": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network."
           },
           {
@@ -1905024,7 +1905042,7 @@
           "cve_id": "CVE-2026-124194",
           "cve_published_at": "2026-11-10T18:22:22.493Z",
           "cve_status": "PUBLISHED",
-          "cve_updated_at": "2026-11-30T16:14:56.328Z",
+          "cve_updated_at": "2026-12-02T19:36:28.392Z",
           "source_identifiers": {
             "cisa_kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "cve_list_v5": "https://www.cve.org/CVERecord?id=CVE-2026-124194",
@@ -1905107,9 +1905125,9 @@
           "cve_list_v5": {
             "completeness": "available",
             "error": null,
-            "retrieved_at": "2026-11-30T20:47:12Z",
+            "retrieved_at": "2026-12-03T09:44:39Z",
             "status": "ok",
-            "upstream_modified_at": "2026-11-30T16:14:56.328Z"
+            "upstream_modified_at": "2026-12-02T19:36:28.392Z"
           },
           "nvd": {
             "completeness": "available",
@@ -1905275,7 +1905293,7 @@
           "status": "available"
         },
         "assigner_short_name": "TYPO3",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1905922,9 +1905940,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:14Z",
-            "retrieved_at": "2026-12-02T05:19:14Z",
-            "source_timestamp": "2026-12-02T05:19:14.629",
+            "last_checked_at": "2026-12-03T09:44:39Z",
+            "retrieved_at": "2026-12-03T09:44:39Z",
+            "source_timestamp": "2026-12-03T09:44:39.429",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:03.370"
           }
@@ -1909175,9 +1909193,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:33Z",
-            "retrieved_at": "2026-12-02T05:19:33Z",
-            "source_timestamp": "2026-12-02T05:19:33.955",
+            "last_checked_at": "2026-12-03T09:44:58Z",
+            "retrieved_at": "2026-12-03T09:44:58Z",
+            "source_timestamp": "2026-12-03T09:44:58.387",
             "status": "ok",
             "upstream_modified_at": "2026-11-30T20:54:53.117"
           }
@@ -1909821,9 +1909839,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:35Z",
-            "retrieved_at": "2026-12-02T05:21:35Z",
-            "source_timestamp": "2026-12-02T05:21:35.988",
+            "last_checked_at": "2026-12-03T09:46:58Z",
+            "retrieved_at": "2026-12-03T09:46:58Z",
+            "source_timestamp": "2026-12-03T09:46:58.523",
             "status": "ok",
             "upstream_modified_at": "2026-11-21T05:18:11.013"
           }
@@ -1910461,9 +1910479,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:51Z",
-            "retrieved_at": "2026-12-02T05:20:51Z",
-            "source_timestamp": "2026-12-02T05:20:51.153",
+            "last_checked_at": "2026-12-03T09:46:14Z",
+            "retrieved_at": "2026-12-03T09:46:14Z",
+            "source_timestamp": "2026-12-03T09:46:14.579",
             "status": "ok",
             "upstream_modified_at": "2026-11-25T05:18:30.107"
           }
@@ -1911097,9 +1911115,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:57Z",
-            "retrieved_at": "2026-12-02T05:20:57Z",
-            "source_timestamp": "2026-12-02T05:20:57.525",
+            "last_checked_at": "2026-12-03T09:46:20Z",
+            "retrieved_at": "2026-12-03T09:46:20Z",
+            "source_timestamp": "2026-12-03T09:46:20.857",
             "status": "ok",
             "upstream_modified_at": "2026-11-27T15:25:22.903"
           }
@@ -1911910,9 +1911928,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:03Z",
-            "retrieved_at": "2026-12-02T05:21:03Z",
-            "source_timestamp": "2026-12-02T05:21:03.979",
+            "last_checked_at": "2026-12-03T09:46:27Z",
+            "retrieved_at": "2026-12-03T09:46:27Z",
+            "source_timestamp": "2026-12-03T09:46:27.172",
             "status": "ok",
             "upstream_modified_at": "2026-11-25T05:18:30.523"
           }
@@ -1912064,7 +1912082,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1912465,9 +1912483,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:06Z",
-            "retrieved_at": "2026-12-02T05:20:06Z",
-            "source_timestamp": "2026-12-02T05:20:06.467",
+            "last_checked_at": "2026-12-03T09:45:30Z",
+            "retrieved_at": "2026-12-03T09:45:30Z",
+            "source_timestamp": "2026-12-03T09:45:30.510",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:23.447"
           }
@@ -1912619,7 +1912637,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1913049,9 +1913067,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:12Z",
-            "retrieved_at": "2026-12-02T05:20:12Z",
-            "source_timestamp": "2026-12-02T05:20:12.819",
+            "last_checked_at": "2026-12-03T09:45:36Z",
+            "retrieved_at": "2026-12-03T09:45:36Z",
+            "source_timestamp": "2026-12-03T09:45:36.821",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:23.600"
           }
@@ -1913197,7 +1913215,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1913578,9 +1913596,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:19Z",
-            "retrieved_at": "2026-12-02T05:20:19Z",
-            "source_timestamp": "2026-12-02T05:20:19.236",
+            "last_checked_at": "2026-12-03T09:45:43Z",
+            "retrieved_at": "2026-12-03T09:45:43Z",
+            "source_timestamp": "2026-12-03T09:45:43.112",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:23.740"
           }
@@ -1913726,7 +1913744,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1914156,9 +1914174,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:25Z",
-            "retrieved_at": "2026-12-02T05:20:25Z",
-            "source_timestamp": "2026-12-02T05:20:25.595",
+            "last_checked_at": "2026-12-03T09:45:49Z",
+            "retrieved_at": "2026-12-03T09:45:49Z",
+            "source_timestamp": "2026-12-03T09:45:49.407",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:23.883"
           }
@@ -1914304,7 +1914322,7 @@
           "status": "available"
         },
         "assigner_short_name": "mitre",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1914685,9 +1914703,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:31Z",
-            "retrieved_at": "2026-12-02T05:20:31Z",
-            "source_timestamp": "2026-12-02T05:20:31.987",
+            "last_checked_at": "2026-12-03T09:45:55Z",
+            "retrieved_at": "2026-12-03T09:45:55Z",
+            "source_timestamp": "2026-12-03T09:45:55.682",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:24.030"
           }
@@ -1914833,7 +1914851,7 @@
           "status": "available"
         },
         "assigner_short_name": "GitHub_M",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -1915473,9 +1915491,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:20:38Z",
-            "retrieved_at": "2026-12-02T05:20:38Z",
-            "source_timestamp": "2026-12-02T05:20:38.394",
+            "last_checked_at": "2026-12-03T09:46:01Z",
+            "retrieved_at": "2026-12-03T09:46:01Z",
+            "source_timestamp": "2026-12-03T09:46:01.955",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:24.463"
           }
@@ -1916081,9 +1916099,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:10Z",
-            "retrieved_at": "2026-12-02T05:21:10Z",
-            "source_timestamp": "2026-12-02T05:21:10.355",
+            "last_checked_at": "2026-12-03T09:46:33Z",
+            "retrieved_at": "2026-12-03T09:46:33Z",
+            "source_timestamp": "2026-12-03T09:46:33.441",
             "status": "ok",
             "upstream_modified_at": "2026-11-24T15:17:20.847"
           }
@@ -1917176,9 +1917194,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:16Z",
-            "retrieved_at": "2026-12-02T05:21:16Z",
-            "source_timestamp": "2026-12-02T05:21:16.725",
+            "last_checked_at": "2026-12-03T09:46:39Z",
+            "retrieved_at": "2026-12-03T09:46:39Z",
+            "source_timestamp": "2026-12-03T09:46:39.706",
             "status": "ok",
             "upstream_modified_at": "2026-11-24T15:17:22.057"
           }
@@ -1917343,7 +1917361,7 @@
           "status": "available"
         },
         "assigner_short_name": "drupal",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [],
           "cwes": [
@@ -1917762,9 +1917780,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:40Z",
-            "retrieved_at": "2026-12-02T05:19:40Z",
-            "source_timestamp": "2026-12-02T05:19:40.365",
+            "last_checked_at": "2026-12-03T09:45:04Z",
+            "retrieved_at": "2026-12-03T09:45:04Z",
+            "source_timestamp": "2026-12-03T09:45:04.869",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:18:47.410"
           }
@@ -2104450,7 +2104468,7 @@
           "status": "available"
         },
         "assigner_short_name": "VulnCheck",
-        "cached": false,
+        "cached": true,
         "cna_assertions": {
           "assessments": [
             {
@@ -2104945,9 +2104963,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:19:20Z",
-            "retrieved_at": "2026-12-02T05:19:20Z",
-            "source_timestamp": "2026-12-02T05:19:21.095",
+            "last_checked_at": "2026-12-03T09:44:45Z",
+            "retrieved_at": "2026-12-03T09:44:45Z",
+            "source_timestamp": "2026-12-03T09:44:45.763",
             "status": "ok",
             "upstream_modified_at": "2026-12-01T20:19:12.590"
           }
@@ -2137374,9 +2137392,9 @@
           "nvd": {
             "completeness": "available",
             "error": null,
-            "last_checked_at": "2026-12-02T05:21:42Z",
-            "retrieved_at": "2026-12-02T05:21:42Z",
-            "source_timestamp": "2026-12-02T05:21:42.397",
+            "last_checked_at": "2026-12-03T09:47:04Z",
+            "retrieved_at": "2026-12-03T09:47:04Z",
+            "source_timestamp": "2026-12-03T09:47:04.819",
             "status": "ok",
             "upstream_modified_at": "2026-11-21T05:18:23.937"
           }
@@ -2176491,21 +2176509,21 @@
     }
   ],
   "schema_version": "1.0.0",
-  "snapshot_id": "20261202T053221Z_f6bccbf95403",
+  "snapshot_id": "20261203T095748Z_198018530c0f",
   "sources": {
     "cve": {
-      "content_sha256": "732cca479083c29e93dddc13893869e8468bda50687346f4f65d5f01309d90c5",
+      "content_sha256": "836db81816b0415e73744abbf60bb20407bedaefbf1e13520f9caf9d3f0a15ca",
       "error": "18 CVE records have truncated fields",
       "id": "cve-list-v5",
       "license": "CVE Program Terms of Use",
       "name": "CVE List V5",
-      "notes": "CVE is a registered trademark and the CVE List is copyright The MITRE Corporation. Use of CVE and the CVE List is subject to the CVE Program Terms of Use at https://www.cve.org/Legal/TermsOfUse. Any copy of CVE data must reproduce MITRE's copyright designation and that license. Incremental strategy=delta; fetched=13; reused=1797.",
+      "notes": "CVE is a registered trademark and the CVE List is copyright The MITRE Corporation. Use of CVE and the CVE List is subject to the CVE Program Terms of Use at https://www.cve.org/Legal/TermsOfUse. Any copy of CVE data must reproduce MITRE's copyright designation and that license. Incremental strategy=delta; fetched=6; reused=1804.",
       "parser_version": "1.0.0",
-      "retrieved_at": "2026-12-02T05:19:13Z",
+      "retrieved_at": "2026-12-03T09:44:39Z",
       "schema_version": "CVE Record Format 5.x (dataVersion on each record)",
       "source_published_at": "2025-10-21T18:43:58.429Z",
-      "source_revision": "2026-12-02T04:59:03.601Z",
-      "source_updated_at": "2026-12-01T19:38:34.840Z",
+      "source_revision": "2026-12-03T09:34:43.153Z",
+      "source_updated_at": "2026-12-03T04:56:58.998Z",
       "status": "degraded",
       "url": "https://github.com/CVEProject/cvelistV5"
     },
@@ -2176533,7 +2176551,7 @@
       "name": "CISA Known Exploited Vulnerabilities Catalog",
       "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
       "parser_version": "1.0.0",
-      "retrieved_at": "2026-12-02T05:19:12Z",
+      "retrieved_at": "2026-12-03T09:44:38Z",
       "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
       "source_published_at": "2026-11-30T19:44:39.2733Z",
       "source_revision": "2026.11.30",
@@ -2176547,9 +2176565,9 @@
       "id": "nvd",
       "license": "NVD-API-2.0",
       "name": "NVD CVE API 2.0",
-      "notes": "NVD CVE API 2.0 enrichment completed for the scheduled identifier set. Pending bounded backfill: 1086 identifiers. This product uses the NVD API but is not endorsed or certified by the NVD. NVD data is provided as-is. See https://nvd.nist.gov/ and https://nvd.nist.gov/developers/vulnerabilities.",
+      "notes": "NVD CVE API 2.0 enrichment completed for the scheduled identifier set. Pending bounded backfill: 1100 identifiers. This product uses the NVD API but is not endorsed or certified by the NVD. NVD data is provided as-is. See https://nvd.nist.gov/ and https://nvd.nist.gov/developers/vulnerabilities.",
       "parser_version": "1.0.0",
-      "retrieved_at": "2026-11-25T18:26:06Z",
+      "retrieved_at": "2026-11-26T18:07:27Z",
       "schema_version": "2.0",
       "source_published_at": null,
       "source_revision": "6d33d0b0c8c4a1a64cc9fd20b9a01020e0faa99d9f492cda3e0087a092e37373",
@@ -2176560,23 +2176578,23 @@
   },
   "status": "degraded",
   "summary": {
-    "bytes_transferred": 2029027,
-    "changed_cve_information": 813,
+    "bytes_transferred": 2007211,
+    "changed_cve_information": 831,
     "collector_commit_sha": "4e71d06091edffc6acd37f23861ecb49cfa74f14",
     "complete_records": 1792,
-    "cve_delta_log_sha256": "482d15a892a5f9421365985843c63ae0041377e83d55aeefd97abaf2b2903a2d",
-    "cve_delta_sha256": "5416b79528d33ba401c690dff792af1411dfb7772ab464e65b12723336e6a6c1",
+    "cve_delta_log_sha256": "f19486da124b07576184ccbcc69d65f86728c1424402a510597e5197881af31d",
+    "cve_delta_sha256": "d96bb1e8af6def2c71935f670ee70c902f14e862949524cae8dce96b52607cb3",
     "cve_enriched_ok": 1810,
-    "cve_fetched": 13,
-    "cve_reused": 1797,
+    "cve_fetched": 6,
+    "cve_reused": 1804,
     "cve_strategy": "delta",
     "cve_unavailable": 0,
-    "duration_ms": 789880,
+    "duration_ms": 792094,
     "entry_build_error_count": 0,
     "entry_build_errors": [],
     "epss_changes": 0,
     "epss_enabled": false,
-    "http_gets": 136,
+    "http_gets": 129,
     "http_heads": 1,
     "intelligence": {
       "records_missing_nvd": 0,
@@ -2176595,8 +2176613,8 @@
     "nvd_failed_requests": 0,
     "nvd_fetched": 120,
     "nvd_ok": 1810,
-    "nvd_pending_backfill": 1086,
-    "nvd_processing_ms": 785615,
+    "nvd_pending_backfill": 1100,
+    "nvd_processing_ms": 788383,
     "nvd_rate_limited": 0,
     "nvd_records_refreshed": 120,
     "nvd_requests_attempted": 120,
