@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+    "content_sha256": "7c7386ea07bfd9704f802f930eec81bf14f70f3f103cd441f1c9e14e60b2a27e",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-03T09:44:38Z",
+    "retrieved_at": "2026-12-04T16:36:49Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-11-30T19:44:39.2733Z",
-    "source_revision": "2026.11.30",
-    "source_updated_at": "2026-11-30T19:44:39.2733Z",
+    "source_published_at": "2026-12-03T17:50:29.3601Z",
+    "source_revision": "2026.12.03",
+    "source_updated_at": "2026-12-03T17:50:29.3601Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -37433,6 +37433,27 @@
       "truncated_fields": [],
       "vendor_project": "Acronis",
       "vulnerability_name": "Acronis Backup Incorrect Default Permissions Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-87887",
+      "cwes": [
+        "CWE-863"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-03",
+      "due_date": "2026-12-17",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "product": "Acronis Backup",
+      "record_sha256": "22915bfe72a43b06d2a95cd5cdbbef998d0384c02b6310cf2014ba1555a2c484",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Acronis",
+      "vulnerability_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
     },
     {
       "cve_id": "CVE-2026-87902",
