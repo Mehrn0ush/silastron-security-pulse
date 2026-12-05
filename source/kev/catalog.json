@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "7c7386ea07bfd9704f802f930eec81bf14f70f3f103cd441f1c9e14e60b2a27e",
+    "content_sha256": "ae395f250f83324e35fc64c4622d654a16646d6e0de9db652c7c74efc796d7e6",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-04T16:36:49Z",
+    "retrieved_at": "2026-12-05T16:46:08Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-03T17:50:29.3601Z",
-    "source_revision": "2026.12.03",
-    "source_updated_at": "2026-12-03T17:50:29.3601Z",
+    "source_published_at": "2026-12-04T18:49:17.5459Z",
+    "source_revision": "2026.12.04",
+    "source_updated_at": "2026-12-04T18:49:17.5459Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -34088,6 +34088,27 @@
       "vulnerability_name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-139934",
+      "cwes": [
+        "CWE-863"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "product": "Azure API Management (APIM)",
+      "record_sha256": "a0e9b7dab377f730ca3266ab0380a8b5dc33fdaccb90eeec9705c490ca74c7e0",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Microsoft",
+      "vulnerability_name": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-15409",
       "cwes": [
         "CWE-918"
@@ -37030,6 +37051,48 @@
       "truncated_fields": [],
       "vendor_project": "Cisco",
       "vulnerability_name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "cwes": [
+        "CWE-732"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "product": "PingIDM",
+      "record_sha256": "17abdc8b2460409b0b3b25508f4805e2314b975c2f01bd86e6cc7632400c83c8",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Ping Identity",
+      "vulnerability_name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "cwes": [
+        "CWE-281"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "product": "PingIDM",
+      "record_sha256": "7589c8d0560728984cd80a915ad3f14f3b79b358e84cca08f19fd081b484850b",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Ping Identity",
+      "vulnerability_name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
     },
     {
       "cve_id": "CVE-2026-8037",
