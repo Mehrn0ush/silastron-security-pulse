@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "9d3982cc8fc0afcd9911e4e17d11277024bd1e8467d2df3d61a71d2442f5c801",
+    "content_sha256": "7228122a57127d8b3c34851c9b7848351383c3b72fe76664c0be64951e95e55b",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-08T19:58:32Z",
+    "retrieved_at": "2026-12-09T23:00:32Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-08T17:37:16.9325Z",
-    "source_revision": "2026.12.08",
-    "source_updated_at": "2026-12-08T17:37:16.9325Z",
+    "source_published_at": "2026-12-09T20:16:27.4496Z",
+    "source_revision": "2026.12.09",
+    "source_updated_at": "2026-12-09T20:16:27.4496Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -33814,6 +33814,27 @@
       "vulnerability_name": "Apache Roller Deserialization of Untrusted Data Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-131530",
+      "cwes": [
+        "CWE-95"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "product": "Secure Email Gateway",
+      "record_sha256": "b260999add257c409313eb16e9a3a04e511ff6c67449e3dbb49aed9c4d3dbfd5",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Cisco",
+      "vulnerability_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-131914",
       "cwes": [
         "CWE-502"
@@ -34109,6 +34130,48 @@
       "vulnerability_name": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-142748",
+      "cwes": [
+        "CWE-94"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "product": ".NET Framework",
+      "record_sha256": "4701d4b1759e6800e6c6e4c2c4dae07c753c0f40096acac8536c60d3ed2b2707",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Microsoft",
+      "vulnerability_name": "Microsoft .NET Framework Code Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "cwes": [
+        "CWE-918"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://my.f5.com/manage/s/article/K000163962 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "product": "AI Guardrails and Red Team",
+      "record_sha256": "5d9ad210be60c5ca14ac69054db0a80195d81389ebca722798e39b6d151c02f4",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "F5",
+      "vulnerability_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-145693",
       "cwes": [
         "CWE-79"
@@ -34119,15 +34182,36 @@
       "forensic_triage": "Yes",
       "known_ransomware_campaign_use": "Unknown",
       "listed": true,
-      "notes": "Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "notes": "Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
       "product": "Exchange Server",
-      "record_sha256": "e246f5afb90c9e159b25f2213c683db2832bdbffcd25183b3aaf20c1d9bf27b6",
+      "record_sha256": "f6331314d2fae8e259a74b9204f33ac2aeae95c8fd9bca0401543586304df628",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "short_description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "truncated_fields": [],
       "vendor_project": "Microsoft",
       "vulnerability_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "cwes": [
+        "CWE-95"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://my.f5.com/manage/s/article/K000163963 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "product": "BIG-IP APM",
+      "record_sha256": "b5bf5b442fbaca80250f92f73dfa2d681ced3c6b8c80dec4d1c7e3a23add0477",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "F5",
+      "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
     },
     {
       "cve_id": "CVE-2026-15409",
@@ -35010,6 +35094,27 @@
       "truncated_fields": [],
       "vendor_project": "SmarterTools",
       "vulnerability_name": "SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-23871",
+      "cwes": [
+        "CWE-20"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "product": "WhatsApp",
+      "record_sha256": "8beabdc7e79063001e3dbfae7a27fcc66fbcd1df35bc48605d65ba487f56e0d3",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Meta Platforms",
+      "vulnerability_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
     },
     {
       "cve_id": "CVE-2026-24061",
@@ -36212,6 +36317,27 @@
       "truncated_fields": [],
       "vendor_project": "Google",
       "vulnerability_name": "Google Dawn Use-After-Free Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-52910",
+      "cwes": [
+        "CWE-362"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "product": "Kernel",
+      "record_sha256": "24375aeb4f84b92c62cf0c5245b279c490e4bf89946cd88a122379958cb14983",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Linux",
+      "vulnerability_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
     },
     {
       "cve_id": "CVE-2026-53266",
