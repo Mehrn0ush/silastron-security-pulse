@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/sa11y-monorepo/MAL-2024-10546.json","id":"MAL-2024-10546","m":"2024-11-27T00:34:40Z","n":"sa11y-monorepo","o":["ghsa-malware","ossf-package-analysis"],"p":"2024-11-10T09:37:50Z","s":"Malicious code in sa11y-monorepo (npm)","v":["2.2.1"]}]

@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@zgny/onboarding-consumer/MAL-2026-2597.json","id":"MAL-2026-2597","m":"2026-07-09T09:19:04Z","n":"@zgny/onboarding-consumer","o":["amazon-inspector","ghsa-malware","reversing-labs"],"p":"2026-04-13T15:25:22Z","s":"Malicious code in @zgny/onboarding-consumer (npm)","v":["99.9.1"]}]

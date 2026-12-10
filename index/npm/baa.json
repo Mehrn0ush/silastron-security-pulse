@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/baas-admin-sdk/MAL-2024-1800.json","id":"MAL-2024-1800","m":"2026-03-19T12:23:18Z","n":"baas-admin-sdk","o":["ghsa-malware","reversing-labs"],"p":"2024-06-25T12:29:11Z","s":"Malicious code in baas-admin-sdk (npm)","v":["1.9.9","0.9.9","99.9.9","9.9.9","20.1.0","20.0.0","1.0.0"]}]

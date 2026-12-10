@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@_wnpm/wnpm-cli/MAL-2026-2420.json","id":"MAL-2026-2420","m":"2026-04-07T14:41:19Z","n":"@_wnpm/wnpm-cli","o":["amazon-inspector","ossf-package-analysis"],"p":"2026-04-02T09:53:07Z","s":"Malicious code in @_wnpm/wnpm-cli (npm)","v":["1.0.0"]}]

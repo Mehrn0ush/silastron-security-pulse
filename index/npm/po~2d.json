@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/po-ops-local-dev/MAL-2026-5159.json","id":"MAL-2026-5159","m":"2026-07-10T16:55:50Z","n":"po-ops-local-dev","o":["amazon-inspector","ghsa-malware","ossf-package-analysis"],"p":"2026-06-02T11:20:40Z","s":"Malicious code in po-ops-local-dev (npm)","v":["99.9.1"]}]

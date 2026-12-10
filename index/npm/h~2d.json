@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/h-jsencrypt/MAL-2026-495.json","id":"MAL-2026-495","m":"2026-01-28T17:27:44Z","n":"h-jsencrypt","o":["amazon-inspector","ghsa-malware"],"p":"2026-01-23T18:12:42Z","s":"Malicious code in h-jsencrypt (npm)","v":["introduced 0"]}]

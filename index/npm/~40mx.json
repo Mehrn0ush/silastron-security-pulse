@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@mx-shared/utils/MAL-2026-2589.json","id":"MAL-2026-2589","m":"2026-04-23T20:50:49Z","n":"@mx-shared/utils","o":["amazon-inspector","ghsa-malware"],"p":"2026-04-13T15:25:22Z","s":"Malicious code in @mx-shared/utils (npm)","v":["introduced 0"]}]

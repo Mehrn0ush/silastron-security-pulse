@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@zkasm/zkevm-rom/MAL-2025-3228.json","id":"MAL-2025-3228","m":"2025-05-22T14:07:46Z","n":"@zkasm/zkevm-rom","o":["ghsa-malware","reversing-labs"],"p":"2025-04-17T04:37:30Z","s":"Malicious code in @zkasm/zkevm-rom (npm)","v":["6.0.1"]}]

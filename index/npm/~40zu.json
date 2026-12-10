@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@zuora-marketing/linting/MAL-2026-168.json","id":"MAL-2026-168","m":"2026-01-15T22:09:17Z","n":"@zuora-marketing/linting","o":["amazon-inspector","ossf-package-analysis"],"p":"2026-01-08T15:40:55Z","s":"Malicious code in @zuora-marketing/linting (npm)","v":["5.1.0","6.1.1"]}]

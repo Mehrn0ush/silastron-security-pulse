@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/do_not_install_this_is_a_test_package_norwegianwood/MAL-2023-266.json","id":"MAL-2023-266","m":"2023-07-26T23:58:46Z","n":"do_not_install_this_is_a_test_package_norwegianwood","o":["ghsa-malware"],"p":"2023-07-26T23:58:45Z","s":"Malicious code in do_not_install_this_is_a_test_package_norwegianwood (npm)","v":["introduced 0"]}]

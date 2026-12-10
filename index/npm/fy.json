@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/fyre-utils/MAL-2025-4830.json","id":"MAL-2025-4830","m":"2025-08-01T10:42:05Z","n":"fyre-utils","o":["ghsa-malware","reversing-labs"],"p":"2025-06-10T04:10:28Z","s":"Malicious code in fyre-utils (npm)","v":["1.0.0","2.0.0"]}]

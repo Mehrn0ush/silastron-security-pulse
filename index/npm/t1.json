@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/t10-xor-spawn-testmetest/MAL-2026-20347.json","id":"MAL-2026-20347","m":"2026-11-23T08:08:20Z","n":"t10-xor-spawn-testmetest","o":["amazon-inspector"],"p":"2026-11-23T08:08:20Z","s":"Malicious code in t10-xor-spawn-testmetest (npm)","v":["1.0.0"]}]

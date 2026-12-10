@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/teselagen-interval-tree/MAL-2025-47349.json","id":"MAL-2025-47349","m":"2025-09-18T04:14:28Z","n":"teselagen-interval-tree","o":["ghsa-malware","google-open-source-security"],"p":"2025-09-16T17:05:44Z","s":"Malicious code in teselagen-interval-tree (npm)","v":["1.1.2"]}]

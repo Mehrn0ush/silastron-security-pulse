@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/ribbon.js/MAL-2026-4152.json","id":"MAL-2026-4152","m":"2026-05-19T17:52:46Z","n":"ribbon.js","o":["amazon-inspector","ghsa-malware","google-open-source-security"],"p":"2026-05-19T00:00:00Z","s":"Malicious code in ribbon.js (npm)","v":["1.1.2"]}]

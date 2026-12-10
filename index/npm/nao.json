@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/naoi.js/MAL-2024-126.json","id":"MAL-2024-126","m":"2024-06-28T02:53:16Z","n":"naoi.js","o":["ghsa-malware","reversing-labs"],"p":"2024-01-17T10:44:24Z","s":"Malicious code in naoi.js (npm)","v":["2.15.2","2.15.3","2.15.0","2.15.1"]}]

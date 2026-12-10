@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/@zaxius/baileys/MAL-2026-18683.json","id":"MAL-2026-18683","m":"2026-11-19T05:20:23.360025569Z","n":"@zaxius/baileys","o":["amazon-inspector","ghsa-malware"],"p":"2026-10-26T00:00:00Z","s":"Malicious code in @zaxius/baileys (npm)","v":["1.0.1"]}]

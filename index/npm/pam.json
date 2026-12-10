@@ -1,0 +1,1 @@
+[{"f":"malicious/npm/pampipes/MAL-2026-5872.json","id":"MAL-2026-5872","m":"2026-07-20T13:16:58Z","n":"pampipes","o":["ghsa-malware","reversing-labs"],"p":"2026-06-16T06:09:11Z","s":"Malicious code in pampipes (npm)","v":["1.1.9","1.2.0","1.2.9","1.3.0"]}]
