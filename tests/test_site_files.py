@@ -299,7 +299,7 @@ class BudgetTests(unittest.TestCase):
         self.assertTrue(check_site_budget(root, self.budget)[0])
 
     def test_recorded_sizes_match_the_documented_current_files(self) -> None:
-        self.assertEqual(self.budget["allowlist"]["data/latest.json"], 63019924)
+        self.assertEqual(self.budget["allowlist"]["data/latest.json"], 84091084)
         self.assertEqual(self.budget["max_site_bytes"], 600_000_000)
         self.assertEqual(self.budget["max_malware_bytes"], 150_000_000)
 
