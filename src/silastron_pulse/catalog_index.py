@@ -186,6 +186,8 @@ def catalog_entry(record: dict[str, Any]) -> dict[str, Any]:
         "cvss_vector": severity.get("vector"),
         "epss_status": epss.get("status"),
         "epss_score": epss.get("score"),
+        "epss_percentile": epss.get("percentile"),
+        "epss_score_date": epss.get("score_date"),
         "short_description": kev.get("short_description"),
         "required_action": kev.get("required_action"),
         "due_date": kev.get("due_date"),

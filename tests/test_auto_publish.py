@@ -415,12 +415,58 @@ class AutoPublishHelperTests(AutoPublishFixtures):
         self.assertEqual(decision.outcome, "publish")
         self.assertEqual(decision.reason, "first_publish")
 
-    def test_epss_scores_are_rejected(self) -> None:
+    def test_epss_scores_are_accepted_when_cleared_and_attributed(self) -> None:
+        from silastron_pulse.adapters.epss import REDISTRIBUTION_CLEARED
+
+        self.assertTrue(REDISTRIBUTION_CLEARED)
         scored = deepcopy(self.snapshot)
-        scored["records"][0]["epss"]["score"] = 0.9
+        decision, _ = self._decide(scored)
+        self.assertIn(decision.outcome, {"publish", "skip"})
+        self.assertNotEqual(decision.reason, "epss_forbidden")
+
+    def test_epss_scores_without_attribution_are_rejected(self) -> None:
+        scored = deepcopy(self.snapshot)
+        scored["attribution"]["epss"] = "Silastron probability model"
+        scored["sources"]["epss"]["notes"] = "internal model"
         decision, _ = self._decide(scored)
         self.assertEqual(decision.outcome, "reject")
         self.assertEqual(decision.reason, "epss_forbidden")
+
+    def test_epss_score_without_percentile_is_rejected(self) -> None:
+        scored = deepcopy(self.snapshot)
+        scored["records"][0]["epss"]["percentile"] = None
+        decision, _ = self._decide(scored)
+        self.assertEqual(decision.outcome, "reject")
+        self.assertEqual(decision.reason, "epss_forbidden")
+
+    def test_epss_only_enrichment_publishes_when_kev_unchanged(self) -> None:
+        self._promote(self.snapshot)
+        later = deepcopy(self.snapshot)
+        later["generated_at"] = "2099-01-10T13:00:00Z"
+        later["collection_completed_at"] = "2099-01-10T13:00:00Z"
+        later["snapshot_id"] = "20990110T130000Z_epss"
+        for record in later["records"]:
+            record["epss"] = {
+                "status": "ok",
+                "cve_id": record["cve_id"],
+                "score": 0.42,
+                "percentile": 0.88,
+                "score_date": "2099-01-10",
+                "notes": later["attribution"]["epss"],
+            }
+            record["signals"]["estimated_exploitation_probability"] = {
+                "value": 0.42,
+                "percentile": 0.88,
+                "basis": "first_epss",
+                "status": "estimated",
+                "source": "https://www.first.org/epss",
+            }
+        later["sources"]["epss"]["status"] = "ok"
+        later["sources"]["epss"]["content_sha256"] = "e" * 64
+        later["summary"]["epss_enabled"] = True
+        decision, _ = self._decide(later)
+        self.assertEqual(decision.outcome, "publish")
+        self.assertEqual(decision.reason, "enrichment_update")
 
     def test_duplicate_cve_ids_are_rejected(self) -> None:
         dup = deepcopy(self.snapshot)

@@ -13,8 +13,8 @@ from silastron_pulse.page_chrome import csp, head_tags, subscribe_nav
 
 # Bump METHODOLOGY_REVISED when the text below changes (the sitemap lastmod comes from it);
 # tests fail until the hash and the date are both updated.
-METHODOLOGY_REVISED = "2026-11-14"
-METHODOLOGY_BODY_SHA256 = "11722d7fe937428bf89281c407f5dafe02f5e7ab2951a7831ceac25837717255"
+METHODOLOGY_REVISED = "2026-12-10"
+METHODOLOGY_BODY_SHA256 = "b1a190ada2fd7dad1cc30639f972dd86d35a2ff957087e6c4a481e2a4507e31e"
 _SIGNALS = (Path(__file__).with_name("_signals_list.html")).read_text(encoding="utf-8")
 
 _BODY = f"""
@@ -25,7 +25,7 @@ _BODY = f"""
   <li>CISA Known Exploited Vulnerabilities catalog (public domain, CC0 1.0).</li>
   <li>CVE List V5 records, including the CISA ADP (Vulnrichment) container for CVSS and SSVC.</li>
   <li>NVD API 2.0 enrichment. This product uses the NVD API but is not endorsed or certified by the NVD.</li>
-  <li>FIRST EPSS is <strong>not</strong> published, see the EPSS entry above.</li>
+  <li>FIRST EPSS scores and percentiles, credited at <a href="https://www.first.org/epss" rel="noopener noreferrer">https://www.first.org/epss</a>. This product is not endorsed by FIRST or Empirical Security.</li>
 </ul>
 <h2 id="provenance-heading">Collection, verification and publication</h2>
 <p>

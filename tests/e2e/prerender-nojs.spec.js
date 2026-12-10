@@ -28,14 +28,16 @@ test.describe("Pre-rendered home sections", () => {
     await expect(page.locator("#recent")).not.toContainText("JavaScript");
   });
 
-  test("EPSS is described as not published, with the reason", async ({ page }) => {
+  test("EPSS score and percentile are described as separate FIRST signals", async ({ page }) => {
     await page.goto("/methodology/");
-    await expect(page.locator("main")).toContainText("EPSS is currently not published here");
-    await expect(page.locator("main")).toContainText("explicit licence to redistribute");
-    await expect(page.locator("main")).toContainText("not a probability of zero");
+    await expect(page.locator("main")).toContainText("EPSS score");
+    await expect(page.locator("main")).toContainText("EPSS percentile");
+    await expect(page.locator("main")).toContainText("https://www.first.org/epss");
+    await expect(page.locator("main")).toContainText("not endorsed by FIRST or Empirical Security");
+    await expect(page.locator("main")).not.toContainText("EPSS is currently not published here");
     await page.goto("/");
-    await expect(page.locator("#recent-body")).toContainText("Disabled");
-    await expect(page.locator("#recent-body")).not.toContainText("Estimated");
+    await expect(page.locator("#recent thead")).toContainText("EPSS score");
+    await expect(page.locator("#recent thead")).toContainText("EPSS percentile");
   });
 
   test("methodology page renders with signals, sources and limits", async ({ page }) => {

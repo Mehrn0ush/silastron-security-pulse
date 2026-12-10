@@ -16,10 +16,9 @@ were taken on 2026-11-12. Source findings are in `docs/malware-source.md`.
   applies: they go in the sitemap (with real `lastmod`).
 - Existing guarantees I will keep: strict CSP meta (`default-src 'none'`, no inline
   script), Collect/Publish split, fail-closed decisions, no composite score.
-- **EPSS gating today**: the adapter is hard-disabled in code
-  (`pipeline.py:223`: `collect_epss(..., enabled=False)`, `epss_enabled: False` in the
-  summary); every record carries `unavailable_record`. It stays disabled pending
-  redistribution clearance (`constants.py:61`, `docs/limitations.md`). Not changed.
+- **EPSS**: enabled under `docs/licenses/first-epss-permission.md`. Score and
+  percentile stay separate; credit https://www.first.org/epss; no FIRST/Empirical
+  endorsement claim.
 - Published data volume is **already larger than the budget in the brief**:
   `pulse-state/published/` is **562 MB in 5,341 files** (snapshots/ 372 MB, `latest.json`
   63 MB, history/ 83 MB, cve/ 36 MB, `catalog-index.json` 7.8 MB). GitHub documents

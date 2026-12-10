@@ -84,9 +84,9 @@ Optional object written at promote time. It is **not** `snapshot.changes`.
 - `rows`: bounded field-level before/after values for added, removed, and core
   updates. `added_count`, `removed_count`, `updated_count`, and
   `enrichment_count` are full-catalog totals computed before `rows` is
-  truncated. Retrieval timestamps are ignored. EPSS is excluded while
-  redistribution remains disabled. Empty `changed_fields` is not a reason to
-  invent "Not applicable" values
+  truncated. Retrieval timestamps are ignored. EPSS score/percentile changes
+  may appear as enrichment when redistribution is cleared. Empty
+  `changed_fields` is not a reason to invent "Not applicable" values
 
 ## Snapshot v1 required fields
 

@@ -58,10 +58,12 @@ NVD_HOME_URL = "https://nvd.nist.gov/"
 NVD_API_DOCS_URL = "https://nvd.nist.gov/developers/vulnerabilities"
 NVD_USAGE_URL = "https://nvd.nist.gov/general/news/api-20-announcements"
 
-# FIRST EPSS — adapter remains disabled pending redistribution clearance.
+# FIRST EPSS — republished under the written determination in
+# docs/licenses/first-epss-permission.md.
 EPSS_HOME_URL = "https://www.first.org/epss"
 EPSS_DATA_URL = "https://www.first.org/epss/data"
 EPSS_API_URL = "https://api.first.org/data/v1/epss"
+EPSS_CSV_URL = "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz"
 EPSS_FAQ_URL = "https://www.first.org/epss/faq"
 # FIRST removed the #Usage-Agreement fragment. Current terms/attribution live on the FAQ.
 EPSS_USAGE_AGREEMENT_URL = EPSS_FAQ_URL
@@ -102,7 +104,7 @@ DEFAULT_LIMITS = {
     "max_snapshot_bytes": 100_000_000,
     "max_delta_bytes": 100_000_000,
     "max_cve_bytes": 3_000_000,
-    "max_epss_bytes": 2_000_000,
+    "max_epss_bytes": 40_000_000,
     "max_json_depth": 32,
     "max_kev_records": 3000,
     "max_cve_enrichments": 3000,
@@ -153,9 +155,13 @@ NVD_ATTRIBUTION = (
 )
 
 EPSS_ATTRIBUTION = (
-    "EPSS scores are not redistributed in this snapshot. FIRST currently "
-    "publishes scores for public use with requested attribution "
-    f"({EPSS_FAQ_URL} and {EPSS_DATA_URL}). That is not treated as a "
-    "redistribution license for a derived public JSON feed. "
+    "EPSS scores and percentiles are republished from FIRST / Empirical "
+    f"Security (source: {EPSS_HOME_URL}; data: {EPSS_DATA_URL}; FAQ: "
+    f"{EPSS_FAQ_URL}). The EPSS score is the estimated probability that "
+    "exploitation activity will be observed in the next 30 days. The EPSS "
+    "percentile is the share of scored CVEs at or below this score. These "
+    "are FIRST EPSS values, not Silastron scores. This product is not "
+    "endorsed by FIRST or Empirical Security. Written permission for this "
+    "republication is recorded in docs/licenses/first-epss-permission.md. "
     "Jacobs et al., Exploit Prediction Scoring System, DTRAP 2(3), 2021."
 )

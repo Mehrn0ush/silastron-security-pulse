@@ -220,7 +220,11 @@ def _collect_locked(
         previous_ids=previous_ids,
         persist=_nvd_checkpoint(state, config) if state is not None else None,
     )
-    epss = collect_epss([record.cve_id for record in kev.records], enabled=False)
+    epss = collect_epss(
+        [record.cve_id for record in kev.records],
+        fetcher,
+        config,
+    )
     entries, entry_build_errors = _build_entries(kev, cve, epss, nvd)
     if previous:
         previous_entries = _entries_from_snapshot(previous)
@@ -700,7 +704,7 @@ def _build_snapshot(
         "unavailable_records": sum(
             1 for item in records if item.get("completeness") == "unavailable"
         ),
-        "epss_enabled": False,
+        "epss_enabled": epss_meta.status != "disabled",
         "entry_build_error_count": len(entry_build_errors),
         "entry_build_errors": entry_build_errors[:20],
         "new_kev_entries": len(changes.new_kev_entries),
@@ -772,6 +776,7 @@ def _build_snapshot(
             "max_description_chars": config.max_description_chars,
             "max_cve_bytes": config.max_cve_bytes,
             "max_nvd_bytes": config.max_nvd_bytes,
+            "max_epss_bytes": config.max_epss_bytes,
             "stale_after_hours": config.stale_after_hours,
         },
         "sources": {

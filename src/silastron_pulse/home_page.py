@@ -433,12 +433,25 @@ def cvss_band(row: dict[str, Any]) -> str | None:
     return "low" if numeric > 0 else None
 
 
-def epss_label(row: dict[str, Any], epss_disabled: bool) -> str:
+def epss_score_label(row: dict[str, Any], epss_disabled: bool) -> str:
     if epss_disabled or row.get("epss_status") == "disabled":
         return "Disabled"
     if row.get("epss_status") == "ok" and row.get("epss_score") is not None:
-        return "Estimated " + as_text(row.get("epss_score"))
+        return as_text(row.get("epss_score"))
     return "Unavailable"
+
+
+def epss_percentile_label(row: dict[str, Any], epss_disabled: bool) -> str:
+    if epss_disabled or row.get("epss_status") == "disabled":
+        return "Disabled"
+    if row.get("epss_status") == "ok" and row.get("epss_percentile") is not None:
+        return as_text(row.get("epss_percentile"))
+    return "Unavailable"
+
+
+def epss_label(row: dict[str, Any], epss_disabled: bool) -> str:
+    """Compatibility wrapper; prefer score/percentile helpers for new UI."""
+    return epss_score_label(row, epss_disabled)
 
 
 def recent_row(row: dict[str, Any], epss_disabled: bool) -> Node:
@@ -467,7 +480,8 @@ def recent_row(row: dict[str, Any], epss_disabled: bool) -> Node:
         td("KEV added", as_text(row.get("kev_date_added"))),
         td("Completeness", el("span", {"class": pill}, completeness_label(row))),
         td("CVSS", *cvss_children, cls=f"severity-{band}" if band else None),
-        td("EPSS", epss_label(row, epss_disabled)),
+        td("EPSS score", epss_score_label(row, epss_disabled)),
+        td("EPSS percentile", epss_percentile_label(row, epss_disabled)),
         td("Sources", *source_links(row.get("links"))),
     )
 
@@ -692,10 +706,10 @@ def _epss_note(value: Any) -> Any:
     if "#Usage-Agreement" not in value and "FIRST EPSS Usage Agreement" not in value:
         return value
     return (
-        "EPSS is disabled in this snapshot. FIRST currently publishes scores for public use "
-        "with requested attribution (https://www.first.org/epss/faq). That is not a "
-        "redistribution license for this public JSON feed. The published snapshot still "
-        "contains a historic Usage Agreement URL that FIRST removed."
+        "This published snapshot still contains a historic FIRST Usage Agreement URL "
+        "that FIRST removed. Current EPSS republication uses "
+        "https://www.first.org/epss with the written determination in "
+        "docs/licenses/first-epss-permission.md."
     )
 
 
@@ -833,7 +847,12 @@ def render_sections(
         ("CVE source updated at", format_instant(cve.get("source_updated_at"))),
         ("EPSS source status", epss.get("status")),
         ("EPSS source note", _epss_note(epss.get("error") or epss.get("notes"))),
-        ("EPSS redistribution", "Disabled is not a zero probability." if epss_disabled else epss.get("status")),
+        (
+            "EPSS redistribution",
+            "Disabled is not a zero probability."
+            if epss_disabled
+            else "Score and percentile republished from https://www.first.org/epss; not endorsed by FIRST or Empirical Security.",
+        ),
     ]
     if preview_doc.get("note"):
         meta.append(("Consumer note", preview_doc.get("note")))
@@ -862,7 +881,9 @@ def render_sections(
     recent = [r for r in preview_doc.get("recent_kev_additions") or [] if isinstance(r, dict)]
     recent_note = (
         "CISA dateAdded recency for this published snapshot, not a published-to-published diff. KEV added is the "
-        "CISA date_added, not collection or publication time. EPSS: "
+        "CISA date_added, not collection or publication time. EPSS score and "
+        "percentile are FIRST values (https://www.first.org/epss), not "
+        "Silastron scores. EPSS: "
         + ("disabled" if epss_disabled else as_text(epss.get("status")))
     )
     rows = [recent_row(r, epss_disabled) for r in recent] or [

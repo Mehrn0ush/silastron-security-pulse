@@ -4,8 +4,9 @@ Public, read-only vulnerability intelligence pipeline for later consumption by
 Silastron.com. This repository does **not** access, modify, or deploy WordPress.
 
 The pipeline collects CISA Known Exploited Vulnerabilities (KEV) as the primary
-event source, enriches those CVE identifiers from the official CVE List V5, and
-keeps FIRST EPSS **disabled** until redistribution terms are approved.
+event source, enriches those CVE identifiers from the official CVE List V5 and
+optional NVD data, and republishes FIRST EPSS score and percentile under the
+written permission in [docs/licenses/first-epss-permission.md](docs/licenses/first-epss-permission.md).
 
 This preview never collapses confirmed exploitation, estimated probability,
 severity, product affectedness, and deployment exposure into a risk score.
@@ -18,7 +19,7 @@ severity, product affectedness, and deployment exposure into a risk score.
 - GitHub Pages publication: a successful scheduled Collect auto-starts Publish
   bound to that run ID. Manual `confirm=PUBLISH` with an explicit
   `collect_run_id` remains the fallback. Unchanged upstream data is a skip.
-- EPSS: **BLOCKED** for publication. See [docs/source-contracts.md](docs/source-contracts.md).
+- EPSS: **ENABLED** (score and percentile separate; credited to https://www.first.org/epss). See [docs/source-contracts.md](docs/source-contracts.md).
 
 ## Documentation
 

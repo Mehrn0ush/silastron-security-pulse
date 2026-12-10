@@ -230,7 +230,7 @@ class PreviewChangePresentationContractTests(unittest.TestCase):
         self.assertIn("textContent", js)
         self.assertNotIn("innerHTML", js)
         self.assertIn("presentEpssNote", js + PY)
-        self.assertIn("https://www.first.org/epss/faq", js + PY)
+        self.assertIn("https://www.first.org/epss", js + PY)
         self.assertIn("Missing field-level diffs are not treated as enrichment", js + PY)
         self.assertNotIn("Not applicable", js)
         self.assertNotIn("No displayable field differences.", js)
@@ -238,15 +238,18 @@ class PreviewChangePresentationContractTests(unittest.TestCase):
         self.assertIn("CNA-Reported Solution", js + PY)
         self.assertNotIn("See https://www.first.org/epss/#Usage-Agreement", js)
 
-    def test_epss_docs_do_not_claim_a_current_usage_agreement_license(self) -> None:
+    def test_epss_docs_record_written_permission_and_obsolete_usage_fragment(self) -> None:
         usage = (ROOT / "docs" / "licenses" / "first-epss-usage.txt").read_text(encoding="utf-8")
         contracts = (ROOT / "docs" / "source-contracts.md").read_text(encoding="utf-8")
+        permission = (ROOT / "docs" / "licenses" / "first-epss-permission.md").read_text(encoding="utf-8")
         self.assertIn("https://www.first.org/epss/faq", usage)
         self.assertIn("obsolete fragment", usage.lower())
         self.assertNotIn("are used under the FIRST EPSS Usage Agreement", usage)
         self.assertIn("https://www.first.org/epss/faq", contracts)
         self.assertIn("OBSOLETE", contracts)
-        self.assertIn("does not claim a current EPSS", contracts)
+        self.assertIn("first-epss-permission.md", contracts)
+        self.assertIn("Jay Jacobs", permission)
+        self.assertIn("https://www.first.org/epss", permission)
 
 
 if __name__ == "__main__":

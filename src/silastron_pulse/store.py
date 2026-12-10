@@ -616,6 +616,8 @@ def _preview_row(record: dict[str, Any], change: str, sources: dict[str, Any]) -
         "cvss_base_score": severity.get("base_score"),
         "epss_status": epss.get("status"),
         "epss_score": epss.get("score"),
+        "epss_percentile": epss.get("percentile"),
+        "epss_score_date": epss.get("score_date"),
         "truncated_fields": truncated,
         "partial": bool(truncated) or cve.get("status") != "ok",
         "completeness": record.get("completeness")
