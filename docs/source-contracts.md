@@ -94,38 +94,36 @@ HTTP 200, 18,335 bytes, `RateLimit-Limit: 25000`. Bulk `GET /cve` is
 Secretariat-only. The API is therefore still one request per KEV ID and adds a
 host this pipeline does not allowlist. It is not used.
 
-## 3. FIRST EPSS — BLOCKED for publication
+## 3. FIRST EPSS — ENABLED under written permission
 
 | Item | Value | Status |
 | --- | --- | --- |
 | Home | https://www.first.org/epss | VERIFIED |
 | Data page | https://www.first.org/epss/data | VERIFIED 2026-10-24 |
 | API | https://api.first.org/data/v1/epss | VERIFIED documentation |
-| Daily CSV | https://epss.empiricalsecurity.com/epss_scores-current.csv.gz | VERIFIED documentation |
+| Daily CSV | https://epss.empiricalsecurity.com/epss_scores-current.csv.gz | VERIFIED; used in production collection |
 | FAQ / current terms | https://www.first.org/epss/faq — scores published freely; attribution requested | VERIFIED 2026-10-24 |
 | Historic "Usage Agreement" fragment | https://www.first.org/epss/#Usage-Agreement | OBSOLETE — FIRST removed the fragment |
-| Explicit redistribution license for derived public JSON feeds | Not found | BLOCKED |
+| Written permission for site + JSON snapshot republication | docs/licenses/first-epss-permission.md | RECORDED 2026-12-10 |
 
-FIRST currently says scores are published freely for public use and requests
-attribution. That is **not** treated as permission to republish scores in a
-public GitHub Pages JSON snapshot that third parties, including a future
-WordPress theme, will consume. This project does not claim a current EPSS
-redistribution license.
+Jay Jacobs (FIRST / Empirical Security) confirmed in writing that showing EPSS
+scores and percentiles on the public site and including them in downloadable
+JSON snapshots is permitted, that historical snapshots are fine, and that
+keeping EPSS, KEV, and CVSS separate is the preferred presentation. Until
+FIRST publishes clearer licensing terms, that email is the written permission.
 
 Adapter: `src/silastron_pulse/adapters/epss.py`  
-`REDISTRIBUTION_CLEARED = False`  
-Parser helpers are tested against fixtures only.
+`REDISTRIBUTION_CLEARED = True`  
+Do not toggle by environment variable. Collection uses the daily CSV joined to
+KEV identifiers only. EPSS failure stays `unavailable` / `degraded` and never
+blocks verified KEV publication.
 
-To enable later, the repository owner must document a written determination
-that displaying and redistributing EPSS scores in this public JSON feed is
-permitted, then change the blocker in code through a reviewed pull request.
-Do not enable by environment variable.
+Presentation obligations:
 
-Remaining technical blockers after a rights decision (do not treat as
-permission): FIRST still does not publish an explicit redistribution license
-for derived public JSON feeds; daily CSV gzip is larger than
-`max_epss_bytes` (2_000_000); the API `cve` parameter is capped at 2000
-characters so KEV-sized batches must use the CSV.
+- Credit https://www.first.org/epss.
+- Keep score and percentile separate.
+- Do not relabel EPSS as Silastron scores.
+- Do not claim FIRST or Empirical Security endorsement.
 
 ## Correlation policy
 

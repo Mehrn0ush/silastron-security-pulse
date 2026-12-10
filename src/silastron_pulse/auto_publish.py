@@ -346,7 +346,9 @@ def evaluate_publication(
         )
 
     if published is not None and (
-        enrichment_improved(published, candidate) or _intelligence_improved(published, candidate)
+        enrichment_improved(published, candidate)
+        or _intelligence_improved(published, candidate)
+        or _epss_changed(published, candidate)
     ):
         return PublicationDecision(
             outcome="publish",
@@ -357,8 +359,10 @@ def evaluate_publication(
             details=details,
         )
 
-    if _upstream_identity(candidate) == _upstream_identity(published) and not _semantic_intelligence_changed(
-        published, candidate
+    if (
+        _upstream_identity(candidate) == _upstream_identity(published)
+        and not _semantic_intelligence_changed(published, candidate)
+        and not _epss_changed(published, candidate)
     ):
         return PublicationDecision(
             outcome="skip",
@@ -443,19 +447,48 @@ def _stale_after_hours(_candidate: dict[str, Any], override: int | None) -> int:
 
 def _epss_block_reason(candidate: dict[str, Any]) -> str | None:
     summary = candidate.get("summary") or {}
-    if not REDISTRIBUTION_CLEARED and summary.get("epss_enabled") is True:
-        return "EPSS is enabled on the candidate; redistribution is not approved"
     epss = (candidate.get("sources") or {}).get("epss") or {}
-    if epss.get("status") not in {"disabled", "unavailable"}:
-        return f"EPSS source status {epss.get('status')!r} is not disabled"
+    attribution = ((candidate.get("attribution") or {}).get("epss") or "")
+    notes = epss.get("notes") or ""
+    rights_blob = f"{attribution} {notes}"
+    if not REDISTRIBUTION_CLEARED:
+        if summary.get("epss_enabled") is True:
+            return "EPSS is enabled on the candidate; redistribution is not approved"
+        if epss.get("status") not in {"disabled", "unavailable"}:
+            return f"EPSS source status {epss.get('status')!r} is not disabled"
+        for record in candidate.get("records") or []:
+            payload = record.get("epss") or {}
+            if payload.get("score") is not None or payload.get("percentile") is not None:
+                return f"{record.get('cve_id')} contains an EPSS score"
+            if (record.get("signals") or {}).get("estimated_exploitation_probability", {}).get(
+                "value"
+            ) is not None:
+                return f"{record.get('cve_id')} contains an EPSS probability value"
+        return None
+    if epss.get("status") == "disabled":
+        return "EPSS remains disabled despite redistribution clearance"
+    if "https://www.first.org/epss" not in rights_blob:
+        return "EPSS attribution must credit https://www.first.org/epss"
+    if "not endorsed" not in rights_blob.lower():
+        return "EPSS notes must state FIRST or Empirical Security do not endorse this product"
     for record in candidate.get("records") or []:
         payload = record.get("epss") or {}
-        if payload.get("score") is not None or payload.get("percentile") is not None:
-            return f"{record.get('cve_id')} contains an EPSS score"
-        if (record.get("signals") or {}).get("estimated_exploitation_probability", {}).get(
-            "value"
-        ) is not None:
-            return f"{record.get('cve_id')} contains an EPSS probability value"
+        score = payload.get("score")
+        percentile = payload.get("percentile")
+        if score is None and percentile is None:
+            continue
+        if payload.get("status") != "ok":
+            return f"{record.get('cve_id')} has EPSS values without status=ok"
+        if score is None or percentile is None:
+            return (
+                f"{record.get('cve_id')} must publish EPSS score and percentile together"
+            )
+        probability = (record.get("signals") or {}).get("estimated_exploitation_probability") or {}
+        if probability.get("value") is not None and probability.get("basis") not in {
+            None,
+            "first_epss",
+        }:
+            return f"{record.get('cve_id')} must not relabel EPSS under another basis"
     return None
 
 
@@ -506,6 +539,7 @@ def _upstream_identity(snapshot: dict[str, Any]) -> tuple[object, ...]:
     summary = snapshot.get("summary") or {}
     ids = tuple(item.get("cve_id") for item in snapshot.get("records") or [])
     nvd = sources.get("nvd") or {}
+    epss = sources.get("epss") or {}
     intelligence = summary.get("intelligence") if isinstance(summary.get("intelligence"), dict) else {}
     return (
         kev.get("content_sha256"),
@@ -513,6 +547,9 @@ def _upstream_identity(snapshot: dict[str, Any]) -> tuple[object, ...]:
         cve.get("source_revision"),
         nvd.get("content_sha256"),
         nvd.get("source_revision"),
+        epss.get("content_sha256"),
+        epss.get("source_revision"),
+        summary.get("epss_enabled"),
         summary.get("complete_records"),
         summary.get("partial_records"),
         summary.get("unavailable_records"),
@@ -524,6 +561,31 @@ def _upstream_identity(snapshot: dict[str, Any]) -> tuple[object, ...]:
         intelligence.get("records_with_vendor_advisory"),
         ids,
     )
+
+
+def _epss_semantic(snapshot: dict[str, Any]) -> list[tuple[object, ...]]:
+    rows: list[tuple[object, ...]] = []
+    for record in snapshot.get("records") or []:
+        if not isinstance(record, dict):
+            continue
+        epss = record.get("epss") if isinstance(record.get("epss"), dict) else {}
+        rows.append(
+            (
+                record.get("cve_id"),
+                epss.get("status"),
+                epss.get("score"),
+                epss.get("percentile"),
+                epss.get("score_date"),
+            )
+        )
+    return rows
+
+
+def _epss_changed(published: dict[str, Any], candidate: dict[str, Any]) -> bool:
+    """True when EPSS score/percentile/status semantics changed for unchanged KEV."""
+    if kev_digest(published) != kev_digest(candidate):
+        return False
+    return _epss_semantic(published) != _epss_semantic(candidate)
 
 
 def _intelligence_coverage(snapshot: dict[str, Any]) -> tuple[int, ...]:

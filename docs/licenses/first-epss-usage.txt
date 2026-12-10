@@ -1,28 +1,29 @@
-FIRST EPSS terms (not currently redistributed by this project)
+FIRST EPSS terms for Silastron Security Pulse
 Current source: https://www.first.org/epss/faq
-Also: https://www.first.org/epss/data
+Also: https://www.first.org/epss/data and https://www.first.org/epss
+Daily CSV: https://epss.empiricalsecurity.com/epss_scores-current.csv.gz
 Historic source (obsolete fragment): https://www.first.org/epss/#Usage-Agreement
-Historic text captured via ScanCode LicenseDB first-epss-usage on 2026-10-21.
 
-FIRST's current FAQ (retrieved 2026-10-24) states that EPSS scores are
-published freely via CSV download and API with no registration required, and
-that attribution is requested when EPSS data is used in publications or
-products. That is not treated as a redistribution license for a derived
-public JSON snapshot.
+Written permission for displaying EPSS scores and percentiles on the public
+site and including them in downloadable JSON snapshots is recorded in
+docs/licenses/first-epss-permission.md (email from Jay Jacobs, recorded
+2026-12-10). Until FIRST publishes clearer licensing terms, that email is the
+written permission for those uses.
 
-Historic Usage Agreement text (the live #Usage-Agreement fragment is gone):
+Product obligations from that determination:
 
-EPSS is an emerging standard developed by a volunteer group of researchers,
-practitioners, academics and government personnel. We grant the use of EPSS
-scores freely to the public, subject to the conditions below. We reserve the
-right to update the model and these webpages periodically, as necessary,
-though we will make every attempt to provide sufficient notice to users in
-the event of material changes. While membership in the EPSS SIG is not
-required to use or implement EPSS, however, we ask that if you are using
-EPSS, that you provide appropriate attribution where possible. EPSS can be
-cited either from this website (e.g. "See EPSS at https://www.first.org/epss),
-or as: Jay Jacobs, Sasha Romanosky, Benjamin Edwards, Michael Roytman,
+- Do not relabel EPSS scores or percentiles as Silastron scores.
+- Keep score (30-day exploitation-activity probability) and percentile
+  (share of scored CVEs at or below this one) clearly separate.
+- Do not suggest FIRST or Empirical Security endorses the dashboard.
+- Credit https://www.first.org/epss as the source.
+- If a derived score is ever sold or distributed, note EPSS as an input and
+  link https://www.first.org/epss.
+
+FIRST FAQ (retrieved 2026-10-24) states that EPSS scores are published freely
+via CSV download and API with no registration required, and that attribution
+is requested when EPSS data is used in publications or products.
+
+Citation: Jay Jacobs, Sasha Romanosky, Benjamin Edwards, Michael Roytman,
 Idris Adjerid, (2021), Exploit Prediction Scoring System, Digital Threats
-Research and Practice, 2(3)
-
-This project does not currently redistribute EPSS scores.
+Research and Practice, 2(3).

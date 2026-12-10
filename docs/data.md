@@ -14,7 +14,7 @@ Every file under the site root, its source, licence and attribution. Sizes are b
 | `/cve/<ID>/`, `/`, `/methodology/` | Pages | Text by Silastron; data as above |
 | `/sitemap.xml`, `/robots.txt`, `/feed.xml`, `/kev/feed.xml`, `/build.json` | Discovery and build identity | Silastron |
 
-Attribution: "This product uses the NVD API but is not endorsed or certified by the NVD." EPSS is not published.
+Attribution: "This product uses the NVD API but is not endorsed or certified by the NVD." EPSS score and percentile are republished from https://www.first.org/epss; this product is not endorsed by FIRST or Empirical Security.
 
 ## Malicious packages (`/malware/`)
 

@@ -1,8 +1,8 @@
 """UTF-8 CSV helpers with spreadsheet formula-injection protection.
 
 The explorer exports in the browser using the same quoting and sanitization
-rules. Unavailable values stay explicit. EPSS columns are omitted while EPSS
-publication remains disabled.
+rules. Unavailable values stay explicit. EPSS score and percentile are
+separate columns when present.
 """
 
 from __future__ import annotations
@@ -29,6 +29,10 @@ CSV_COLUMNS = (
     "cvss_base_score",
     "cvss_severity_status",
     "cvss_vector",
+    "epss_score",
+    "epss_percentile",
+    "epss_score_date",
+    "epss_status",
     "cve_state",
     "cve_description",
     "remediation_status",

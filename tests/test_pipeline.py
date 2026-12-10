@@ -35,7 +35,10 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(status["promoted"])
         snapshot = result.snapshot
         assert snapshot is not None
-        self.assertEqual(snapshot["sources"]["epss"]["status"], "disabled")
+        self.assertEqual(snapshot["sources"]["epss"]["status"], "ok")
+        self.assertTrue(snapshot["summary"]["epss_enabled"])
+        self.assertIsNotNone(snapshot["records"][0]["epss"]["score"])
+        self.assertIsNotNone(snapshot["records"][0]["epss"]["percentile"])
         self.assertIsNone(snapshot["composite_risk_score"])
         self.assertEqual(snapshot["records"][0]["cve_id"], "CVE-2099-0001")
         self.assertTrue(

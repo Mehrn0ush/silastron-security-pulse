@@ -10,7 +10,7 @@ CVE List V5 delta.json / deltaLog / raw ─┴──► CVE adapter
                                       │
 NVD CVE API 2.0 ──► optional NVD adapter ─┘
                                       │
-FIRST EPSS ──► disabled adapter ──────┘
+FIRST EPSS CSV ──► optional EPSS adapter ─┘
                                       │
                                       ▼
                          snapshot builder + change diff
@@ -30,8 +30,9 @@ Persistent layout is documented in [collection-state.md](collection-state.md).
 
 1. **KEV is the event source.** CVE List V5 is enrichment for KEV identifiers
    only. The pipeline never invents CVE relationships.
-2. **EPSS is implemented but disabled.** Public availability is not treated as
-   a redistribution right.
+2. **EPSS is optional enrichment under written permission.** Score and
+   percentile are republished from FIRST with attribution; failure never blocks
+   KEV. See [licenses/first-epss-permission.md](licenses/first-epss-permission.md).
 3. **Stdlib-only runtime.** The collector uses Python 3.11+ with no third-party
    packages, reducing supply-chain surface.
 4. **Collection and publication are separate workflows.** A failed collect

@@ -1,6 +1,8 @@
 # Known limitations
 
-- EPSS scores are not published. **BLOCKED** pending redistribution clearance.
+- EPSS score and percentile are republished under
+  [licenses/first-epss-permission.md](licenses/first-epss-permission.md). Missing
+  EPSS for a CVE is unavailable, never zero, and never blocks KEV publication.
 - CVE enrichment uses GitHub raw files from cvelistV5. Initial-subset rate-limit
   behavior at ~1,754 requests is **UNVERIFIED** in Actions. Excess failures fail
   the run. Incremental runs do not repeat that poll.

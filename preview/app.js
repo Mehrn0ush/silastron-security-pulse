@@ -468,17 +468,28 @@
     anchor.textContent = label;
   }
 
-  function epssLabel(row) {
-    if (epssDisabled) {
+  function epssScoreLabel(row) {
+    if (epssDisabled || row.epss_status === "disabled") {
       return "Disabled";
     }
     if (row.epss_status === "ok" && row.epss_score !== null && row.epss_score !== undefined) {
-      return "Estimated " + asText(row.epss_score);
-    }
-    if (row.epss_status === "disabled") {
-      return "Disabled";
+      return asText(row.epss_score);
     }
     return "Unavailable";
+  }
+
+  function epssPercentileLabel(row) {
+    if (epssDisabled || row.epss_status === "disabled") {
+      return "Disabled";
+    }
+    if (row.epss_status === "ok" && row.epss_percentile !== null && row.epss_percentile !== undefined) {
+      return asText(row.epss_percentile);
+    }
+    return "Unavailable";
+  }
+
+  function epssLabel(row) {
+    return epssScoreLabel(row);
   }
 
   function completenessLabel(row) {
@@ -544,10 +555,9 @@
       return value;
     }
     return (
-      "EPSS is disabled in this snapshot. FIRST currently publishes scores for public use " +
-      "with requested attribution (https://www.first.org/epss/faq). That is not a " +
-      "redistribution license for this public JSON feed. The published snapshot still " +
-      "contains a historic Usage Agreement URL that FIRST removed."
+      "This published snapshot still contains a historic FIRST Usage Agreement URL that FIRST removed. " +
+      "Current EPSS republication uses https://www.first.org/epss under the written determination " +
+      "recorded for this project."
     );
   }
 
@@ -733,6 +743,10 @@
     "cvss_base_score",
     "cvss_severity_status",
     "cvss_vector",
+    "epss_score",
+    "epss_percentile",
+    "epss_score_date",
+    "epss_status",
     "cve_state",
     "cve_description",
     "remediation_status",
@@ -1004,9 +1018,12 @@
         cvss.appendChild(mark);
       }
       tr.appendChild(cvss);
-      var epss = labeledCell("EPSS");
-      epss.textContent = epssLabel(row);
-      tr.appendChild(epss);
+      var epssScore = labeledCell("EPSS score");
+      epssScore.textContent = epssScoreLabel(row);
+      tr.appendChild(epssScore);
+      var epssPercentile = labeledCell("EPSS percentile");
+      epssPercentile.textContent = epssPercentileLabel(row);
+      tr.appendChild(epssPercentile);
       var links = labeledCell("Sources");
       addLink(links, row.links && row.links.cve_record, "CVE record");
       addLink(links, row.links && row.links.kev_catalog, "KEV catalog");
@@ -2106,7 +2123,12 @@
       appendDataStatus("NVD retrieved at", formatInstant(nvdStatus.retrieved_at));
       appendMeta("EPSS source status", epss.status);
       appendMeta("EPSS source note", presentEpssNote(epss.error || epss.notes));
-      appendMeta("EPSS redistribution", epssDisabled ? "Disabled is not a zero probability." : asText(epss.status));
+      appendMeta(
+        "EPSS redistribution",
+        epssDisabled
+          ? "Disabled is not a zero probability."
+          : "Score and percentile republished from https://www.first.org/epss; not endorsed by FIRST or Empirical Security."
+      );
       if (preview && preview.note) {
         appendMeta("Consumer note", preview.note);
       }

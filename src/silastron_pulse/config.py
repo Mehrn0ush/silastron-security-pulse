@@ -57,6 +57,7 @@ class PulseConfig:
     max_cve_failures_ratio: float
     max_cve_failures_absolute: int
     max_nvd_bytes: int
+    max_epss_bytes: int
     nvd_min_interval_ms: int
     nvd_ok_ttl_hours: int
     nvd_retry_ttl_hours: int
@@ -202,6 +203,12 @@ class PulseConfig:
                 defaults["max_nvd_bytes"],
                 minimum=1024,
                 maximum=5_000_000,
+            ),
+            max_epss_bytes=_int_env(
+                "PULSE_MAX_EPSS_BYTES",
+                defaults["max_epss_bytes"],
+                minimum=1024,
+                maximum=80_000_000,
             ),
             nvd_min_interval_ms=_int_env(
                 "PULSE_NVD_MIN_INTERVAL_MS",

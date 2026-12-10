@@ -169,11 +169,20 @@ class ComparisonTests(unittest.TestCase):
 
 
 class EpssTests(unittest.TestCase):
-    def test_epss_score_is_never_rendered_while_disabled(self) -> None:
-        out = sections(preview=preview(rows=[row(epss_status="ok", epss_score=0.97)]))
-        self.assertNotIn("0.97", out["recent-body"])
+    def test_epss_score_and_percentile_render_as_separate_cells(self) -> None:
+        out = sections(
+            preview=preview(
+                rows=[row(epss_status="ok", epss_score=0.97, epss_percentile=0.99)],
+                summary={"epss_enabled": True},
+                sources={"epss": {"status": "ok"}, "kev": {}, "cve": {}},
+            )
+        )
+        self.assertIn("0.97", out["recent-body"])
+        self.assertIn("0.99", out["recent-body"])
+        self.assertIn("EPSS score", out["recent-body"])
+        self.assertIn("EPSS percentile", out["recent-body"])
         self.assertNotIn("Estimated", out["recent-body"])
-        self.assertIn("Disabled", out["recent-body"])
+        self.assertNotIn("Disabled", out["recent-body"])
 
 
 class FormattingTests(unittest.TestCase):
@@ -218,7 +227,9 @@ class BuildTests(unittest.TestCase):
             self.assertIn("2026-11-13 10:00:00 UTC", page)
             self.assertNotIn("JavaScript is required to render the published snapshot", page)
             method = (site / "methodology" / "index.html").read_text(encoding="utf-8")
-            self.assertIn("EPSS is currently not published here", method)
+            self.assertIn("https://www.first.org/epss", method)
+            self.assertIn("not endorsed by FIRST or Empirical Security", method)
+            self.assertNotIn("EPSS is currently not published here", method)
 
     def test_build_survives_missing_documents(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

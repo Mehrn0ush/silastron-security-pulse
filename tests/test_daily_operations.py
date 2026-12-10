@@ -224,8 +224,8 @@ class ConcurrentAndFailureTests(unittest.TestCase):
 
 
 class SnapshotIntegrityAndEpssTests(unittest.TestCase):
-    def test_candidate_has_no_epss_scores_and_epss_stays_disabled(self) -> None:
-        self.assertFalse(REDISTRIBUTION_CLEARED)
+    def test_candidate_publishes_epss_score_and_percentile_when_cleared(self) -> None:
+        self.assertTrue(REDISTRIBUTION_CLEARED)
         with tempfile.TemporaryDirectory() as tmp:
             result = collect(
                 config=test_config(Path(tmp)),
@@ -233,19 +233,25 @@ class SnapshotIntegrityAndEpssTests(unittest.TestCase):
                 clock=frozen_clock(),
             )
         assert result.snapshot is not None
-        self.assertFalse(result.snapshot["summary"]["epss_enabled"])
-        self.assertEqual(result.snapshot["sources"]["epss"]["status"], "disabled")
+        self.assertTrue(result.snapshot["summary"]["epss_enabled"])
+        self.assertEqual(result.snapshot["sources"]["epss"]["status"], "ok")
         self.assertIsNone(result.snapshot["composite_risk_score"])
         for record in result.snapshot["records"]:
-            self.assertIsNone(record["epss"]["score"])
-            self.assertIsNone(record["epss"]["percentile"])
-            self.assertNotEqual(record["epss"]["status"], "ok")
-            self.assertIsNone(record["signals"]["estimated_exploitation_probability"]["value"])
+            self.assertEqual(record["epss"]["status"], "ok")
+            self.assertIsNotNone(record["epss"]["score"])
+            self.assertIsNotNone(record["epss"]["percentile"])
+            self.assertEqual(
+                record["signals"]["estimated_exploitation_probability"]["value"],
+                record["epss"]["score"],
+            )
+            self.assertEqual(
+                record["signals"]["estimated_exploitation_probability"]["percentile"],
+                record["epss"]["percentile"],
+            )
 
-    def test_collect_and_publish_workflows_do_not_enable_epss(self) -> None:
+    def test_collect_and_publish_workflows_do_not_env_toggle_epss(self) -> None:
         combined = _workflow("collect.yml") + _workflow("publish.yml") + _workflow("deploy-frontend.yml")
         self.assertNotIn("REDISTRIBUTION_CLEARED", combined)
-        self.assertNotIn("enabled=True", combined)
         self.assertNotIn("EPSS_ENABLED", combined)
         self.assertIn("validate dist/candidate.json", _workflow("collect.yml"))
 

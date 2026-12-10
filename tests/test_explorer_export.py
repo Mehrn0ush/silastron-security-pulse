@@ -161,7 +161,8 @@ class ExplorerExportTests(unittest.TestCase):
         self.assertIn("CVE-2099-0001", csv_text)
         self.assertIn("CVE-2099-0003", csv_text)
         self.assertNotIn("CVE-2099-0002", csv_text)
-        self.assertNotIn("epss", csv_text.lower())
+        self.assertIn("epss_score", csv_text.splitlines()[0])
+        self.assertIn("epss_percentile", csv_text.splitlines()[0])
         self.assertTrue(csv_text.startswith(",".join(CSV_COLUMNS)))
         self.assertIn("snap-1", csv_text)
         self.assertIn("unavailable", csv_text)
@@ -229,7 +230,9 @@ class ExplorerExportTests(unittest.TestCase):
         self.assertIn("html[data-theme=\"dark\"]", css)
         self.assertIn("html[data-theme=\"system\"]", css)
         self.assertNotIn("gtag(", js)
-        self.assertNotIn("epss_score", js[js.find("CSV_COLUMNS") : js.find("CSV_COLUMNS") + 800] if "CSV_COLUMNS" in js else "")
+        columns_slice = js[js.find("CSV_COLUMNS") : js.find("CSV_COLUMNS") + 900] if "CSV_COLUMNS" in js else ""
+        self.assertIn("epss_score", columns_slice)
+        self.assertIn("epss_percentile", columns_slice)
         self.assertNotIn("innerHTML", js)
 
 

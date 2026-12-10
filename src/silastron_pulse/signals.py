@@ -17,16 +17,20 @@ def build_signals(kev: KevRecord, cve: CveRecord, epss: EpssRecord) -> Signals:
             "known exploitation, not a statement about Silastron systems."
         ),
     }
-    if epss.status == "ok" and epss.score is not None:
+    if epss.status == "ok" and epss.score is not None and epss.percentile is not None:
         probability = {
             "value": epss.score,
             "percentile": epss.percentile,
             "basis": "first_epss",
             "status": "estimated",
             "score_date": epss.score_date,
+            "source": "https://www.first.org/epss",
             "note": (
-                "EPSS is an estimated probability of exploitation in the next "
-                "30 days. It is not confirmation of exploitation."
+                "EPSS score is FIRST's estimated probability that exploitation "
+                "activity will be observed in the next 30 days. EPSS percentile "
+                "is the share of scored CVEs at or below this score. These are "
+                "not Silastron scores, not confirmation of exploitation, and "
+                "not an endorsement by FIRST or Empirical Security."
             ),
         }
     else:
@@ -35,6 +39,7 @@ def build_signals(kev: KevRecord, cve: CveRecord, epss: EpssRecord) -> Signals:
             "percentile": None,
             "basis": "first_epss",
             "status": epss.status,
+            "source": "https://www.first.org/epss",
             "note": epss.notes
             or "EPSS is unavailable. No estimated probability is published.",
         }
