@@ -628,6 +628,7 @@ def _preview_row(record: dict[str, Any], change: str, sources: dict[str, Any]) -
             "cve_record": links.get("cve_record"),
             "kev_catalog": links.get("kev_catalog"),
             "cvelist_v5": links.get("cvelist_v5"),
+            "nvd": links.get("nvd"),
         },
         "kev_retrieved_at": kev_source.get("retrieved_at"),
         "kev_source_published_at": kev_source.get("source_published_at"),

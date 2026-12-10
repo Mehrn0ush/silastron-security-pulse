@@ -395,6 +395,7 @@ def _change_row(
             "cve_record": (links or {}).get("cve_record"),
             "kev_catalog": (links or {}).get("kev_catalog"),
             "cvelist_v5": (links or {}).get("cvelist_v5"),
+            "nvd": (links or {}).get("nvd"),
         },
     }
 

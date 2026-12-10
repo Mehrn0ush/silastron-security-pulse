@@ -68,6 +68,31 @@ class PublicationComparisonTests(unittest.TestCase):
         self.assertNotEqual(comparison["added_count"], len(current["records"]))
         self.assertEqual(preview["recent_kev_additions"][0]["cve_id"], "CVE-2099-0002")
 
+    def test_preview_and_comparison_rows_keep_nvd_links(self) -> None:
+        """Home Sources chips read preview.json; omitting links.nvd renders 'NVD unavailable'."""
+        previous = self._snapshot()
+        current = copy.deepcopy(previous)
+        current["snapshot_id"] = "second-published"
+        current["generated_at"] = "2099-01-11T00:00:00Z"
+        current["collection_completed_at"] = current["generated_at"]
+        for record in current["records"]:
+            record["links"] = {
+                **(record.get("links") or {}),
+                "nvd": f"https://nvd.nist.gov/vuln/detail/{record['cve_id']}",
+            }
+        current = validate_snapshot(current)
+        preview = build_preview_document(current, previous_published=previous)
+        recent = preview["recent_kev_additions"][0]
+        self.assertEqual(
+            recent["links"]["nvd"],
+            f"https://nvd.nist.gov/vuln/detail/{recent['cve_id']}",
+        )
+        for row in preview["publication_comparison"]["rows"]:
+            self.assertTrue(
+                (row.get("links") or {}).get("nvd"),
+                msg=f"comparison row {row.get('cve_id')} missing nvd link",
+            )
+
     def test_collect_time_changes_are_not_published_diffs(self) -> None:
         current = self._snapshot()
         current["changes"] = {
