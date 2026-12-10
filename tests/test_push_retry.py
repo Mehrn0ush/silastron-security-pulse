@@ -55,6 +55,26 @@ class PushWithRetryTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertEqual(self.origin_log()[0], "collect")
 
+    def test_first_push_creates_missing_remote_branch(self):
+        """Orphan malware-state has no remote tip yet; push without fetch/rebase."""
+        root = self.origin.parent
+        orphan = root / "orphan"
+        git(root, "clone", "-q", str(self.origin), str(orphan))
+        git(orphan, "checkout", "--orphan", "malware-state")
+        git(orphan, "rm", "-rf", "--quiet", ".", check=False)
+        (orphan / "reports").mkdir()
+        (orphan / "reports/meta.json").write_text('{"ok": true}\n')
+        git(orphan, "add", "-A")
+        git(orphan, "commit", "-q", "-m", "malware collect first")
+        r = subprocess.run(
+            [str(SCRIPT), "malware-state"], cwd=orphan, env=ENV, capture_output=True, text=True
+        )
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(
+            git(self.origin, "log", "--format=%s", "malware-state").stdout.strip(),
+            "malware collect first",
+        )
+
     def test_concurrent_push_to_another_file_is_rebased_over(self):
         self.commit(self.a, "x.json", '{"a": 1}\n', "collect")
         self.commit(self.b, "y.json", '{"b": 1}\n', "someone else")
