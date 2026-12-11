@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "7228122a57127d8b3c34851c9b7848351383c3b72fe76664c0be64951e95e55b",
+    "content_sha256": "3753f7a53e2c032812b82e8ba137e4be7b97785ac9fa0c7f10cc93a9c2efd97f",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-10T08:59:19Z",
+    "retrieved_at": "2026-12-11T01:00:23Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-09T20:16:27.4496Z",
-    "source_revision": "2026.12.09",
-    "source_updated_at": "2026-12-09T20:16:27.4496Z",
+    "source_published_at": "2026-12-10T20:48:33.5411Z",
+    "source_revision": "2026.12.10",
+    "source_updated_at": "2026-12-10T20:48:33.5411Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -32951,6 +32951,27 @@
       "vulnerability_name": "Palo Alto Networks PAN-OS Code Injection Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-0342",
+      "cwes": [
+        "CWE-347"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-24",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "product": "PAN-OS",
+      "record_sha256": "1873122b438415c1297a214fe5f7d90b2c130559ab9b5e9f43577cbe58ddccad",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Palo Alto Networks",
+      "vulnerability_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-0770",
       "cwes": [
         "CWE-829"
@@ -33184,6 +33205,27 @@
       "truncated_fields": [],
       "vendor_project": "Ivanti",
       "vulnerability_name": "Ivanti Sentry OS Command Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-105519",
+      "cwes": [
+        "CWE-41"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "product": "Windows",
+      "record_sha256": "63e275d04495b88a655a15bc79ba255bd3c0bbcdb8b81843ce8c0335379b5276",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Microsoft",
+      "vulnerability_name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
     },
     {
       "cve_id": "CVE-2026-106931",
@@ -34109,6 +34151,27 @@
       "vulnerability_name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-136858",
+      "cwes": [
+        "CWE-639"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "product": "TeamCity",
+      "record_sha256": "c2e1ee095fe63aafb6b500d2acd471f68342304e5a1c9eabb23bd8e773cc1450",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "JetBrains",
+      "vulnerability_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-139934",
       "cwes": [
         "CWE-863"
@@ -34138,11 +34201,11 @@
       "date_added": "2026-12-09",
       "due_date": "2026-12-12",
       "forensic_triage": "Yes",
-      "known_ransomware_campaign_use": "Unknown",
+      "known_ransomware_campaign_use": "Known",
       "listed": true,
       "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
       "product": ".NET Framework",
-      "record_sha256": "4701d4b1759e6800e6c6e4c2c4dae07c753c0f40096acac8536c60d3ed2b2707",
+      "record_sha256": "a0b141031d24c5221ee645b10f49ac162221b2f4c2ded2dfbab999c6b4078eef",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "short_description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -34212,6 +34275,27 @@
       "truncated_fields": [],
       "vendor_project": "F5",
       "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-147577",
+      "cwes": [
+        "CWE-287"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "product": "FortiAnalyzer and FortiManager",
+      "record_sha256": "bd0260c3a459026469e4afce513a8a5fe05f939739d2d4fec003dcc7d8ef8f5b",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Fortinet",
+      "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
     },
     {
       "cve_id": "CVE-2026-15409",
