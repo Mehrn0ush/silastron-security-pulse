@@ -730,13 +730,18 @@ def main(argv: list[str] | None = None) -> int:
                 args.summary_file.write_text(outcome.summary_markdown, encoding="utf-8")
             return 0 if outcome.ok else 1
         if args.command == "watchdog":
+            import os
             import subprocess
             from datetime import datetime, timezone
 
             from silastron_pulse.watchdog import evaluate, observe, sync_issue
 
             now = datetime.now(timezone.utc)
-            observation = observe(site_url=args.url, repo=args.repo)
+            observation = observe(
+                site_url=args.url,
+                repo=args.repo,
+                token=os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"),
+            )
             problems = evaluate(observation, now)
             for problem in problems:
                 print(f"{problem.key}: {problem.detail}")
