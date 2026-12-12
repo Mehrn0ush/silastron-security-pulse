@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "3753f7a53e2c032812b82e8ba137e4be7b97785ac9fa0c7f10cc93a9c2efd97f",
+    "content_sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-11T01:00:23Z",
+    "retrieved_at": "2026-12-12T01:04:16Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-10T20:48:33.5411Z",
-    "source_revision": "2026.12.10",
-    "source_updated_at": "2026-12-10T20:48:33.5411Z",
+    "source_published_at": "2026-12-11T20:18:40.5654Z",
+    "source_revision": "2026.12.11",
+    "source_updated_at": "2026-12-11T20:18:40.5654Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -34191,6 +34191,27 @@
       "truncated_fields": [],
       "vendor_project": "Microsoft",
       "vulnerability_name": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-140097",
+      "cwes": [
+        "CWE-116"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-11",
+      "due_date": "2026-12-14",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "product": "Vite",
+      "record_sha256": "3645cbab6c60a2ec2ba391617af94c320a5af9348ec66a220fd3458a56d1d563",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Vite",
+      "vulnerability_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
     },
     {
       "cve_id": "CVE-2026-142748",
