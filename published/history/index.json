@@ -1,5 +1,5 @@
 {
-  "comparison_snapshot_count": 23,
+  "comparison_snapshot_count": 24,
   "coverage": "complete_for_retained_snapshots",
   "cve_count": 1826,
   "cves": [
@@ -15925,8 +15925,8 @@
     },
     {
       "cve_id": "CVE-2026-105519",
-      "durable_event_count": 3,
-      "event_count": 3,
+      "durable_event_count": 4,
+      "event_count": 4,
       "first_observed_generated_at": "2026-12-11T01:16:33Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261211T011633Z_97d213807d2d",
@@ -16385,8 +16385,8 @@
     },
     {
       "cve_id": "CVE-2026-140097",
-      "durable_event_count": 1,
-      "event_count": 1,
+      "durable_event_count": 2,
+      "event_count": 2,
       "first_observed_generated_at": "2026-12-12T01:21:03Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261212T012103Z_f011bd054f84",
@@ -18269,6 +18269,6 @@
   "max_snapshots": 36,
   "note": "History is published-to-published only. Collect-time candidate changes are excluded. Remediation and completeness events are extraction enrichment, not confirmed upstream vulnerability changes. Values absent from earlier snapshots are marked unavailable, not invented. first_observed and events persist in history/ledger after older immutable snapshots are no longer compared. Frontend CVE files keep at most 48 events plus first_observed.",
   "omitted_older_snapshot_count": 0,
-  "retained_snapshot_count": 23,
+  "retained_snapshot_count": 24,
   "schema_version": "1.1.0"
 }
