@@ -93,13 +93,26 @@ def _optional(fetch: Callable[[str], Any], url: str) -> Any:
     try:
         return fetch(url)
     except urllib.error.HTTPError as exc:
-        if exc.code == 404:
+        # 404: resource absent. 403/429: GitHub API quota; skip malware-behind rather than fail the run.
+        if exc.code in {404, 403, 429}:
             return None
         raise
 
 
-def observe(*, site_url: str, repo: str, fetch: Callable[[str], Any] = http_json,
-            sleep: Callable[[float], None] = time.sleep, attempts: int = FETCH_ATTEMPTS, interval: float = 20.0) -> Observation:
+def observe(
+    *,
+    site_url: str,
+    repo: str,
+    fetch: Callable[[str], Any] | None = None,
+    token: str | None = None,
+    sleep: Callable[[float], None] = time.sleep,
+    attempts: int = FETCH_ATTEMPTS,
+    interval: float = 20.0,
+) -> Observation:
+    if fetch is None:
+        def fetch(url: str, _token: str | None = token) -> Any:
+            return http_json(url, token=_token)
+
     site_url = site_url.rstrip("/")
     error = "unknown"
     manifest = None

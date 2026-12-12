@@ -127,6 +127,21 @@ class ObserveTests(unittest.TestCase):
         obs = observe(site_url="https://x.example", repo="o/r", fetch=fetch, sleep=lambda s: None)
         self.assertEqual((obs.live_malware_commit, obs.malware_head_commit, obs.malware_head_date), ("c" * 40, "d" * 40, iso(9)))
 
+    def test_github_api_rate_limit_skips_malware_head_without_failing(self) -> None:
+        def fetch(url: str):
+            if "manifest.json" in url:
+                return {}
+            if "verification-status" in url:
+                return {"verified_at": iso(1)}
+            if "branches/malware-state" in url:
+                raise urllib.error.HTTPError(url, 403, "rate limit exceeded", {}, io.BytesIO(b""))  # type: ignore[arg-type]
+            raise urllib.error.HTTPError(url, 404, "nf", {}, io.BytesIO(b""))  # type: ignore[arg-type]
+
+        obs = observe(site_url="https://x.example", repo="o/r", fetch=fetch, sleep=lambda s: None)
+        self.assertTrue(obs.site_ok)
+        self.assertEqual(obs.kev_verified_at, iso(1))
+        self.assertIsNone(obs.malware_head_commit)
+
 
 class Gh:
     def __init__(self, open_issue: str = "") -> None:
@@ -194,6 +209,11 @@ class WorkflowContractTests(unittest.TestCase):
     def test_no_secrets_and_no_repository_writes(self) -> None:
         self.assertNotIn("secrets.", self.wf)
         self.assertNotIn("git push", self.wf)
+
+    def test_passes_github_token_env_for_api_reads(self) -> None:
+        self.assertIn("GH_TOKEN: ${{ github.token }}", self.wf)
+        cli = (ROOT / "src" / "silastron_pulse" / "cli.py").read_text(encoding="utf-8")
+        self.assertIn('os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")', cli)
 
 
 if __name__ == "__main__":
