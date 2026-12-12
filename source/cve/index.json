@@ -1,10 +1,10 @@
 {
-  "delta_fetch_time": "2026-12-12T00:59:54.049Z",
-  "delta_log_bytes": 26228885,
-  "delta_log_etag": "W/\"b25c0369f6ec277114bf02a803e6c4889dfafaae053814be8a332395603d7f3f\"",
-  "delta_log_sha256": "42949ff406bbebf5874c2142e743fa82d0a0a6921695d36aa18044516a80dcc8",
+  "delta_fetch_time": "2026-12-12T23:30:56.752Z",
+  "delta_log_bytes": 25265227,
+  "delta_log_etag": "W/\"c6c6b55ae48767b0a1fc7823eea7ecd417b809c52edcb336db906a1b76666930\"",
+  "delta_log_sha256": "d87e26411637c2b0a6c73f2241394e0951b159d07d3704099d6cefffc22190e3",
   "delta_log_skipped": false,
-  "delta_sha256": "ff5ec1bce64d6dcbbe5c8d38dd5775d17c2c62ec82a817ac13ea3c852d57bf79",
+  "delta_sha256": "0f9fb5b26b788cb51f9e50b008a8a67fff38ec133c997f28f44763602a2a17e1",
   "records": {
     "CVE-2002-0367": {
       "date_updated": "2025-10-22T00:05:57.464Z",
@@ -11151,10 +11151,10 @@
       "status": "ok"
     },
     "CVE-2026-105519": {
-      "date_updated": "2026-12-11T20:51:03.427Z",
-      "etag": "W/\"151ba055daa69b7a316b1fb24ee9a6505f53ba1788b3347b7075ad95aaae1576\"",
-      "retrieved_at": "2026-12-12T01:06:23Z",
-      "sha256": "76bdfbc6b3ac7ae285ddedb60c4f854b44d2a8b7cfe76292554373522b27eca1",
+      "date_updated": "2026-12-12T17:16:32.875Z",
+      "etag": "W/\"34bb2a1fee8b4993486545cc4e677e6dbcfc23a97f36fe6da8f4dda8a7d523d4\"",
+      "retrieved_at": "2026-12-12T23:38:10Z",
+      "sha256": "12d9dbe51ad02b3752026126538d091b0b9b509b8a2a78a9d5d6ed7eeddff9f0",
       "status": "ok"
     },
     "CVE-2026-106931": {
@@ -11473,10 +11473,10 @@
       "status": "ok"
     },
     "CVE-2026-140097": {
-      "date_updated": "2026-12-11T21:03:17.670Z",
-      "etag": "W/\"0fa3963e8d1d78eb7a7c436e6e91169df0f0276887260aed32de435b5c6f175f\"",
-      "retrieved_at": "2026-12-12T01:06:27Z",
-      "sha256": "c9a641b4eb4bf351b6ef133a2c1932e289700d6bb877d994ed0bdacdb83b9126",
+      "date_updated": "2026-12-12T04:55:16.003Z",
+      "etag": "W/\"afd0b9c2b0ead2c13e5291a1535793b6eb959a3a42695ad9d0fcd62b45781dcd\"",
+      "retrieved_at": "2026-12-12T23:38:10Z",
+      "sha256": "1a7c855150af24ab7f5bf76fd9a2a0efe93dc7de8bda076f797876c217420a7c",
       "status": "ok"
     },
     "CVE-2026-142748": {
@@ -12795,6 +12795,6 @@
     "max_products": 200,
     "max_versions_per_product": 200
   },
-  "strategy": "resync",
-  "updated_at": "2026-12-12T01:21:03Z"
+  "strategy": "delta",
+  "updated_at": "2026-12-12T23:52:38Z"
 }
