@@ -1,5 +1,5 @@
 {
-  "comparison_snapshot_count": 24,
+  "comparison_snapshot_count": 25,
   "coverage": "complete_for_retained_snapshots",
   "cve_count": 1826,
   "cves": [
@@ -3415,8 +3415,8 @@
     },
     {
       "cve_id": "CVE-2017-8540",
-      "durable_event_count": 12,
-      "event_count": 12,
+      "durable_event_count": 14,
+      "event_count": 14,
       "first_observed_generated_at": "2026-10-22T07:19:19Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261022T071919Z_113d2177d767",
@@ -18269,6 +18269,6 @@
   "max_snapshots": 36,
   "note": "History is published-to-published only. Collect-time candidate changes are excluded. Remediation and completeness events are extraction enrichment, not confirmed upstream vulnerability changes. Values absent from earlier snapshots are marked unavailable, not invented. first_observed and events persist in history/ledger after older immutable snapshots are no longer compared. Frontend CVE files keep at most 48 events plus first_observed.",
   "omitted_older_snapshot_count": 0,
-  "retained_snapshot_count": 24,
+  "retained_snapshot_count": 25,
   "schema_version": "1.1.0"
 }
