@@ -1,10 +1,10 @@
 {
-  "delta_fetch_time": "2026-12-12T23:30:56.752Z",
-  "delta_log_bytes": 25265227,
-  "delta_log_etag": "W/\"c6c6b55ae48767b0a1fc7823eea7ecd417b809c52edcb336db906a1b76666930\"",
-  "delta_log_sha256": "d87e26411637c2b0a6c73f2241394e0951b159d07d3704099d6cefffc22190e3",
+  "delta_fetch_time": "2026-12-13T23:20:14.678Z",
+  "delta_log_bytes": 24347826,
+  "delta_log_etag": "W/\"c755e714c27d4b544e6a8d25cf08ed6bbe639736e57f60e59e00b7f111b8ec9e\"",
+  "delta_log_sha256": "0e85278c9573195c0fe7a92969a430f672232a6e773118b2309bb0436656e2bb",
   "delta_log_skipped": false,
-  "delta_sha256": "0f9fb5b26b788cb51f9e50b008a8a67fff38ec133c997f28f44763602a2a17e1",
+  "delta_sha256": "babe4426e237d2e279483e6665edb71d812f38c5f274276c426d9a438f8a7307",
   "records": {
     "CVE-2002-0367": {
       "date_updated": "2025-10-22T00:05:57.464Z",
@@ -12796,5 +12796,5 @@
     "max_versions_per_product": 200
   },
   "strategy": "delta",
-  "updated_at": "2026-12-12T23:52:38Z"
+  "updated_at": "2026-12-13T23:38:46Z"
 }
