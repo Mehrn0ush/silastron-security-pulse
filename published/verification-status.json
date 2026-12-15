@@ -1,22 +1,22 @@
 {
-  "candidate_digest": "7e9fd22ec7f5a0540efdcd5d02df631f4f74bb6ba4065accd07b466e673b2230",
-  "candidate_snapshot_id": "20261213T233846Z_f31a19778889",
+  "candidate_digest": "7f7c01073f27845eff777416f476bd3d866041fca814c6406bc33d0c800da4ea",
+  "candidate_snapshot_id": "20261215T043630Z_a7b6941882ea",
   "collect_event": "schedule",
-  "collect_run_id": "49178630399",
-  "collection_completed_at": "2026-12-13T23:38:46Z",
+  "collect_run_id": "49462540227",
+  "collection_completed_at": "2026-12-15T04:36:30Z",
   "collection_outcome": "degraded",
-  "collection_started_at": "2026-12-13T23:26:09Z",
-  "content_sha256": "4dafae9f17bdbc76a3bdd0133fd8a94b50504e7f10cf73d4e10303b99cc4eb5f",
+  "collection_started_at": "2026-12-15T04:23:08Z",
+  "content_sha256": "ce15b94713a284f8f31270336d56414963f3668fd29deb5587aa377cc69270ee",
   "cve": {
-    "content_sha256": "a73d64b3d04586f27429ce2cf9b4da9d9638d5c001f1e8c2516daf1abea5c6d1",
-    "retrieved_at": "2026-12-12T23:38:10Z",
-    "source_updated_at": "2026-12-12T17:16:32.875Z",
+    "content_sha256": "05e682dcac8f6c46781101fbab71a13b4da1a303571d842bd3f174aafc1aeeff",
+    "retrieved_at": "2026-12-15T04:23:11Z",
+    "source_updated_at": "2026-12-14T19:58:27.948Z",
     "status": "degraded",
     "validated": false
   },
   "kev": {
     "content_sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
-    "retrieved_at": "2026-12-13T23:26:11Z",
+    "retrieved_at": "2026-12-15T04:23:10Z",
     "source_updated_at": "2026-12-11T20:18:40.5654Z",
     "status": "ok",
     "validated": true
@@ -35,8 +35,8 @@
     "failed_requests": 0,
     "fetched": 120,
     "ok": 1826,
-    "pending_backfill": 959,
-    "processing_ms": 751780,
+    "pending_backfill": 930,
+    "processing_ms": 793996,
     "rate_limited": 0,
     "records_refreshed": 120,
     "requests_attempted": 120,
@@ -46,11 +46,11 @@
   "publication_decision": "publish",
   "publication_reason": "enrichment_update",
   "publication_state": "consistent",
-  "published_generated_at": "2026-12-12T23:52:38Z",
-  "published_snapshot_id": "20261212T235238Z_1972f13f8637",
+  "published_generated_at": "2026-12-13T23:38:46Z",
+  "published_snapshot_id": "20261213T233846Z_f31a19778889",
   "schema_version": "1.0.0",
   "status_only": false,
   "verification_state": "verified",
   "verified": true,
-  "verified_at": "2026-12-13T23:38:46Z"
+  "verified_at": "2026-12-15T04:36:30Z"
 }
