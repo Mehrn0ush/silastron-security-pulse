@@ -1,16 +1,16 @@
 {
-  "classification": "deployment_succeeded_persist_failed",
+  "classification": "persistence_succeeded_and_consistent",
   "collect_run_id": "49709720085",
   "deployment_run_id": "49711958386",
   "legacy_missing_status": false,
   "manifest_digest": "059bdd80429f4bbeb8bd0d038e134a05a8059f8be696edbde069d8d82218676a",
-  "note": "GitHub Pages deploy succeeded. pulse-state published/ has not yet been persisted. GitHub Pages cannot update atomically with the state branch.",
+  "note": "Persistence succeeded and matches the deployed snapshot. GitHub Pages deploy and pulse-state persist are still not atomic.",
   "page_url": null,
-  "persisted_manifest_digest": null,
-  "persisted_snapshot_id": null,
+  "persisted_manifest_digest": "059bdd80429f4bbeb8bd0d038e134a05a8059f8be696edbde069d8d82218676a",
+  "persisted_snapshot_id": "20261216T033958Z_1aab9b81f3f7",
   "recovery": null,
   "schema_version": "1.0.0",
   "snapshot_id": "20261216T033958Z_1aab9b81f3f7",
-  "state": "deployed_unpersisted",
-  "updated_at": "2026-12-16T03:43:53Z"
+  "state": "consistent",
+  "updated_at": "2026-12-16T03:44:37Z"
 }
