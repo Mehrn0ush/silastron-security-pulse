@@ -4826,794 +4826,794 @@
     },
     "CVE-2020-14864": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:44:57Z",
+      "last_checked_at": "2026-12-16T18:41:01Z",
       "last_modified": "2026-06-17T02:55:42.183",
-      "retrieved_at": "2026-11-28T16:44:57Z",
-      "sha256": "0de6f0cb2a37293400ec5bcd1607b2ec8a51685b475e9b9db4da08c58820d47f",
+      "retrieved_at": "2026-12-16T18:41:01Z",
+      "sha256": "0c07d5864feb2cfb03a65c115432beb872cde027f2175be70097fcffc4e600ac",
       "status": "ok"
     },
     "CVE-2020-14871": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:03Z",
+      "last_checked_at": "2026-12-16T18:41:10Z",
       "last_modified": "2026-06-17T02:55:43.090",
-      "retrieved_at": "2026-11-28T16:45:03Z",
-      "sha256": "3757ece3fba484725db0df10bcd6ef765ae23d0136f1742b185f55c04952700e",
+      "retrieved_at": "2026-12-16T18:41:10Z",
+      "sha256": "1f0d58b738b2df22f2c61f3375bb0455ba84a1927183f0807c53fd94d4b505f1",
       "status": "ok"
     },
     "CVE-2020-14882": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:10Z",
+      "last_checked_at": "2026-12-16T18:41:18Z",
       "last_modified": "2026-06-17T02:55:44.510",
-      "retrieved_at": "2026-11-28T16:45:10Z",
-      "sha256": "e041ad7a2f8bd4b571a8b38b8b2d83b493e0811f836084ff79aefa24bb9e3533",
+      "retrieved_at": "2026-12-16T18:41:18Z",
+      "sha256": "fbbb8a0d1630aa9c54cb15b4b21db439e9b34311c1a29b7e4a1119d353bc7b1e",
       "status": "ok"
     },
     "CVE-2020-14883": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:16Z",
+      "last_checked_at": "2026-12-16T18:41:24Z",
       "last_modified": "2026-06-17T02:55:44.653",
-      "retrieved_at": "2026-11-28T16:45:16Z",
-      "sha256": "dc5716550feb5ddb21af47fb92ca05d36e367fc84effade100b1d9d836f54564",
+      "retrieved_at": "2026-12-16T18:41:24Z",
+      "sha256": "3764a380b822fc4ff33422d2d3ce63c874747e929e35f2dac1e54ceb585f4748",
       "status": "ok"
     },
     "CVE-2020-15069": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:22Z",
+      "last_checked_at": "2026-12-16T18:41:31Z",
       "last_modified": "2026-06-17T02:55:59.830",
-      "retrieved_at": "2026-11-28T16:45:22Z",
-      "sha256": "bbd84e6973a1af65ce107ee69e8ab6792ffed4f9c3bf8c97ad9e26eca2271b68",
+      "retrieved_at": "2026-12-16T18:41:31Z",
+      "sha256": "71927b41a70fd0e5b0ea86417cc5799d92afd8cc9a74f6b17c2abaf9f9a0d925",
       "status": "ok"
     },
     "CVE-2020-15415": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:29Z",
+      "last_checked_at": "2026-12-16T18:41:38Z",
       "last_modified": "2026-06-17T02:56:38.220",
-      "retrieved_at": "2026-11-28T16:45:29Z",
-      "sha256": "8bd339f5283de1efaf0877af88d9914b4706dd1366fe558f02f19ae9ae5dc5f4",
+      "retrieved_at": "2026-12-16T18:41:38Z",
+      "sha256": "0cea2e17bba7d3a5646e557a98f7d8d975759478c6d49c78f7de9d9e71332bb3",
       "status": "ok"
     },
     "CVE-2020-15505": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:35Z",
+      "last_checked_at": "2026-12-16T18:41:44Z",
       "last_modified": "2026-06-17T02:56:45.497",
-      "retrieved_at": "2026-11-28T16:45:35Z",
-      "sha256": "8b25ab61221fedf31de853bc98d93a23c954f29986a8196b7e22a76be1a047dc",
+      "retrieved_at": "2026-12-16T18:41:44Z",
+      "sha256": "0169fe4637ab89777dd47051792e4ba7bb217003de123be4f2f6cbbee4335817",
       "status": "ok"
     },
     "CVE-2020-15999": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:42Z",
+      "last_checked_at": "2026-12-16T18:42:09Z",
       "last_modified": "2026-06-17T02:57:36.243",
-      "retrieved_at": "2026-11-28T16:45:42Z",
-      "sha256": "b29b6cbae984b9d8bfb9281617670f0eb126810ae45c3b36481d8fc1755f3586",
+      "retrieved_at": "2026-12-16T18:42:09Z",
+      "sha256": "6df46ac7cef77243092522cc05262722abaabde75857fd1867ef34177738c3c2",
       "status": "ok"
     },
     "CVE-2020-16009": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:48Z",
+      "last_checked_at": "2026-12-16T18:42:35Z",
       "last_modified": "2026-06-17T02:57:37.560",
-      "retrieved_at": "2026-11-28T16:45:48Z",
-      "sha256": "658e1fe8837557a125788300331e0159bf000cf07811b6701304c9f52c338828",
+      "retrieved_at": "2026-12-16T18:42:35Z",
+      "sha256": "869d0522111145a0754a1d0001f0ec3ee2d1190818e5739bfbd58133eb974d47",
       "status": "ok"
     },
     "CVE-2020-16010": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:45:55Z",
+      "last_checked_at": "2026-12-16T18:42:42Z",
       "last_modified": "2026-06-17T02:57:37.767",
-      "retrieved_at": "2026-11-28T16:45:55Z",
-      "sha256": "3702100b74d7520e0b0879031fe721d4bf0e16f5d1d27faf078cd9708318eedd",
+      "retrieved_at": "2026-12-16T18:42:42Z",
+      "sha256": "1b030587263770b48bd6702de0b26d32b44d4e28f204480df073734f5694b9af",
       "status": "ok"
     },
     "CVE-2020-16013": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:01Z",
+      "last_checked_at": "2026-12-16T18:42:48Z",
       "last_modified": "2026-06-17T02:57:38.160",
-      "retrieved_at": "2026-11-28T16:46:01Z",
-      "sha256": "7872d206fe4f1179d7fe982286d176ad3ceb6b6c03a26c2d8a6913c385f87a2c",
+      "retrieved_at": "2026-12-16T18:42:48Z",
+      "sha256": "79947877266b3439c961c6fc46e801bed19fca154759285ff5bf1888f7de94e0",
       "status": "ok"
     },
     "CVE-2020-16017": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:08Z",
+      "last_checked_at": "2026-12-16T18:42:54Z",
       "last_modified": "2026-06-17T02:57:38.610",
-      "retrieved_at": "2026-11-28T16:46:08Z",
-      "sha256": "1e62bd65c37c51a712473f988af348de50925d99852b7f3ed37c2ab823b5a1e1",
+      "retrieved_at": "2026-12-16T18:42:54Z",
+      "sha256": "e8372fa3763ef028624e8447fed0549b0211d61f9b86f301a0ff89aaf9b6a1fe",
       "status": "ok"
     },
     "CVE-2020-1631": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:14Z",
+      "last_checked_at": "2026-12-16T18:43:01Z",
       "last_modified": "2026-06-17T03:02:02.143",
-      "retrieved_at": "2026-11-28T16:46:14Z",
-      "sha256": "503d5989feafe7bd33a13823a4a6db7ea0ca230c2e9f582062274ed2de3a6454",
+      "retrieved_at": "2026-12-16T18:43:01Z",
+      "sha256": "acbeab3cecd8ae456df1fc67b551852036fe3ae9f396ec8ccdece112c4ea5dfc",
       "status": "ok"
     },
     "CVE-2020-16846": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:21Z",
-      "last_modified": "2026-06-17T02:58:07.953",
-      "retrieved_at": "2026-11-28T16:46:21Z",
-      "sha256": "71fa13c9cce8c086536f1cb8e75269772263ec582098da54be5472b1eae1297f",
+      "last_checked_at": "2026-12-16T18:43:07Z",
+      "last_modified": "2026-12-03T05:19:01.893",
+      "retrieved_at": "2026-12-16T18:43:07Z",
+      "sha256": "a27067b6729216060dea94b2c0721177ee256796ee752347fec767b011728a30",
       "status": "ok"
     },
     "CVE-2020-17087": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:27Z",
+      "last_checked_at": "2026-12-16T18:43:14Z",
       "last_modified": "2026-06-17T02:58:39.083",
-      "retrieved_at": "2026-11-28T16:46:27Z",
-      "sha256": "abaeda8a90f19996698abd5f189d22026dfb00cddf9cac69cb87442219c97ffc",
+      "retrieved_at": "2026-12-16T18:43:14Z",
+      "sha256": "13620aec3c262760180009395c6f1e7aa8f1eaf5b53381abf16bad3e7b53b286",
       "status": "ok"
     },
     "CVE-2020-17144": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:34Z",
-      "last_modified": "2026-06-17T02:58:45.903",
-      "retrieved_at": "2026-11-28T16:46:34Z",
-      "sha256": "35e56540e5eb0daf54d5d633a71416ce1cd23fe6dd88147bd8231c0cc4508d8d",
+      "last_checked_at": "2026-12-16T18:43:25Z",
+      "last_modified": "2026-12-04T05:18:38.370",
+      "retrieved_at": "2026-12-16T18:43:25Z",
+      "sha256": "3a0e9a9b19bbdf166baa54c1b9be260722e81e93ed77b632e2410587524cfd3a",
       "status": "ok"
     },
     "CVE-2020-17463": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:40Z",
+      "last_checked_at": "2026-12-16T18:43:31Z",
       "last_modified": "2026-06-17T02:58:58.307",
-      "retrieved_at": "2026-11-28T16:46:40Z",
-      "sha256": "1a818cb7f127015ca52b369c19d8420b6c38a1c62709e74ff91bc946a59f4c80",
+      "retrieved_at": "2026-12-16T18:43:31Z",
+      "sha256": "08a91827e889dc59f3ee1bc2bb4f476f899a1a7a3df8c8bc22aeae099bb00281",
       "status": "ok"
     },
     "CVE-2020-17496": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:47Z",
+      "last_checked_at": "2026-12-16T18:43:37Z",
       "last_modified": "2026-06-17T02:59:01.170",
-      "retrieved_at": "2026-11-28T16:46:47Z",
-      "sha256": "faa8ecf74ad2833e7a4fde1667e7d6c32e7f610b7662a3a665103fc81728f326",
+      "retrieved_at": "2026-12-16T18:43:37Z",
+      "sha256": "af7bb17f245ff60c0bfca33928ee25e432048da8f2287eced852f18a89e7b1ab",
       "status": "ok"
     },
     "CVE-2020-17519": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:46:53Z",
+      "last_checked_at": "2026-12-16T18:43:44Z",
       "last_modified": "2026-06-17T02:59:04.010",
-      "retrieved_at": "2026-11-28T16:46:53Z",
-      "sha256": "31ce736931f65a958be865fb1f7cf2528eb916bde33fd3ea26ef9b8d8a072256",
+      "retrieved_at": "2026-12-16T18:43:44Z",
+      "sha256": "feb0a1718fc92588f67a0567f6453e7b452bad2fedad18ed30f832bfd52b9eb2",
       "status": "ok"
     },
     "CVE-2020-17530": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:00Z",
+      "last_checked_at": "2026-12-16T18:43:50Z",
       "last_modified": "2026-06-17T02:59:05.640",
-      "retrieved_at": "2026-11-28T16:47:00Z",
-      "sha256": "38a0a0d5494882c055c61c303bf505787bccf5add0e1f8921b722b2fe102b1ee",
+      "retrieved_at": "2026-12-16T18:43:50Z",
+      "sha256": "58956fcdfba8c05837e3be00b903d8fcea11ab787aa1aa86036f2fda04de5307",
       "status": "ok"
     },
     "CVE-2020-1938": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:06Z",
+      "last_checked_at": "2026-12-16T18:43:56Z",
       "last_modified": "2026-08-25T16:28:27.310",
-      "retrieved_at": "2026-11-28T16:47:06Z",
-      "sha256": "fa90c094a145008fe3c6e88ee5c693734638c0390df63b94ac5b1e596f6ffea9",
+      "retrieved_at": "2026-12-16T18:43:56Z",
+      "sha256": "43141966315689ae6406bf80c589921a8b0cdd4308112aefe127f67c316d64f7",
       "status": "ok"
     },
     "CVE-2020-1956": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:13Z",
+      "last_checked_at": "2026-12-16T18:44:02Z",
       "last_modified": "2026-06-17T03:02:43.010",
-      "retrieved_at": "2026-11-28T16:47:13Z",
-      "sha256": "c5b874d7532c95576b613cc7781d60a0156c951570808ac096fe686af277765b",
+      "retrieved_at": "2026-12-16T18:44:02Z",
+      "sha256": "ff8dabd2b8b572114404ab429629ab45d9a82e60c95c32d82144570897dfbd9d",
       "status": "ok"
     },
     "CVE-2020-2021": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:20Z",
+      "last_checked_at": "2026-12-16T18:44:09Z",
       "last_modified": "2026-06-17T03:11:38.983",
-      "retrieved_at": "2026-11-28T16:47:20Z",
-      "sha256": "8b6966b7c46de3785a1543068ae9d5fd464947acfd299a5b03822097d0ad303f",
+      "retrieved_at": "2026-12-16T18:44:09Z",
+      "sha256": "2700b6e4dea89600ab1e9cd0b2cae3f8eeb73bacd48d7cfe1e52992c39b0ef5c",
       "status": "ok"
     },
     "CVE-2020-24363": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:26Z",
+      "last_checked_at": "2026-12-16T18:44:15Z",
       "last_modified": "2026-06-17T03:05:25.970",
-      "retrieved_at": "2026-11-28T16:47:26Z",
-      "sha256": "c3405bd33fa2313406de532e5c9c883dff7222ba8da1069a17f66c2eb722c310",
+      "retrieved_at": "2026-12-16T18:44:15Z",
+      "sha256": "47fcc450eedbc1596ffe7e2cf4d794fa1e93ddfa3135afa4205f053dc3e653fa",
       "status": "ok"
     },
     "CVE-2020-24557": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:33Z",
+      "last_checked_at": "2026-12-16T18:44:21Z",
       "last_modified": "2026-06-17T03:05:45.430",
-      "retrieved_at": "2026-11-28T16:47:33Z",
-      "sha256": "65708e79ca34e9b8604cd61bd69b239d0b8ddda5358c2a9a3815c4e7e66db139",
+      "retrieved_at": "2026-12-16T18:44:21Z",
+      "sha256": "1c2a3a4132d0bfa97117f3d5b801f61d3709cf8d87502f62793a5c36e4d4d10b",
       "status": "ok"
     },
     "CVE-2020-2506": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:39Z",
+      "last_checked_at": "2026-12-16T18:44:28Z",
       "last_modified": "2026-06-17T03:12:15.060",
-      "retrieved_at": "2026-11-28T16:47:39Z",
-      "sha256": "e7fa1f17bb8f66957fe9d3d8489d9dd40adfbf5b666cda39740badd8bda4f02d",
+      "retrieved_at": "2026-12-16T18:44:28Z",
+      "sha256": "03871400d153cbded7933b00c40da12d5974d174032d8b1473f34f1f1d433d85",
       "status": "ok"
     },
     "CVE-2020-25078": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:46Z",
+      "last_checked_at": "2026-12-16T18:44:34Z",
       "last_modified": "2026-06-17T03:06:20.660",
-      "retrieved_at": "2026-11-28T16:47:46Z",
-      "sha256": "2066492a2d910b6af79190e366621669c51e59cd10357e6caff217d37f891cac",
+      "retrieved_at": "2026-12-16T18:44:34Z",
+      "sha256": "963362d33ac4c1955f73f857619274d48571ff77fb4f26694824c844960190c3",
       "status": "ok"
     },
     "CVE-2020-25079": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:52Z",
+      "last_checked_at": "2026-12-16T18:44:40Z",
       "last_modified": "2026-06-17T03:06:20.840",
-      "retrieved_at": "2026-11-28T16:47:52Z",
-      "sha256": "517e635b6aa96acef2aa4a7edbe7b706488553653b5633a4ac96ba5846286776",
+      "retrieved_at": "2026-12-16T18:44:40Z",
+      "sha256": "dc6e10766f83b1ab91f6b6cedadc633fd9899d912f9cb2191c02fe4c9f592182",
       "status": "ok"
     },
     "CVE-2020-2509": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:47:59Z",
+      "last_checked_at": "2026-12-16T18:44:47Z",
       "last_modified": "2026-06-17T03:12:15.447",
-      "retrieved_at": "2026-11-28T16:47:59Z",
-      "sha256": "1d854af1224840b9813c5ffa63354d64237cee4b62354809254d17f142054575",
+      "retrieved_at": "2026-12-16T18:44:47Z",
+      "sha256": "d34b93b159f059d7e5be692f8645ab1d50eab51409673ef3c7401b8e22514f4e",
       "status": "ok"
     },
     "CVE-2020-25213": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:05Z",
+      "last_checked_at": "2026-12-16T18:44:53Z",
       "last_modified": "2026-06-17T03:06:35.800",
-      "retrieved_at": "2026-11-28T16:48:05Z",
-      "sha256": "ea93470eaf866032e8ac9b70ec8d08eb33b9ba93fd2fd70dfdff0b72002a21e6",
+      "retrieved_at": "2026-12-16T18:44:53Z",
+      "sha256": "c4eb343b99d6c7cbe66e7da1e482ba9460d432629a1251f82099b2bac8630737",
       "status": "ok"
     },
     "CVE-2020-25223": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:12Z",
+      "last_checked_at": "2026-12-16T18:44:59Z",
       "last_modified": "2026-06-17T03:06:37.003",
-      "retrieved_at": "2026-11-28T16:48:12Z",
-      "sha256": "0c8217481cf117d94a5a124611a327fe2567430324ec26a0200f464d9ea76c9a",
+      "retrieved_at": "2026-12-16T18:44:59Z",
+      "sha256": "ac2ceaa8e802e86291e05999e25809e96385cb78a07aae1d1eaddac51197502a",
       "status": "ok"
     },
     "CVE-2020-25506": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:18Z",
+      "last_checked_at": "2026-12-16T18:45:05Z",
       "last_modified": "2026-06-17T03:06:52.573",
-      "retrieved_at": "2026-11-28T16:48:18Z",
-      "sha256": "03aec34a9907d0213fbe2477932a6f076d81189abc8c9d97d1f4d6776c3b7269",
+      "retrieved_at": "2026-12-16T18:45:05Z",
+      "sha256": "7c64ca3f0a3c2920cf63914d002bb56e35edb66f62adc9ae28f97b0bad0dc3d2",
       "status": "ok"
     },
     "CVE-2020-2551": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:25Z",
+      "last_checked_at": "2026-12-16T18:45:14Z",
       "last_modified": "2026-06-17T03:12:20.303",
-      "retrieved_at": "2026-11-28T16:48:25Z",
-      "sha256": "fb48781b7a495590a18f1fe06db35bd69fe6f4142f20de798edbbbf47f1ba96a",
+      "retrieved_at": "2026-12-16T18:45:14Z",
+      "sha256": "4afa72142a574bcc6a8d49160ea96a0151ff4ae2e75bf13d4b87b96384dccdca",
       "status": "ok"
     },
     "CVE-2020-2555": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:43Z",
+      "last_checked_at": "2026-12-16T18:45:20Z",
       "last_modified": "2026-06-17T03:12:20.697",
-      "retrieved_at": "2026-11-28T16:48:43Z",
-      "sha256": "f213919e7a150850230f9c5fd979868980effee846f00beac0c86f63fab88027",
+      "retrieved_at": "2026-12-16T18:45:20Z",
+      "sha256": "074944ca464e042c2cd7c606c9dfc2a65614a2498ac50f59c36881129664b6d5",
       "status": "ok"
     },
     "CVE-2020-26919": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:49Z",
+      "last_checked_at": "2026-12-16T18:45:28Z",
       "last_modified": "2026-06-17T03:08:32.480",
-      "retrieved_at": "2026-11-28T16:48:49Z",
-      "sha256": "cd6370a7cd6dfc930a4672969800e0beb071bd3972510b374114da9fc95b9c1f",
+      "retrieved_at": "2026-12-16T18:45:28Z",
+      "sha256": "b7c076fa1bec9bdab07cf015863fd47e6ce286f97086c53def058f748a0a2aa3",
       "status": "ok"
     },
     "CVE-2020-27930": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:48:55Z",
+      "last_checked_at": "2026-12-16T18:45:34Z",
       "last_modified": "2026-06-17T03:09:53.467",
-      "retrieved_at": "2026-11-28T16:48:55Z",
-      "sha256": "3225e9b411f877047842d995e98d805eb2ac7f826cd9a76b988611e502ae73ac",
+      "retrieved_at": "2026-12-16T18:45:34Z",
+      "sha256": "41eaca90ca367c9fb8713237bb9a9086bda40cf4179df7d555da361dc49f9eca",
       "status": "ok"
     },
     "CVE-2020-27932": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:02Z",
+      "last_checked_at": "2026-12-16T18:45:41Z",
       "last_modified": "2026-06-17T03:09:53.783",
-      "retrieved_at": "2026-11-28T16:49:02Z",
-      "sha256": "1c51c66f66a04f1a21822e90f78d6541ab3af340df0fd4f296a922f839ca3aa0",
+      "retrieved_at": "2026-12-16T18:45:41Z",
+      "sha256": "1fb442fb2dcabfe58f6a66a0d6a7acbe58a06dc8b55288d85123d19163e3f6a9",
       "status": "ok"
     },
     "CVE-2020-27950": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:08Z",
+      "last_checked_at": "2026-12-16T18:45:47Z",
       "last_modified": "2026-06-17T03:09:55.770",
-      "retrieved_at": "2026-11-28T16:49:08Z",
-      "sha256": "9d3b55ea19c671347a713e257f9d785a51daf49e079ead67c527ee61bf5ff1c5",
+      "retrieved_at": "2026-12-16T18:45:47Z",
+      "sha256": "529092d274b350258b559c2401a755011b6d5f49e110f8be00ad09e74f7ede74",
       "status": "ok"
     },
     "CVE-2020-2883": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:15Z",
+      "last_checked_at": "2026-12-16T18:45:53Z",
       "last_modified": "2026-06-17T03:13:10.183",
-      "retrieved_at": "2026-11-28T16:49:15Z",
-      "sha256": "b042285908fcfe65094898ae2475aa230cfc2cea3e4bdc77f642b28c0869d1c0",
+      "retrieved_at": "2026-12-16T18:45:53Z",
+      "sha256": "0801d0ec347d05e0e4e0da537f4ead75130c21a8ebee3ded49d027d42009fd1c",
       "status": "ok"
     },
     "CVE-2020-28949": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:21Z",
+      "last_checked_at": "2026-12-16T18:46:00Z",
       "last_modified": "2026-06-17T03:10:53.810",
-      "retrieved_at": "2026-11-28T16:49:21Z",
-      "sha256": "b7b4cae89d8961e94d659835f1b8ad3d3aaf977e0e31e67827e5a4bb113cda29",
+      "retrieved_at": "2026-12-16T18:46:00Z",
+      "sha256": "3bfad1cb17b1a6fbec4c92e4ab18143381993c894b494e0eb008927c25a04296",
       "status": "ok"
     },
     "CVE-2020-29557": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:28Z",
+      "last_checked_at": "2026-12-16T18:46:06Z",
       "last_modified": "2026-06-17T03:11:25.717",
-      "retrieved_at": "2026-11-28T16:49:28Z",
-      "sha256": "361b05ed2837c0444d7e737a15da15e799d633b7c3512dc170f50f0d8c86faa5",
+      "retrieved_at": "2026-12-16T18:46:06Z",
+      "sha256": "4c8949953fc56f125e9b57c42126e76288858fe9b96f815d95be4ad8071c7949",
       "status": "ok"
     },
     "CVE-2020-29574": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:34Z",
+      "last_checked_at": "2026-12-16T18:46:12Z",
       "last_modified": "2026-08-15T04:17:56.567",
-      "retrieved_at": "2026-11-28T16:49:34Z",
-      "sha256": "7ae4095660dae5342488f8ab3554edbda6a35e0f4d937be661e47afeddb4ba68",
+      "retrieved_at": "2026-12-16T18:46:12Z",
+      "sha256": "8a8a06dc35a2f656decf74f2bbdcdda700cb87cef805af82017a522dcd621c04",
       "status": "ok"
     },
     "CVE-2020-29583": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:40Z",
+      "last_checked_at": "2026-12-16T18:46:19Z",
       "last_modified": "2026-06-17T03:11:28.957",
-      "retrieved_at": "2026-11-28T16:49:40Z",
-      "sha256": "328c808adbd1c1b629e699c4e5fe618b9f8e6546e7cf7f40078f8a07beb6d306",
+      "retrieved_at": "2026-12-16T18:46:19Z",
+      "sha256": "c7144aa77c8018b05f08258e55bd4e709245038b8196ed69475744f597487a12",
       "status": "ok"
     },
     "CVE-2020-3118": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:47Z",
+      "last_checked_at": "2026-12-16T18:46:25Z",
       "last_modified": "2026-06-17T03:17:23.013",
-      "retrieved_at": "2026-11-28T16:49:47Z",
-      "sha256": "760efe6091d92f4b93862bd8da5302487fabe0f0a77badfe7a283b57786694ad",
+      "retrieved_at": "2026-12-16T18:46:25Z",
+      "sha256": "0776c3f94d0a4f987cf10918bf64d4d3b128b83f3050bea1c93196f1345c8f3c",
       "status": "ok"
     },
     "CVE-2020-3153": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:49:53Z",
+      "last_checked_at": "2026-12-16T18:46:31Z",
       "last_modified": "2026-08-12T05:17:29.713",
-      "retrieved_at": "2026-11-28T16:49:53Z",
-      "sha256": "b4227f0efb009617f13f7aadc7505c376c15190ecb36be6b456afa54c6f64c1f",
+      "retrieved_at": "2026-12-16T18:46:31Z",
+      "sha256": "0a55d285dda341820e1ace53d3625e75d5f86142ff6bf46ffcf1d7972451f5e7",
       "status": "ok"
     },
     "CVE-2020-3161": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:00Z",
+      "last_checked_at": "2026-12-16T18:46:37Z",
       "last_modified": "2026-06-17T03:17:31.293",
-      "retrieved_at": "2026-11-28T16:50:00Z",
-      "sha256": "44afe5e10321e5d363caabbc756934353536137ee04731e973e454d691f06595",
+      "retrieved_at": "2026-12-16T18:46:37Z",
+      "sha256": "50b363da31ce161433b17241e1b5a49850b771c5103eaba25961a14e28b52603",
       "status": "ok"
     },
     "CVE-2020-3259": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:26Z",
+      "last_checked_at": "2026-12-16T18:46:44Z",
       "last_modified": "2026-08-12T05:17:30.263",
-      "retrieved_at": "2026-11-28T16:50:26Z",
-      "sha256": "e8771ccf535c81b60b0e35bb40cc926f805b8134569091d463675d6789855e29",
+      "retrieved_at": "2026-12-16T18:46:44Z",
+      "sha256": "c6ea1668a9cb21cf63abdc09536c7bf924a3236115c551850d8cc4240c0d6bb2",
       "status": "ok"
     },
     "CVE-2020-3433": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:32Z",
+      "last_checked_at": "2026-12-16T18:46:50Z",
       "last_modified": "2026-08-12T05:17:30.810",
-      "retrieved_at": "2026-11-28T16:50:32Z",
-      "sha256": "d470f1b2795bc0d495d6e816659e6439a63e1ef81d410786428cb913e3311cd2",
+      "retrieved_at": "2026-12-16T18:46:50Z",
+      "sha256": "ceea0378ec6b3a4bd439f20d3f1d399abb0d39b10b29dbb33d93e666a6af4640",
       "status": "ok"
     },
     "CVE-2020-3452": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:39Z",
+      "last_checked_at": "2026-12-16T18:46:56Z",
       "last_modified": "2026-08-11T19:33:44.513",
-      "retrieved_at": "2026-11-28T16:50:39Z",
-      "sha256": "ad090449756104ddbdab535f7d6ac7d28e4442597e07bd2b002ddabf1c2f04a4",
+      "retrieved_at": "2026-12-16T18:46:56Z",
+      "sha256": "b016f7d1ce35bd21ee81f5c3ffbd016453ec88a43b5b17b19b897fbeecef6547",
       "status": "ok"
     },
     "CVE-2020-3566": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:45Z",
+      "last_checked_at": "2026-12-16T18:47:03Z",
       "last_modified": "2026-06-17T03:18:36.940",
-      "retrieved_at": "2026-11-28T16:50:45Z",
-      "sha256": "06bf3785652d8d75a5492546a647bb9afba104566d5a730a8639948f33f18ae7",
+      "retrieved_at": "2026-12-16T18:47:03Z",
+      "sha256": "968691e3702f9038b867fedf7892fbef327b2fe6cf6b900da150b50416024411",
       "status": "ok"
     },
     "CVE-2020-3569": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:52Z",
+      "last_checked_at": "2026-12-16T18:47:11Z",
       "last_modified": "2026-06-17T03:18:37.407",
-      "retrieved_at": "2026-11-28T16:50:52Z",
-      "sha256": "78f439276df01cb7dc07f9bee925eb9ba4263a8a1fb27d4b8f5b42c7d02d9776",
+      "retrieved_at": "2026-12-16T18:47:11Z",
+      "sha256": "8e7fd877028ffeb8eaa4a910fa5f9867f8c14e808f1b54fb31acf8d06566b7a2",
       "status": "ok"
     },
     "CVE-2020-35730": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:50:58Z",
+      "last_checked_at": "2026-12-16T18:47:18Z",
       "last_modified": "2026-06-17T03:14:12.273",
-      "retrieved_at": "2026-11-28T16:50:58Z",
-      "sha256": "b32fbb7dcb89b6bfc140abd636272b831770b4e2f26ea3e5f448470f771bc42e",
+      "retrieved_at": "2026-12-16T18:47:18Z",
+      "sha256": "f51e6b62f07de2eabdb8de77f40f7a128ee8c47323b636970a8615ba4774b262",
       "status": "ok"
     },
     "CVE-2020-3580": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:51:05Z",
-      "last_modified": "2026-08-11T19:42:47.633",
-      "retrieved_at": "2026-11-28T16:51:05Z",
-      "sha256": "6c65ac75415d83d52cfe147a1b99f81d46c6af51349c6f95dedc853a2b9da36e",
+      "last_checked_at": "2026-12-16T18:47:24Z",
+      "last_modified": "2026-12-04T05:18:39.053",
+      "retrieved_at": "2026-12-16T18:47:24Z",
+      "sha256": "45caafc8ad0fc88f4d7c63811bd916afb972bee9b7d7153c86b58c603f686a6b",
       "status": "ok"
     },
     "CVE-2020-36193": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:51:11Z",
+      "last_checked_at": "2026-12-16T18:47:31Z",
       "last_modified": "2026-06-17T03:14:58.533",
-      "retrieved_at": "2026-11-28T16:51:11Z",
-      "sha256": "f7193bf869fb2e66e84810da272753301919be7da36c2c5292996faa04ba9c1a",
+      "retrieved_at": "2026-12-16T18:47:31Z",
+      "sha256": "cb0d99bb192700fe22797eac983a1c54519b0eaa22d86659757388e8bd874be6",
       "status": "ok"
     },
     "CVE-2020-3837": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:51:18Z",
+      "last_checked_at": "2026-12-16T18:47:37Z",
       "last_modified": "2026-06-17T03:19:07.070",
-      "retrieved_at": "2026-11-28T16:51:18Z",
-      "sha256": "61b4c17aa818ce12941dad3b906412b15ee49f40277352ca4c6ca945819fd50a",
+      "retrieved_at": "2026-12-16T18:47:37Z",
+      "sha256": "7ebfdd3e598576dc8d75320ad368dc6ca7ceba8265ea9e4b1b1b10c88a79c45d",
       "status": "ok"
     },
     "CVE-2020-3950": {
       "etag": null,
-      "last_checked_at": "2026-11-28T16:51:24Z",
+      "last_checked_at": "2026-12-16T18:47:43Z",
       "last_modified": "2026-06-17T03:19:18.933",
-      "retrieved_at": "2026-11-28T16:51:24Z",
-      "sha256": "c51352067d5011e4664b42ea94d31c8960b5eb4cb1682b640036b959d14cdf23",
+      "retrieved_at": "2026-12-16T18:47:43Z",
+      "sha256": "e8bbbce0ae814b147d6597e298c2fd868768622238bd90a132a46d46f32681a6",
       "status": "ok"
     },
     "CVE-2020-3952": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:01Z",
+      "last_checked_at": "2026-12-16T18:47:49Z",
       "last_modified": "2026-06-17T03:19:19.230",
-      "retrieved_at": "2026-11-29T16:43:01Z",
-      "sha256": "ec9494f5ffab4181a88af1aaa48f3e6ea2bdca49e7ed3d0427f2c8a898135eef",
+      "retrieved_at": "2026-12-16T18:47:49Z",
+      "sha256": "024c79711328854a00fa5dbc4eed3fe7ce277b708c7cea5b1e1b84536821dc25",
       "status": "ok"
     },
     "CVE-2020-3992": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:07Z",
+      "last_checked_at": "2026-12-16T18:47:56Z",
       "last_modified": "2026-08-12T05:17:31.310",
-      "retrieved_at": "2026-11-29T16:43:07Z",
-      "sha256": "74b83b885e36f2972fe96934f86954b3c437a0f9b97f94a8da4ad56e27c3e966",
+      "retrieved_at": "2026-12-16T18:47:56Z",
+      "sha256": "2a0ace37cc3f1aec15fef22bd3c05a91fd931e221be6e86a0fe16f70efeffccb",
       "status": "ok"
     },
     "CVE-2020-4006": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:14Z",
+      "last_checked_at": "2026-12-16T18:48:02Z",
       "last_modified": "2026-06-17T03:19:25.140",
-      "retrieved_at": "2026-11-29T16:43:14Z",
-      "sha256": "d4246c2b5f3d83f7894cdd4a7470e3a6c8f03b6409e3083fa9451d8c88e917e8",
+      "retrieved_at": "2026-12-16T18:48:02Z",
+      "sha256": "8019f303ea7bd067f468c28bcb23b020994ec90dbe243eda2f8a9984eec581d8",
       "status": "ok"
     },
     "CVE-2020-4427": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:20Z",
+      "last_checked_at": "2026-12-16T18:48:08Z",
       "last_modified": "2026-06-17T03:19:58.397",
-      "retrieved_at": "2026-11-29T16:43:20Z",
-      "sha256": "f76587a206b5994c0f8102054c72cd60e32c59022380a2963166bce15d25cc05",
+      "retrieved_at": "2026-12-16T18:48:08Z",
+      "sha256": "24d03cedd88862ad1bf1992bee5abe4683d2997095b9d17972d6358df3bbffd1",
       "status": "ok"
     },
     "CVE-2020-4428": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:26Z",
+      "last_checked_at": "2026-12-16T18:48:15Z",
       "last_modified": "2026-06-17T03:19:58.553",
-      "retrieved_at": "2026-11-29T16:43:26Z",
-      "sha256": "95c0f5a975e000ff2a711f726e9d4ab0680b926d731455aff0a5839a7fcc124a",
+      "retrieved_at": "2026-12-16T18:48:15Z",
+      "sha256": "0380e8ac6d835f6c141ef2b7cb663a7e27612bd674918f97f86456ce3e371023",
       "status": "ok"
     },
     "CVE-2020-4430": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:33Z",
+      "last_checked_at": "2026-12-16T18:48:21Z",
       "last_modified": "2026-06-17T03:19:58.813",
-      "retrieved_at": "2026-11-29T16:43:33Z",
-      "sha256": "04ea39e032c981ae4a826899a5d41f2c0708447266db9842b311ae1b0835838c",
+      "retrieved_at": "2026-12-16T18:48:21Z",
+      "sha256": "3993a6f854cbb11dd173696eeea9a2f2ca8a81a35a3a818f0e68f4df546650e0",
       "status": "ok"
     },
     "CVE-2020-5135": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:39Z",
+      "last_checked_at": "2026-12-16T18:48:27Z",
       "last_modified": "2026-06-17T03:20:57.470",
-      "retrieved_at": "2026-11-29T16:43:39Z",
-      "sha256": "5a9d319d53e0629919fb520b5776e0f3ca3145582ea8aae5566fb42cec65f94f",
+      "retrieved_at": "2026-12-16T18:48:27Z",
+      "sha256": "1f6ee08ac16f26d66b443f640246df355189d6b584f3196bad6b93b637dbfff4",
       "status": "ok"
     },
     "CVE-2020-5410": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:45Z",
+      "last_checked_at": "2026-12-16T18:48:34Z",
       "last_modified": "2026-06-17T03:21:26.550",
-      "retrieved_at": "2026-11-29T16:43:45Z",
-      "sha256": "8e396d7aeba7df4eaca775faa9c5a66164b40971f06d0609d42a9c111ce5caad",
+      "retrieved_at": "2026-12-16T18:48:34Z",
+      "sha256": "cc0b59382c5dda3afcaae3d4116607a7271a38676d8d19d40a203c7c9217c25d",
       "status": "ok"
     },
     "CVE-2020-5722": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:52Z",
+      "last_checked_at": "2026-12-16T18:48:40Z",
       "last_modified": "2026-06-17T03:22:06.003",
-      "retrieved_at": "2026-11-29T16:43:52Z",
-      "sha256": "a92cc408979f73540f7feb5b71bedfb2bcf57cd23ad1ae3af3ef98054f66ff40",
+      "retrieved_at": "2026-12-16T18:48:40Z",
+      "sha256": "b276c13ff84752dfd1432c5661d0b212dcf1ed72b05892bd47f2c514ef535750",
       "status": "ok"
     },
     "CVE-2020-5735": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:43:58Z",
+      "last_checked_at": "2026-12-16T18:48:46Z",
       "last_modified": "2026-06-17T03:22:08.417",
-      "retrieved_at": "2026-11-29T16:43:58Z",
-      "sha256": "af6619de7fe0951fafcb07e10e6ce6927b2d8ce72b8daad411880300a682abc8",
+      "retrieved_at": "2026-12-16T18:48:46Z",
+      "sha256": "2c8f4e71903d60e477025010dd3a864e596a0bc6982ff6728369b83170bb0c0b",
       "status": "ok"
     },
     "CVE-2020-5741": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:05Z",
+      "last_checked_at": "2026-12-16T18:48:52Z",
       "last_modified": "2026-06-17T03:22:09.140",
-      "retrieved_at": "2026-11-29T16:44:05Z",
-      "sha256": "31e54fcf4f60dd6fb83366cfe53abb9e076b9a7eccaa066a4d67c7d4d4aa70c2",
+      "retrieved_at": "2026-12-16T18:48:52Z",
+      "sha256": "1b0c1937bc47ec5945b66d087691e609cf76f568033a6df59511c5293024acaa",
       "status": "ok"
     },
     "CVE-2020-5847": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:11Z",
+      "last_checked_at": "2026-12-16T18:48:59Z",
       "last_modified": "2026-06-17T03:22:19.723",
-      "retrieved_at": "2026-11-29T16:44:11Z",
-      "sha256": "f06343f1ad122a78e3a68555cd4012611ffefa1b880b5da630dd9d49cd467a83",
+      "retrieved_at": "2026-12-16T18:48:59Z",
+      "sha256": "57c962c1ce78ecb92962cf1d9e18eb035e9ded6b7fd3813f1e099b3f1d6a0581",
       "status": "ok"
     },
     "CVE-2020-5849": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:17Z",
+      "last_checked_at": "2026-12-16T18:49:24Z",
       "last_modified": "2026-06-17T03:22:19.897",
-      "retrieved_at": "2026-11-29T16:44:17Z",
-      "sha256": "44f8e15af24174ff39669306fe06c741990b91c41351b86606097cd8fc63a60b",
+      "retrieved_at": "2026-12-16T18:49:24Z",
+      "sha256": "7f675bb8c3cc7818113ac25b34e8c1f8525450db3bf1bb7d332e9da184a4efdb",
       "status": "ok"
     },
     "CVE-2020-5902": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:24Z",
+      "last_checked_at": "2026-12-16T18:49:31Z",
       "last_modified": "2026-06-17T03:22:25.473",
-      "retrieved_at": "2026-11-29T16:44:24Z",
-      "sha256": "76b5c910b89e98051e44762e2c288d0fc1170a25ff7ab6ceeb66e3ca85749509",
+      "retrieved_at": "2026-12-16T18:49:31Z",
+      "sha256": "0d911ee5f4b63f8a14c53b51468c0fec1337be9f4c4859a41fa8cccfbae76cfa",
       "status": "ok"
     },
     "CVE-2020-6207": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:30Z",
+      "last_checked_at": "2026-12-16T18:49:37Z",
       "last_modified": "2026-06-17T03:22:52.123",
-      "retrieved_at": "2026-11-29T16:44:30Z",
-      "sha256": "0d02bb827ec1da189bfc1e52d9ddc6983b8e7458168d85039029649cc70bfca1",
+      "retrieved_at": "2026-12-16T18:49:37Z",
+      "sha256": "61abb6fd208f4de36b1dd1bcf3c3730a8479e804a5eddafd2ee8506a3fd603b8",
       "status": "ok"
     },
     "CVE-2020-6287": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:37Z",
+      "last_checked_at": "2026-12-16T18:49:47Z",
       "last_modified": "2026-06-17T03:23:00.330",
-      "retrieved_at": "2026-11-29T16:44:37Z",
-      "sha256": "be3ea05a217ac2cd08964352b3cf2c0cbc9693416e5a9a1ade725ac3e9b60a04",
+      "retrieved_at": "2026-12-16T18:49:47Z",
+      "sha256": "1e9777d75b29cfc86d8282ce9e0ed1c873a812e01e8ac40ffbe01e88092d1e75",
       "status": "ok"
     },
     "CVE-2020-6418": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:43Z",
+      "last_checked_at": "2026-12-16T18:49:54Z",
       "last_modified": "2026-06-17T03:23:18.510",
-      "retrieved_at": "2026-11-29T16:44:43Z",
-      "sha256": "f994846adae6a8e530b2738dc3b7896ac4a4fb9f322aa0b8ee2014ab56da3339",
+      "retrieved_at": "2026-12-16T18:49:54Z",
+      "sha256": "5230c67669731c8aa536eafb0c68bafe07595ff206fdff0c931bcc7022cb5cf9",
       "status": "ok"
     },
     "CVE-2020-6572": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:49Z",
+      "last_checked_at": "2026-12-16T18:50:00Z",
       "last_modified": "2026-06-17T03:23:37.420",
-      "retrieved_at": "2026-11-29T16:44:49Z",
-      "sha256": "7c0ad2215d0d56d65cf1ffbedb85f61e904be9e8aa5920dd9e3973828d9202f6",
+      "retrieved_at": "2026-12-16T18:50:00Z",
+      "sha256": "e9d100c57728678454ca4ac30c1341cff44762542d2cafd296fe6c6cb0699dd8",
       "status": "ok"
     },
     "CVE-2020-6819": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:44:56Z",
+      "last_checked_at": "2026-12-16T18:50:06Z",
       "last_modified": "2026-06-17T03:23:51.823",
-      "retrieved_at": "2026-11-29T16:44:56Z",
-      "sha256": "8e98eac57e142ce66984652793ccbae629c89af55ec175ddb86404b37118cb6a",
+      "retrieved_at": "2026-12-16T18:50:06Z",
+      "sha256": "3ffc174c51b156f0112b2cb11de573431314fa9186fd9e30349520b44e581d2e",
       "status": "ok"
     },
     "CVE-2020-6820": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:02Z",
+      "last_checked_at": "2026-12-16T18:50:13Z",
       "last_modified": "2026-06-17T03:23:51.990",
-      "retrieved_at": "2026-11-29T16:45:02Z",
-      "sha256": "a8235a8ea8bef72d734c76f8ef6640d99f33beb2a903546a5463fa2da8c7d5bb",
+      "retrieved_at": "2026-12-16T18:50:13Z",
+      "sha256": "7f2d076396d863b3739b7c58fba48b30cc89a07c68b207b77f9d74668ac30f85",
       "status": "ok"
     },
     "CVE-2020-7247": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:08Z",
+      "last_checked_at": "2026-12-16T18:50:19Z",
       "last_modified": "2026-06-17T03:24:35.133",
-      "retrieved_at": "2026-11-29T16:45:08Z",
-      "sha256": "d56a5ac602c2ad2e428b73c2760c6ffa15710a6d8aed119550359d6c755f789a",
+      "retrieved_at": "2026-12-16T18:50:19Z",
+      "sha256": "b5904cc6927fd54f1c86a18a3153979b8fb098265195b7efc3342b60e5d073ca",
       "status": "ok"
     },
     "CVE-2020-7796": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:15Z",
+      "last_checked_at": "2026-12-16T18:50:25Z",
       "last_modified": "2026-06-17T03:25:27.790",
-      "retrieved_at": "2026-11-29T16:45:15Z",
-      "sha256": "fa937ffdea166fabdb52fb702b531e5aec871a96220a3fbba727a8da03aad05f",
+      "retrieved_at": "2026-12-16T18:50:25Z",
+      "sha256": "7619ee845918ee5d1918ca1ed4550e5b83d0ab11f66165541f0236852cffafdc",
       "status": "ok"
     },
     "CVE-2020-7961": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:21Z",
+      "last_checked_at": "2026-12-16T18:50:32Z",
       "last_modified": "2026-06-17T03:25:42.180",
-      "retrieved_at": "2026-11-29T16:45:21Z",
-      "sha256": "8e4434025e28f37ac2d78de6ef3393e481f16a807a51fbcf08ee2d1e42b60936",
+      "retrieved_at": "2026-12-16T18:50:32Z",
+      "sha256": "d12c6826158514a1d43567e6ac84b9734eb67543d143d7e377cfd702cb1802d1",
       "status": "ok"
     },
     "CVE-2020-8193": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:28Z",
+      "last_checked_at": "2026-12-16T18:50:38Z",
       "last_modified": "2026-06-17T03:26:01.560",
-      "retrieved_at": "2026-11-29T16:45:28Z",
-      "sha256": "7635d0e8690600410be2abd90a88a75684c32bc6e275f33406acd61d924bdf00",
+      "retrieved_at": "2026-12-16T18:50:38Z",
+      "sha256": "a98c940677992049b82d766be0b9b0962cfb29cca8ebacbabc9b5a4a09c32dc5",
       "status": "ok"
     },
     "CVE-2020-8195": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:45:34Z",
+      "last_checked_at": "2026-12-16T18:50:44Z",
       "last_modified": "2026-06-17T03:26:01.840",
-      "retrieved_at": "2026-11-29T16:45:34Z",
-      "sha256": "949fb4e37eddecfcd3a445dceee7bfce3cc88d5a509f51a68253e5d1c7a8531c",
+      "retrieved_at": "2026-12-16T18:50:44Z",
+      "sha256": "36dde82cbf2f14f6207e53e529de457ee2c4fa15ed203418807de83e71e44aaa",
       "status": "ok"
     },
     "CVE-2020-8196": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:00Z",
+      "last_checked_at": "2026-12-16T18:50:50Z",
       "last_modified": "2026-06-17T03:26:02.043",
-      "retrieved_at": "2026-11-29T16:46:00Z",
-      "sha256": "2ead1b94825a236222f600d6650fb25d074b493152f5020f7d621af19e4603d0",
+      "retrieved_at": "2026-12-16T18:50:50Z",
+      "sha256": "8bb006c0f2712af4b52aeb078cf14758e8e094bebcc46bccf8067945c2aee8ef",
       "status": "ok"
     },
     "CVE-2020-8218": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:06Z",
+      "last_checked_at": "2026-12-16T18:50:57Z",
       "last_modified": "2026-06-17T03:26:04.493",
-      "retrieved_at": "2026-11-29T16:46:06Z",
-      "sha256": "5a6213436e184a0014abbd82d25802a7f96f9c5ec5981112700ef6c153665acb",
+      "retrieved_at": "2026-12-16T18:50:57Z",
+      "sha256": "b9ae0e1f54795b41c080ed4533b5ef9664898ea0bfe83b441b677127cf821ea8",
       "status": "ok"
     },
     "CVE-2020-8243": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:24Z",
+      "last_checked_at": "2026-12-16T18:51:03Z",
       "last_modified": "2026-06-17T03:26:07.173",
-      "retrieved_at": "2026-11-29T16:46:24Z",
-      "sha256": "dc57d3e8fefcdd8fc3bd64133acea861d2cff4cb7f8f44209c02539f58f8ed3e",
+      "retrieved_at": "2026-12-16T18:51:03Z",
+      "sha256": "08049266a2325409175a383d72f6ed6aa992344dfde2d9619cb82d192ca9783b",
       "status": "ok"
     },
     "CVE-2020-8260": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:31Z",
+      "last_checked_at": "2026-12-16T18:51:10Z",
       "last_modified": "2026-06-17T03:26:09.063",
-      "retrieved_at": "2026-11-29T16:46:31Z",
-      "sha256": "c682206bccde00094c65350ac97a0b3da1eff983176100ba899b47cc49a27baf",
+      "retrieved_at": "2026-12-16T18:51:10Z",
+      "sha256": "2fa86729e6e24b60f9108c5e63fe3230049781bca13cd6888e16c9b592f40faf",
       "status": "ok"
     },
     "CVE-2020-8467": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:37Z",
+      "last_checked_at": "2026-12-16T18:51:16Z",
       "last_modified": "2026-06-17T03:26:25.253",
-      "retrieved_at": "2026-11-29T16:46:37Z",
-      "sha256": "7b878b659156d268149fed89d0507fad2ef0843e937135d052db257fa1559471",
+      "retrieved_at": "2026-12-16T18:51:16Z",
+      "sha256": "efac763b8a3b5d7b7354a8e309f8cf3de5b061e7a5faacd2e71ee890d4408796",
       "status": "ok"
     },
     "CVE-2020-8468": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:43Z",
+      "last_checked_at": "2026-12-16T18:51:22Z",
       "last_modified": "2026-06-17T03:26:25.400",
-      "retrieved_at": "2026-11-29T16:46:43Z",
-      "sha256": "1aee3402c509a6712cac56a64cdcfaa1bad1eb39841bea775ef9d94f3819622f",
+      "retrieved_at": "2026-12-16T18:51:22Z",
+      "sha256": "037524c589764b3df9c26551b4d9f7ed86bc8a84066c15322f32404c28aa3cac",
       "status": "ok"
     },
     "CVE-2020-8515": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:50Z",
+      "last_checked_at": "2026-12-16T18:51:29Z",
       "last_modified": "2026-06-17T03:26:30.047",
-      "retrieved_at": "2026-11-29T16:46:50Z",
-      "sha256": "a98f9bb358ef77ae5a86795e0cfedb3d2cfe216993b0e1a19af57600a64eff5a",
+      "retrieved_at": "2026-12-16T18:51:29Z",
+      "sha256": "a93b80b25f2d5eeacfb7284c6782727f6a434efae546ab3a4096a26f85fb260e",
       "status": "ok"
     },
     "CVE-2020-8599": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:46:56Z",
+      "last_checked_at": "2026-12-16T18:51:35Z",
       "last_modified": "2026-06-17T03:26:37.310",
-      "retrieved_at": "2026-11-29T16:46:56Z",
-      "sha256": "1edfcdee938aadb324c30bf30f9f501785a2075f4f8913cc95053b129420a2b1",
+      "retrieved_at": "2026-12-16T18:51:35Z",
+      "sha256": "fbff76ae7cc55de096297fa769da4603775c9d11e47eb2ccf70a73880de367be",
       "status": "ok"
     },
     "CVE-2020-8644": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:02Z",
+      "last_checked_at": "2026-12-16T18:51:41Z",
       "last_modified": "2026-06-17T03:26:41.917",
-      "retrieved_at": "2026-11-29T16:47:02Z",
-      "sha256": "19eb21b4fa1e0f3ccb6f30e478c6f2cdb7723054e41fba65e297f75da84c258a",
+      "retrieved_at": "2026-12-16T18:51:41Z",
+      "sha256": "cf95313fc3f7a72de1ae0ca7e3400faae5b772c1064c75f2fc9952ac69c5732a",
       "status": "ok"
     },
     "CVE-2020-8655": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:09Z",
+      "last_checked_at": "2026-12-16T18:51:47Z",
       "last_modified": "2026-06-17T03:26:42.707",
-      "retrieved_at": "2026-11-29T16:47:09Z",
-      "sha256": "68c9cbeec206d259ed8e84921caf138aebb6af00d8c313a7818b63c762e6b766",
+      "retrieved_at": "2026-12-16T18:51:47Z",
+      "sha256": "6b4755cebbb1f20633b480c24497fb9b825d894ca5cfb17b0a2ddb9026c0924c",
       "status": "ok"
     },
     "CVE-2020-8657": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:15Z",
+      "last_checked_at": "2026-12-16T18:51:54Z",
       "last_modified": "2026-06-17T03:26:43.000",
-      "retrieved_at": "2026-11-29T16:47:15Z",
-      "sha256": "3c72beef27f1bddf25978c3784ccc0e5c96cd3096b103674b4d50cb0fcbb4d44",
+      "retrieved_at": "2026-12-16T18:51:54Z",
+      "sha256": "d41819b6c3a6a5aee0985595cafca12747b2c7e335dbf455a3613f16e6ac675d",
       "status": "ok"
     },
     "CVE-2020-8816": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:22Z",
+      "last_checked_at": "2026-12-16T18:52:00Z",
       "last_modified": "2026-06-17T03:26:59.643",
-      "retrieved_at": "2026-11-29T16:47:22Z",
-      "sha256": "7c3b2c4826ba517ea438c3ad7dd1dee612755c1dfcd223240dc143849549f85d",
+      "retrieved_at": "2026-12-16T18:52:00Z",
+      "sha256": "fe0779bff5046bb49c9976b1bed06f7d13925395dbd636939901a3e0ed6e95e9",
       "status": "ok"
     },
     "CVE-2020-9054": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:28Z",
+      "last_checked_at": "2026-12-16T18:52:06Z",
       "last_modified": "2026-10-08T13:38:30.407",
-      "retrieved_at": "2026-11-29T16:47:28Z",
-      "sha256": "8467326f60b07f05997e15a2ca096c1761a90a40674598a2cf6248d791db1dff",
+      "retrieved_at": "2026-12-16T18:52:06Z",
+      "sha256": "ff954f38a052d461e6fd90b3b2351179d15a1db4731200e674c4235d7c050b70",
       "status": "ok"
     },
     "CVE-2020-9377": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:34Z",
+      "last_checked_at": "2026-12-16T18:52:13Z",
       "last_modified": "2026-06-17T03:27:50.537",
-      "retrieved_at": "2026-11-29T16:47:34Z",
-      "sha256": "e3410c6ae6c7de8be37b52108fd1c10ab4f9871d0be3128192dbfed71939042e",
+      "retrieved_at": "2026-12-16T18:52:13Z",
+      "sha256": "5cc03a75044c38de7938dd171e0de2f30f62eeefeb23e26522de2c1d8f9b2167",
       "status": "ok"
     },
     "CVE-2020-9715": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:41Z",
+      "last_checked_at": "2026-12-16T18:52:19Z",
       "last_modified": "2026-06-17T03:28:26.997",
-      "retrieved_at": "2026-11-29T16:47:41Z",
-      "sha256": "b0b81b71ed6bdc2fb3a8259a960f478a33a95a6a3be6766398ed1caac37f2679",
+      "retrieved_at": "2026-12-16T18:52:19Z",
+      "sha256": "12c583584d30db509ca42026a27029509461e0aade19eeabe5347a86d536a05f",
       "status": "ok"
     },
     "CVE-2020-9818": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:47Z",
+      "last_checked_at": "2026-12-16T18:52:25Z",
       "last_modified": "2026-06-17T03:28:37.607",
-      "retrieved_at": "2026-11-29T16:47:47Z",
-      "sha256": "27bb5ccd4015945ecb433dbc59d8ab6e8ccea3ef92c1cf77687ca7601fe9ac70",
+      "retrieved_at": "2026-12-16T18:52:25Z",
+      "sha256": "28237795214e25c0dadbaf9db065e5ba8b20cf8c25b4682351ad54d2e0ff9ce4",
       "status": "ok"
     },
     "CVE-2020-9819": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:47:54Z",
+      "last_checked_at": "2026-12-16T18:52:32Z",
       "last_modified": "2026-06-17T03:28:37.767",
-      "retrieved_at": "2026-11-29T16:47:54Z",
-      "sha256": "700b210e5fdd97fa01060fb8b9666470ffd9915c92e42a390279f935f64dd07e",
+      "retrieved_at": "2026-12-16T18:52:32Z",
+      "sha256": "a0af1bfa348fac1deb8b894578bfde1b2fd18152e9833d3e995cc1d2fd24d712",
       "status": "ok"
     },
     "CVE-2020-9859": {
       "etag": null,
-      "last_checked_at": "2026-11-29T16:48:00Z",
+      "last_checked_at": "2026-12-16T18:52:38Z",
       "last_modified": "2026-06-17T03:28:41.790",
-      "retrieved_at": "2026-11-29T16:48:00Z",
-      "sha256": "fe0ea3a255e3e05a45725f802c82b835c07afea41b9fd321f84d3e7ee1d000eb",
+      "retrieved_at": "2026-12-16T18:52:38Z",
+      "sha256": "68b8adf57bf7f5bf49fa6943a4ccb4f426263365d7eb3f51c8b6fd55df10887a",
       "status": "ok"
     },
     "CVE-2020-9907": {
@@ -7376,6 +7376,14 @@
       "sha256": "4b2f4ab41d8d74198845b25687dbeebc8b875ae80cdf333b84879a1bd61d62c3",
       "status": "ok"
     },
+    "CVE-2022-0342": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:38:43Z",
+      "last_modified": "2026-06-17T04:20:25.573",
+      "retrieved_at": "2026-12-16T18:38:43Z",
+      "sha256": "eab13731f0cc21ffa52ccea1dbe1bffb3053b6926b4c397682a817f1e5eef39d",
+      "status": "ok"
+    },
     "CVE-2022-0492": {
       "etag": null,
       "last_checked_at": "2026-12-02T05:29:23Z",
@@ -7872,6 +7880,14 @@
       "sha256": "4a7b378349c93e522b98af122a628e4d99928194e6e61c55940f8a4423229234",
       "status": "ok"
     },
+    "CVE-2022-26771": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:38:49Z",
+      "last_modified": "2026-12-16T05:18:40.883",
+      "retrieved_at": "2026-12-16T18:38:49Z",
+      "sha256": "e793190e42f1f30ea7a1d07c91540366e91cf3fa2769f35cc6207d054ec3ef9e",
+      "status": "ok"
+    },
     "CVE-2022-26871": {
       "etag": null,
       "last_checked_at": "2026-12-03T09:52:14Z",
@@ -8038,6 +8054,14 @@
       "last_modified": "2026-06-17T04:59:07.653",
       "retrieved_at": "2026-12-03T09:54:20Z",
       "sha256": "bc7a674d018461eb0eb520b3c92c61127789ac555f99a10ef30154bee1c66e86",
+      "status": "ok"
+    },
+    "CVE-2022-32793": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:38:56Z",
+      "last_modified": "2026-12-16T05:18:41.123",
+      "retrieved_at": "2026-12-16T18:38:56Z",
+      "sha256": "77a2e71cd966a7e27da2b93af101a00ab2faaa5e17b1af12bee154bf458632aa",
       "status": "ok"
     },
     "CVE-2022-32893": {
@@ -9544,6 +9568,14 @@
       "sha256": "88f61095236a33f9349be3b978960bc80d5e82d2300c07a9a64b7f2572091b58",
       "status": "ok"
     },
+    "CVE-2023-45648": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:02Z",
+      "last_modified": "2026-06-17T06:28:59.767",
+      "retrieved_at": "2026-12-16T18:39:02Z",
+      "sha256": "53e7aee66c2227c470197c4d3d740d9c6e9b6187efbf92ea7f28b9d00c321619",
+      "status": "ok"
+    },
     "CVE-2023-45727": {
       "etag": null,
       "last_checked_at": "2026-12-05T16:57:43Z",
@@ -10096,6 +10128,14 @@
       "sha256": "83254e57e8a122ddc4997cfc82a79cd2ca6bc05774861391635767e62c7e8c6d",
       "status": "ok"
     },
+    "CVE-2024-25608": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:11Z",
+      "last_modified": "2026-06-17T07:16:15.677",
+      "retrieved_at": "2026-12-16T18:39:11Z",
+      "sha256": "5ad2e0cd1724cf06233d1a7273bee52f4b5727ad0f832529ea9c49524a4ba034",
+      "status": "ok"
+    },
     "CVE-2024-26169": {
       "etag": null,
       "last_checked_at": "2026-12-06T16:52:51Z",
@@ -10232,6 +10272,14 @@
       "sha256": "4fa9f4d98bced2bdfdd2084bb97790e272936eecdd31555208dd58a024a6b622",
       "status": "ok"
     },
+    "CVE-2024-3157": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:19Z",
+      "last_modified": "2026-12-16T05:18:41.393",
+      "retrieved_at": "2026-12-16T18:39:19Z",
+      "sha256": "604416d931833f1f4b6c426ab81884692dfe277553f3d588ff72572c9699686c",
+      "status": "ok"
+    },
     "CVE-2024-32113": {
       "etag": null,
       "last_checked_at": "2026-12-06T16:54:43Z",
@@ -10326,6 +10374,14 @@
       "last_modified": "2026-06-17T07:37:43.940",
       "retrieved_at": "2026-12-06T16:55:55Z",
       "sha256": "e06673e452e6ab1889a72ad5c699c1f050c709bdc49c42fa284ab14b5eefdf90",
+      "status": "ok"
+    },
+    "CVE-2024-37152": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:26Z",
+      "last_modified": "2026-06-17T07:37:51.123",
+      "retrieved_at": "2026-12-16T18:39:26Z",
+      "sha256": "d319de842bc45add3edde0d06ebfdb369d3f9e143a454d95e5ed163f67046f6e",
       "status": "ok"
     },
     "CVE-2024-37383": {
@@ -10430,6 +10486,14 @@
       "last_modified": "2026-08-10T16:19:04.130",
       "retrieved_at": "2026-12-06T16:57:19Z",
       "sha256": "c7cb8a6d906aa48ef3fb95070c13ce002fbc44578afe3ab7a82957022c5fb1bc",
+      "status": "ok"
+    },
+    "CVE-2024-38474": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:32Z",
+      "last_modified": "2026-12-11T17:20:26.413",
+      "retrieved_at": "2026-12-16T18:39:32Z",
+      "sha256": "2ea976fe06f38881985c7911015335d8d828589ccc564b75e05a27cfc181b675",
       "status": "ok"
     },
     "CVE-2024-38475": {
@@ -11664,6 +11728,14 @@
       "sha256": "24850d70b7421be2535147c4dbbc25883a02784189650dbad3fe7370996e592e",
       "status": "ok"
     },
+    "CVE-2025-29927": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:39Z",
+      "last_modified": "2026-06-17T09:05:53.640",
+      "retrieved_at": "2026-12-16T18:39:39Z",
+      "sha256": "78bc0ff767193a9e748ed796a60f66c59df5239744d02728faba6c66f3170755",
+      "status": "ok"
+    },
     "CVE-2025-30066": {
       "etag": null,
       "last_checked_at": "2026-12-08T20:07:43Z",
@@ -11952,6 +12024,14 @@
       "sha256": "2ed45e3740a92b49918a67cc112161f03e90f2cfd69f09182c52ac31470f9589",
       "status": "ok"
     },
+    "CVE-2025-4123": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:45Z",
+      "last_modified": "2026-06-17T09:32:33.100",
+      "retrieved_at": "2026-12-16T18:39:45Z",
+      "sha256": "a2c46d9db3c8f5cf75495d1fe2cec3e7cf4ffcaccbc68688d61e5c93a68878e8",
+      "status": "ok"
+    },
     "CVE-2025-41244": {
       "etag": null,
       "last_checked_at": "2026-12-08T20:11:33Z",
@@ -12032,6 +12112,14 @@
       "sha256": "4ba2ffc62b796074d9e6abfe49d46d5be24bc93f54a78509e584c547c0f4b682",
       "status": "ok"
     },
+    "CVE-2025-4388": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:52Z",
+      "last_modified": "2026-06-17T09:33:10.173",
+      "retrieved_at": "2026-12-16T18:39:52Z",
+      "sha256": "a47da2a0961e6807e8926e1203d1ffdcb7130158156a8514858ebd1d42a190e5",
+      "status": "ok"
+    },
     "CVE-2025-4427": {
       "etag": null,
       "last_checked_at": "2026-12-09T23:07:42Z",
@@ -12048,12 +12136,28 @@
       "sha256": "7be48d8df3eb3a645d585931c19b3f1736c58541b19b1f27f811f613c14e0fa1",
       "status": "ok"
     },
+    "CVE-2025-4576": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:39:58Z",
+      "last_modified": "2026-06-17T09:33:33.253",
+      "retrieved_at": "2026-12-16T18:39:58Z",
+      "sha256": "6e6c7986db8e05e26de00ed054cc916ce984d3f3442bd4098395488bac9fece8",
+      "status": "ok"
+    },
     "CVE-2025-4632": {
       "etag": null,
       "last_checked_at": "2026-12-09T23:07:55Z",
       "last_modified": "2026-06-17T09:33:39.023",
       "retrieved_at": "2026-12-09T23:07:55Z",
       "sha256": "2a9264f681eb01d69fd102fa51b57de4e29d290893a7bc9cee085f46a92d1b47",
+      "status": "ok"
+    },
+    "CVE-2025-46337": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:04Z",
+      "last_modified": "2026-06-17T09:26:15.620",
+      "retrieved_at": "2026-12-16T18:40:04Z",
+      "sha256": "b5e5b80341fcc2447f32ff745aea36c6d969ebd91d2af76bfa11602f2ddf0c03",
       "status": "ok"
     },
     "CVE-2025-47729": {
@@ -12246,6 +12350,14 @@
       "last_modified": "2026-06-17T09:39:41.293",
       "retrieved_at": "2026-12-09T23:12:10Z",
       "sha256": "fcf5a64f5eb99f54dad4c35ea4d63b5c5de743f1bc2c60855f47f8da97f79882",
+      "status": "ok"
+    },
+    "CVE-2025-54249": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:11Z",
+      "last_modified": "2026-09-30T23:10:00.237",
+      "retrieved_at": "2026-12-16T18:40:11Z",
+      "sha256": "a9874ca322f3b777fcdb434e3e977fc74a0a635f4641f6811cbfdbe5c1851ef1",
       "status": "ok"
     },
     "CVE-2025-54253": {
@@ -12880,6 +12992,14 @@
       "sha256": "c00ac72ce9c0513f3cb1b3482053c3d0d509c83e41360633013b5be76c462c48",
       "status": "ok"
     },
+    "CVE-2026-120017": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:17Z",
+      "last_modified": "2026-11-11T05:19:29.113",
+      "retrieved_at": "2026-12-16T18:40:17Z",
+      "sha256": "0ea781b008e1a611bb568d195bad75accaa81377790c0414abc3f5006316f05e",
+      "status": "ok"
+    },
     "CVE-2026-120705": {
       "etag": null,
       "last_checked_at": "2026-12-10T09:00:54Z",
@@ -12982,6 +13102,14 @@
       "last_modified": "2026-11-21T05:18:11.013",
       "retrieved_at": "2026-12-10T09:03:04Z",
       "sha256": "dda8a9e234aaba582155cdf999afb4e085a494a843761bdb81a13e3052fd24c3",
+      "status": "ok"
+    },
+    "CVE-2026-131524": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:23Z",
+      "last_modified": "2026-12-16T18:07:17.953",
+      "retrieved_at": "2026-12-16T18:40:23Z",
+      "sha256": "91606d9b122578df449acdf772f9238bbef3b591dc7d2af391e4504075d08e90",
       "status": "ok"
     },
     "CVE-2026-131530": {
@@ -13126,6 +13254,14 @@
       "last_modified": "2026-12-15T20:50:12.297",
       "retrieved_at": "2026-12-16T03:26:46Z",
       "sha256": "3ef7c3943e95abd4e937a4662af154547914ec84fbc6db46e88841c981457dc7",
+      "status": "ok"
+    },
+    "CVE-2026-142383": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:29Z",
+      "last_modified": "2026-12-14T11:19:06.567",
+      "retrieved_at": "2026-12-16T18:40:29Z",
+      "sha256": "7a1f47ecf1449e0a65e5f1e54bd56dfd8aa5bd21a0debb90b1eeaacf9fd403e0",
       "status": "ok"
     },
     "CVE-2026-142748": {
@@ -13760,6 +13896,14 @@
       "sha256": "6364bf58aaccae99509d17cd7ddbaf6f56f3a94ecf0d07841073204ca93a3198",
       "status": "ok"
     },
+    "CVE-2026-41225": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:36Z",
+      "last_modified": "2026-10-26T17:10:03.270",
+      "retrieved_at": "2026-12-16T18:40:36Z",
+      "sha256": "1daaf0357ec8e24cc0bb9c082b0a211594a0cc792d18aa97a8304f4c5f34f56f",
+      "status": "ok"
+    },
     "CVE-2026-41709": {
       "etag": null,
       "last_checked_at": "2026-12-11T01:03:59Z",
@@ -14054,6 +14198,22 @@
       "last_modified": "2026-10-25T17:10:00.197",
       "retrieved_at": "2026-12-11T01:07:44Z",
       "sha256": "994e2051c536983f3fbd4a19e48bdadb2d7f76c528fe4ef265063adc8edffa15",
+      "status": "ok"
+    },
+    "CVE-2026-58072": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:42Z",
+      "last_modified": "2026-10-24T16:10:00.153",
+      "retrieved_at": "2026-12-16T18:40:42Z",
+      "sha256": "3eb801b4ad398dd811990389eb30377598eea5dea2092ae471da4b207c9fca9f",
+      "status": "ok"
+    },
+    "CVE-2026-58073": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:48Z",
+      "last_modified": "2026-10-24T16:10:00.153",
+      "retrieved_at": "2026-12-16T18:40:48Z",
+      "sha256": "83ae027ee13bc13a1e4ae771dfcdc7ca95646e40d29a0fe0e9a6b97454d4f12d",
       "status": "ok"
     },
     "CVE-2026-58644": {
@@ -14448,6 +14608,14 @@
       "sha256": "d50607771b367d04703f800727d68ae2ee7d6f134b9455122d265c0b712a9d74",
       "status": "ok"
     },
+    "CVE-2026-86934": {
+      "etag": null,
+      "last_checked_at": "2026-12-16T18:40:55Z",
+      "last_modified": "2026-10-05T18:17:38.370",
+      "retrieved_at": "2026-12-16T18:40:55Z",
+      "sha256": "2ea92a2e5b6d439c09506a7e9ee1996d40cd71449503601a4747ab6dfcc26caf",
+      "status": "ok"
+    },
     "CVE-2026-86950": {
       "etag": null,
       "last_checked_at": "2026-12-11T01:12:58Z",
@@ -14625,5 +14793,5 @@
       "status": "ok"
     }
   },
-  "updated_at": "2026-12-16T03:39:58Z"
+  "updated_at": "2026-12-16T18:52:40Z"
 }

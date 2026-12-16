@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
+    "content_sha256": "bcc77dad5856f437eb877005a84f8a4412339c7b265383483ed02fb35c049ea4",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-16T03:24:58Z",
+    "retrieved_at": "2026-12-16T18:37:07Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-15T17:48:53.3599Z",
-    "source_revision": "2026.12.15",
-    "source_updated_at": "2026-12-15T17:48:53.3599Z",
+    "source_published_at": "2026-12-16T17:50:52.8355Z",
+    "source_revision": "2026.12.16",
+    "source_updated_at": "2026-12-16T17:50:52.8355Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -19174,6 +19174,27 @@
       "vulnerability_name": "Linux Kernel Heap-Based Buffer Overflow Vulnerability"
     },
     {
+      "cve_id": "CVE-2022-0342",
+      "cwes": [
+        "CWE-287"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "product": "Multiple Firewalls",
+      "record_sha256": "9859d587a30c8a53df6941dbcd822972f4a44f6f9370a4d40f6495519ff11eee",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Zyxel",
+      "vulnerability_name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+    },
+    {
       "cve_id": "CVE-2022-0492",
       "cwes": [
         "CWE-287",
@@ -20482,6 +20503,27 @@
       "vulnerability_name": "Veeam Backup & Replication Remote Code Execution Vulnerability"
     },
     {
+      "cve_id": "CVE-2022-26771",
+      "cwes": [
+        "CWE-787"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "product": "Multiple Products",
+      "record_sha256": "d39d1882f11b564d0daa2541e7df322d8f4cd1d98a45bcb6e2b554296dc40098",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Apple",
+      "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+    },
+    {
       "cve_id": "CVE-2022-26871",
       "cwes": [
         "CWE-184"
@@ -20925,6 +20967,27 @@
       "truncated_fields": [],
       "vendor_project": "Sophos",
       "vulnerability_name": "Sophos Firewall Code Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2022-32793",
+      "cwes": [
+        "CWE-787"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "product": "Multiple Products",
+      "record_sha256": "2f833563f8e6a4f46419eaa19ecafd404a8cfebf5d05a0444269190bd2be4f48",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Apple",
+      "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
     },
     {
       "cve_id": "CVE-2022-32893",
@@ -24845,6 +24908,27 @@
       "vulnerability_name": "Acronis Cyber Infrastructure (ACI) Insecure Default Password Vulnerability"
     },
     {
+      "cve_id": "CVE-2023-45648",
+      "cwes": [
+        "CWE-20"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://tomcat.apache.org/security-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "product": "Tomcat",
+      "record_sha256": "f8fd5fbe6c055dd3e39f5aad56a34a50626cb6b5c7364e65ff3b7be20a158301",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Apache",
+      "vulnerability_name": "Apache Tomcat Improper Input Validation Vulnerability"
+    },
+    {
       "cve_id": "CVE-2023-45727",
       "cwes": [
         "CWE-611"
@@ -26290,6 +26374,27 @@
       "vulnerability_name": "Check Point Quantum Security Gateways Information Disclosure Vulnerability"
     },
     {
+      "cve_id": "CVE-2024-25608",
+      "cwes": [
+        "CWE-601"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "product": "Portal and DXP",
+      "record_sha256": "0f3fd5939a4bf961077649ea9972c4ecd4b25cca43792c85c655ef86a2274a04",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Liferay",
+      "vulnerability_name": "Liferay Portal and DXP Open Redirect Vulnerability"
+    },
+    {
       "cve_id": "CVE-2024-26169",
       "cwes": [
         "CWE-269"
@@ -26647,6 +26752,27 @@
       "vulnerability_name": "Microsoft Windows Kernel TOCTOU Race Condition Vulnerability"
     },
     {
+      "cve_id": "CVE-2024-3157",
+      "cwes": [
+        "CWE-787"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "product": "Chromium",
+      "record_sha256": "21629185b994764db4b95e022e80a7af5e973b69f4980e7a38fc42e6ab13d194",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Google",
+      "vulnerability_name": "Google Chromium Out-of-Bounds Write Vulnerability"
+    },
+    {
       "cve_id": "CVE-2024-32113",
       "cwes": [
         "CWE-22"
@@ -26898,6 +27024,28 @@
       "truncated_fields": [],
       "vendor_project": "VMware",
       "vulnerability_name": "VMware ESXi Authentication Bypass Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "product": "Argo CD",
+      "record_sha256": "26866a07ead05f043165b893bb31f927b973023c5e3e2a41895df988ca8fae17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Argo Project",
+      "vulnerability_name": "Argo Project Argo CD Improper Authentication Vulnerability"
     },
     {
       "cve_id": "CVE-2024-37383",
@@ -27171,6 +27319,27 @@
       "truncated_fields": [],
       "vendor_project": "Microsoft",
       "vulnerability_name": "Microsoft Publisher Protection Mechanism Failure Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2024-38474",
+      "cwes": [
+        "CWE-116"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "product": "HTTP Server",
+      "record_sha256": "9fe8cbaf08b0aa2d9a153550ba86f1e224f1c90b435a3830ff1b9ebd379231d2",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Apache",
+      "vulnerability_name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability"
     },
     {
       "cve_id": "CVE-2024-38475",
@@ -30405,6 +30574,27 @@
       "vulnerability_name": "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability"
     },
     {
+      "cve_id": "CVE-2025-29927",
+      "cwes": [
+        "CWE-285"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "product": "Next.js",
+      "record_sha256": "f774f30d7ab17d749fae1cee20692177be6ec6954ae1b481e5ac72afec059b5f",
+      "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "short_description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Vercel",
+      "vulnerability_name": "Vercel Next.js Improper Authorization Vulnerability"
+    },
+    {
       "cve_id": "CVE-2025-30066",
       "cwes": [
         "CWE-506"
@@ -31158,6 +31348,28 @@
       "vulnerability_name": "SonicWall SMA1000 Missing Authorization Vulnerability"
     },
     {
+      "cve_id": "CVE-2025-4123",
+      "cwes": [
+        "CWE-601",
+        "CWE-79"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://grafana.com/security/security-advisories/cve-2025-4123/ ; https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "product": "Grafana",
+      "record_sha256": "8e4031cc80d40976c50788d111f2fdd30ade6ee0a982a34567cf5c44fa1c1b36",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Grafana",
+      "vulnerability_name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+    },
+    {
       "cve_id": "CVE-2025-41244",
       "cwes": [
         "CWE-267"
@@ -31366,6 +31578,27 @@
       "vulnerability_name": "Apple Multiple Products Use-After-Free WebKit Vulnerability"
     },
     {
+      "cve_id": "CVE-2025-4388",
+      "cwes": [
+        "CWE-79"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "product": "Portal and DXP",
+      "record_sha256": "913955d59fffe42c30c68ce71b7bce92e6a4a6af97c3744f62b7fcc813ea38a4",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Liferay",
+      "vulnerability_name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+    },
+    {
       "cve_id": "CVE-2025-4427",
       "cwes": [
         "CWE-288"
@@ -31408,6 +31641,27 @@
       "vulnerability_name": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability"
     },
     {
+      "cve_id": "CVE-2025-4576",
+      "cwes": [
+        "CWE-79"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "product": "Portal and DXP",
+      "record_sha256": "5cdd3047bd718d7988effd17cf837b9d643c58fc2fc17dca473d767dd128aa40",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Liferay",
+      "vulnerability_name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+    },
+    {
       "cve_id": "CVE-2025-4632",
       "cwes": [
         "CWE-22"
@@ -31427,6 +31681,27 @@
       "truncated_fields": [],
       "vendor_project": "Samsung",
       "vulnerability_name": "Samsung MagicINFO 9 Server Path Traversal Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2025-46337",
+      "cwes": [
+        "CWE-89"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "product": "ADOdb",
+      "record_sha256": "597e641e4ce12863b37506c1ad44fedd9849ae313b859203922db5fc5db17d18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "ADOdb",
+      "vulnerability_name": "ADOdb SQL Injection Vulnerability"
     },
     {
       "cve_id": "CVE-2025-47729",
@@ -31927,6 +32202,27 @@
       "truncated_fields": [],
       "vendor_project": "Adobe",
       "vulnerability_name": "Adobe Commerce and Magento Improper Input Validation Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2025-54249",
+      "cwes": [
+        "CWE-918"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "product": "Experience Manager",
+      "record_sha256": "3443840d2b1c95b616330622fd543f86ba458c28551bc7a15316c09a2d4c6516",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Adobe",
+      "vulnerability_name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability"
     },
     {
       "cve_id": "CVE-2025-54253",
@@ -33600,6 +33896,27 @@
       "vulnerability_name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-120017",
+      "cwes": [
+        "CWE-347"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "record_sha256": "ffd09cb39cc5ad41266d56c62056c478aada4c7ace7e2d352d37208df18bfdf9",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "SAP",
+      "vulnerability_name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-120705",
       "cwes": [
         "CWE-611",
@@ -33875,6 +34192,27 @@
       "truncated_fields": [],
       "vendor_project": "Apache",
       "vulnerability_name": "Apache Roller Deserialization of Untrusted Data Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-131524",
+      "cwes": [
+        "CWE-122"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "record_sha256": "d34623caf07b8bd9459d4b7363aef1377de613b1b1a6b9ef7816369e1fc08f9d",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Cisco",
+      "vulnerability_name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
     },
     {
       "cve_id": "CVE-2026-131530",
@@ -34255,6 +34593,27 @@
       "truncated_fields": [],
       "vendor_project": "ONLYOFFICE",
       "vulnerability_name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-142383",
+      "cwes": [
+        "CWE-22"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.fortiguard.com/psirt/FG-IR-26-280 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "product": "FortiWeb",
+      "record_sha256": "ef90b4e38b7052b9bea53cc782556a591beb06c0645910f35bd74e883e55bc18",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Fortinet",
+      "vulnerability_name": "Fortinet FortiWeb Path Traversal Vulnerability"
     },
     {
       "cve_id": "CVE-2026-142748",
@@ -35919,6 +36278,27 @@
       "vulnerability_name": "Microsoft Defender Link Following Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-41225",
+      "cwes": [
+        "CWE-648"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://my.f5.com/manage/s/article/K000160916 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "product": "BIG-IP",
+      "record_sha256": "effe644540a104290d36e278b24bfd06d963ea9ceb2151cd23c0d55d8cd12044",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "F5",
+      "vulnerability_name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-41709",
       "cwes": [
         "CWE-778"
@@ -36694,6 +37074,48 @@
       "truncated_fields": [],
       "vendor_project": "Balbooa",
       "vulnerability_name": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-58072",
+      "cwes": [
+        "CWE-22"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "product": "Service Provider Console",
+      "record_sha256": "cd7c750efddbca571dc561fd158446ceb0f0f0c834d0c9b5ba77de21984a73d2",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Veeam",
+      "vulnerability_name": "Veeam Service Provider Console Path Traversal Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-58073",
+      "cwes": [
+        "CWE-288"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "product": "Service Provider Console",
+      "record_sha256": "9e4a6d6f10457107aa89ef88d60d1143e34cda3c61b9be1729cb69ec46fb0491",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Veeam",
+      "vulnerability_name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
     },
     {
       "cve_id": "CVE-2026-58644",
@@ -37728,6 +38150,27 @@
       "truncated_fields": [],
       "vendor_project": "N-able",
       "vulnerability_name": "N-able N-central Static Code Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-86934",
+      "cwes": [
+        "CWE-693"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.claris.com/s/answerview?anum=000049217&language=en_US ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "product": "FileMaker Server",
+      "record_sha256": "42fa28970b6c942fb45d562167cd60c7bb8f8e063938473045fc4d71d352104a",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Claris",
+      "vulnerability_name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
     },
     {
       "cve_id": "CVE-2026-86950",
