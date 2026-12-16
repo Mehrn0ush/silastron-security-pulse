@@ -1,16 +1,16 @@
 {
-  "content_sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+  "content_sha256": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
   "error": null,
   "id": "cisa-kev",
   "license": "CC0-1.0",
   "name": "CISA Known Exploited Vulnerabilities Catalog",
   "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
   "parser_version": "1.0.0",
-  "retrieved_at": "2026-12-15T04:23:10Z",
+  "retrieved_at": "2026-12-16T03:24:58Z",
   "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-  "source_published_at": "2026-12-11T20:18:40.5654Z",
-  "source_revision": "2026.12.11",
-  "source_updated_at": "2026-12-11T20:18:40.5654Z",
+  "source_published_at": "2026-12-15T17:48:53.3599Z",
+  "source_revision": "2026.12.15",
+  "source_updated_at": "2026-12-15T17:48:53.3599Z",
   "status": "ok",
   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 }

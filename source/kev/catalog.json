@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+    "content_sha256": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-15T04:23:10Z",
+    "retrieved_at": "2026-12-16T03:24:58Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-11T20:18:40.5654Z",
-    "source_revision": "2026.12.11",
-    "source_updated_at": "2026-12-11T20:18:40.5654Z",
+    "source_published_at": "2026-12-15T17:48:53.3599Z",
+    "source_revision": "2026.12.15",
+    "source_updated_at": "2026-12-15T17:48:53.3599Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -22155,11 +22155,11 @@
       "date_added": "2023-06-23",
       "due_date": "2023-07-14",
       "forensic_triage": "No",
-      "known_ransomware_campaign_use": "Unknown",
+      "known_ransomware_campaign_use": "Known",
       "listed": true,
       "notes": "https://www.vmware.com/security/advisories/VMSA-2023-0013.html;  https://nvd.nist.gov/vuln/detail/CVE-2023-20867",
       "product": "Tools",
-      "record_sha256": "d97d7f842f311db48dffeff06129262da6d9f2c36d04a15ef968c6e18307a511",
+      "record_sha256": "f9bab5284c29668e8e9d76a66477d9df22b66f3d3e249e752f36134d79c41921",
       "required_action": "Apply updates per vendor instructions.",
       "short_description": "VMware Tools contains an authentication bypass vulnerability in the vgauth module. A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine. An attacker must have root access over ESXi to exploit this vulnerability.",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -31956,11 +31956,11 @@
       "date_added": "2025-07-22",
       "due_date": "2025-08-12",
       "forensic_triage": "No",
-      "known_ransomware_campaign_use": "Unknown",
+      "known_ransomware_campaign_use": "Known",
       "listed": true,
       "notes": "https://www.crushftp.com/crush11wiki/Wiki.jsp?page=CompromiseJuly2025 ; https://nvd.nist.gov/vuln/detail/CVE-2025-54309",
       "product": "CrushFTP",
-      "record_sha256": "f6ba61b6f2781bc3a19d5e353f2aca8670d9b06d9a6772b0dfbbed4ebfa76a00",
+      "record_sha256": "43b4c868ec611fb344e850f91fe13885244dc4192b47096824420cb66c2ccb04",
       "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
       "short_description": "CrushFTP contains an unprotected alternate channel vulnerability. When the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers to obtain admin access via HTTPS.",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -33708,6 +33708,27 @@
       "vulnerability_name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-123903",
+      "cwes": [
+        "CWE-287"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "product": "VMware vCenter Server",
+      "record_sha256": "895c28a11cf84ac012a5632d7b8605491644495400037d78ad09c55ea8c940ea",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Broadcom",
+      "vulnerability_name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-124194",
       "cwes": [
         "CWE-356"
@@ -34212,6 +34233,28 @@
       "truncated_fields": [],
       "vendor_project": "Vite",
       "vulnerability_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-142119",
+      "cwes": [
+        "CWE-345",
+        "CWE-502"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "product": "Workspace",
+      "record_sha256": "cb6865c487a006f0921bfd102e63b9e0de78a0947f72405bab966719523f6b47",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "ONLYOFFICE",
+      "vulnerability_name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
     },
     {
       "cve_id": "CVE-2026-142748",
