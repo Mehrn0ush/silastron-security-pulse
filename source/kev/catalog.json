@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "e0db6314adf0ad784753d9afb371cf848a98ecd849be06aa226b7de25ec86ffa",
+    "content_sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-17T14:49:28Z",
+    "retrieved_at": "2026-12-18T14:38:15Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-16T20:17:57.528Z",
-    "source_revision": "2026.12.16",
-    "source_updated_at": "2026-12-16T20:17:57.528Z",
+    "source_published_at": "2026-12-17T20:04:47.4534Z",
+    "source_revision": "2026.12.17",
+    "source_updated_at": "2026-12-17T20:04:47.4534Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -34299,6 +34299,27 @@
       "vulnerability_name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-133146",
+      "cwes": [
+        "CWE-184"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "product": "PingAM",
+      "record_sha256": "71d12ce9aa8063b9b4159c72a065902b3cc63816b17ef5a9d28b0bf8e9c690fe",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Ping Identity",
+      "vulnerability_name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-133275",
       "cwes": [
         "CWE-434"
@@ -34742,6 +34763,28 @@
       "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-151754",
+      "cwes": [
+        "CWE-306",
+        "CWE-78"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "product": "Email Security Gateway (ESG)",
+      "record_sha256": "331c2b2400bb5ab230d2e02c5c2a310db7ba9eed9c6ca5526812722ea97d6f07",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Barracuda Networks",
+      "vulnerability_name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-15409",
       "cwes": [
         "CWE-918"
@@ -34782,6 +34825,27 @@
       "truncated_fields": [],
       "vendor_project": "SonicWall",
       "vulnerability_name": "SonicWall SMA1000 Appliances Code Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "cwes": [
+        "CWE-862"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "product": "Core",
+      "record_sha256": "3a9bf7de14a85ced1c738d7a01f35b4e3fc7cd01e193218314acef1f38a9f35a",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Drupal",
+      "vulnerability_name": "Drupal Core Missing Authorization Vulnerability"
     },
     {
       "cve_id": "CVE-2026-1603",
