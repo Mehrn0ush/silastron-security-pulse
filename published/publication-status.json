@@ -1,16 +1,16 @@
 {
-  "classification": "intent_recorded_pending_deploy",
+  "classification": "deployment_succeeded_persist_failed",
   "collect_run_id": "50317311549",
   "deployment_run_id": "50320392768",
   "legacy_missing_status": false,
   "manifest_digest": "a9c9045abaa297d6d7769b767cf1af937422b2fde1ec07e941860481eee8eac4",
-  "note": "Intent recorded before Pages deploy. A successful deploy-pages job is not proof the CDN serves this snapshot.",
+  "note": "GitHub Pages deploy succeeded. pulse-state published/ has not yet been persisted. GitHub Pages cannot update atomically with the state branch.",
   "page_url": null,
   "persisted_manifest_digest": null,
   "persisted_snapshot_id": null,
   "recovery": null,
   "schema_version": "1.0.0",
   "snapshot_id": "20261218T145352Z_37916264df5f",
-  "state": "pending_deploy",
-  "updated_at": "2026-12-18T14:57:01Z"
+  "state": "deployed_unpersisted",
+  "updated_at": "2026-12-18T14:57:44Z"
 }
