@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+    "content_sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-18T14:38:15Z",
+    "retrieved_at": "2026-12-19T13:46:58Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-17T20:04:47.4534Z",
-    "source_revision": "2026.12.17",
-    "source_updated_at": "2026-12-17T20:04:47.4534Z",
+    "source_published_at": "2026-12-18T19:46:51.5617Z",
+    "source_revision": "2026.12.18",
+    "source_updated_at": "2026-12-18T19:46:51.5617Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -34742,6 +34742,111 @@
       "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-146857",
+      "cwes": [
+        "CWE-89"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "product": "MiCollab",
+      "record_sha256": "6f159d1f5b4943f6e7b4ac192806155e751e391a64490e6af7b5e6ef27479329",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab SQL Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "cwes": [
+        "CWE-78"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "product": "MiCollab",
+      "record_sha256": "59737c3710899b2d0e6192e123197f04f3722de6e1ef1391758c9ec81b489fb1",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "cwes": [
+        "CWE-434"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "product": "MiCollab and MiVoice",
+      "record_sha256": "b2f5d897f073e13d9a5102461faaec3193a667b61da4cf4f1be050258e5a62bc",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "cwes": [
+        "CWE-798"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "product": "MiCollab",
+      "record_sha256": "c58aff468e99b6c97f0c473e4b18b97c78f685189ea1eea029a6c0fcbda334f4",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "cwes": [
+        "CWE-78"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "product": "MiCollab",
+      "record_sha256": "f53dfc986f92ab53a02d9009f31355982f4ab34ea47c8f4404f4250bd2b321db",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-147577",
       "cwes": [
         "CWE-287"
@@ -34783,6 +34888,48 @@
       "truncated_fields": [],
       "vendor_project": "Barracuda Networks",
       "vulnerability_name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-152070",
+      "cwes": [
+        "CWE-863"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://security-advisory.acronis.com/advisories/SEC-12765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "product": "Acronis Backup",
+      "record_sha256": "963255346fcdd59e85dddcd71fa8a0945d47d4d5651b58f41e1243fbd9d4ce23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Acronis",
+      "vulnerability_name": "Acronis Backup Improper Authorization Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-152079",
+      "cwes": [
+        "CWE-78"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "forensic_triage": "No",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://security-advisory.acronis.com/advisories/SEC-12778 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "product": "Acronis Backup",
+      "record_sha256": "9f469965039ba153f1e846d1dcf91eac11162aeb9494ce7bcb01609eed419e92",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Acronis",
+      "vulnerability_name": "Acronis Backup OS Command Injection Vulnerability"
     },
     {
       "cve_id": "CVE-2026-15409",
@@ -34846,6 +34993,69 @@
       "truncated_fields": [],
       "vendor_project": "Drupal",
       "vulnerability_name": "Drupal Core Missing Authorization Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "cwes": [
+        "CWE-1188"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "product": "MiCollab",
+      "record_sha256": "86051e31a9904ee67b3d87a7fdcdf7d5222db20d1f4c730f450d6437c127b506",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "cwes": [
+        "CWE-78"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "product": "MiCollab",
+      "record_sha256": "67aa5728858fe97d8033df14467b1b233ca37f959b14f9546538e07592e4fa88",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "cwes": [
+        "CWE-426"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "product": "MiCollab",
+      "record_sha256": "8dbbb71edd090314b657a886cf50801e8c342cbe62405a3d6470967b166e749e",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Mitel",
+      "vulnerability_name": "Mitel MiCollab Untrusted Search Path Vulnerability"
     },
     {
       "cve_id": "CVE-2026-1603",
@@ -37853,48 +38063,6 @@
       "truncated_fields": [],
       "vendor_project": "Cisco",
       "vulnerability_name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability"
-    },
-    {
-      "cve_id": "CVE-2026-80325",
-      "cwes": [
-        "CWE-732"
-      ],
-      "cwes_incomplete": false,
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "forensic_triage": "Yes",
-      "known_ransomware_campaign_use": "Unknown",
-      "listed": true,
-      "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "product": "PingIDM",
-      "record_sha256": "17abdc8b2460409b0b3b25508f4805e2314b975c2f01bd86e6cc7632400c83c8",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "short_description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "truncated_fields": [],
-      "vendor_project": "Ping Identity",
-      "vulnerability_name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
-    },
-    {
-      "cve_id": "CVE-2026-80326",
-      "cwes": [
-        "CWE-281"
-      ],
-      "cwes_incomplete": false,
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "forensic_triage": "Yes",
-      "known_ransomware_campaign_use": "Unknown",
-      "listed": true,
-      "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "product": "PingIDM",
-      "record_sha256": "7589c8d0560728984cd80a915ad3f14f3b79b358e84cca08f19fd081b484850b",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "short_description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "truncated_fields": [],
-      "vendor_project": "Ping Identity",
-      "vulnerability_name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
     },
     {
       "cve_id": "CVE-2026-8037",
