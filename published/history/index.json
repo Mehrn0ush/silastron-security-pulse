@@ -1,5 +1,5 @@
 {
-  "comparison_snapshot_count": 31,
+  "comparison_snapshot_count": 32,
   "coverage": "complete_for_retained_snapshots",
   "cve_count": 1863,
   "cves": [
@@ -18639,6 +18639,6 @@
   "max_snapshots": 36,
   "note": "History is published-to-published only. Collect-time candidate changes are excluded. Remediation and completeness events are extraction enrichment, not confirmed upstream vulnerability changes. Values absent from earlier snapshots are marked unavailable, not invented. first_observed and events persist in history/ledger after older immutable snapshots are no longer compared. Frontend CVE files keep at most 48 events plus first_observed.",
   "omitted_older_snapshot_count": 0,
-  "retained_snapshot_count": 31,
+  "retained_snapshot_count": 32,
   "schema_version": "1.1.0"
 }
