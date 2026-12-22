@@ -1,31 +1,31 @@
 {
-  "candidate_digest": "6f929adb8a991ebc99fc7e2bdc29ec474f310a25dd73b7703b0f41471373ca37",
-  "candidate_snapshot_id": "20261221T174312Z_0fe520b8ba66",
+  "candidate_digest": "00c3719b8378d26937e7a2f622aa03acd401b013a7c5bc60f9379b8183ad1624",
+  "candidate_snapshot_id": "20261222T154311Z_739777448817",
   "collect_event": "schedule",
-  "collect_run_id": "50858220792",
-  "collection_completed_at": "2026-12-21T17:43:12Z",
+  "collect_run_id": "51096289053",
+  "collection_completed_at": "2026-12-22T15:43:11Z",
   "collection_outcome": "degraded",
-  "collection_started_at": "2026-12-21T17:29:24Z",
-  "content_sha256": "b502dc9aa889438540950abf344a012969ce7213a90d621711d0a2a66e76f3d3",
+  "collection_started_at": "2026-12-22T15:30:19Z",
+  "content_sha256": "92c23659fb8b34fe71130216319d7c57ec456fd6b4a79afc3eea20e3661c5a41",
   "cve": {
-    "content_sha256": "83ce42690b390551bf6bb1bb3b61d1acdf41d096d77500086054e78306cd6a27",
-    "retrieved_at": "2026-12-21T17:29:28Z",
-    "source_updated_at": "2026-12-21T16:58:22.479Z",
+    "content_sha256": "c641ea763c4e8beadd7981a0dcdb2607e78e89d1347e2735e61e16655930feac",
+    "retrieved_at": "2026-12-22T15:30:21Z",
+    "source_updated_at": "2026-12-21T23:01:15.978Z",
     "status": "degraded",
     "validated": false
   },
   "kev": {
-    "content_sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
-    "retrieved_at": "2026-12-21T17:29:26Z",
-    "source_updated_at": "2026-12-18T19:46:51.5617Z",
+    "content_sha256": "b052426556823edd2b3f28d1d782f4a21b983d3db3ad3388b0c2cd6ac69fca93",
+    "retrieved_at": "2026-12-22T15:30:20Z",
+    "source_updated_at": "2026-12-22T15:13:22.7987Z",
     "status": "ok",
     "validated": true
   },
   "kind": "verification_status",
   "note": "KEV was independently validated and a new snapshot was published.",
   "nvd": {
-    "content_sha256": "6348352359f4cd73867a003bad4286e7ff9e40069207a45b1f06c680bdc693c5",
-    "retrieved_at": "2026-12-15T04:23:12Z",
+    "content_sha256": "778a604c97cb27b45149fe7b2d65e94bafbea4a217b4e052de49207ed78a7e5e",
+    "retrieved_at": "2026-12-16T03:26:53Z",
     "source_updated_at": null,
     "status": "ok",
     "validated": false
@@ -36,7 +36,7 @@
     "fetched": 120,
     "ok": 1861,
     "pending_backfill": 901,
-    "processing_ms": 820792,
+    "processing_ms": 767709,
     "rate_limited": 0,
     "records_refreshed": 120,
     "requests_attempted": 120,
@@ -44,13 +44,13 @@
     "unavailable": 0
   },
   "publication_decision": "publish",
-  "publication_reason": "enrichment_update",
+  "publication_reason": "eligible",
   "publication_state": "consistent",
-  "published_generated_at": "2026-12-20T14:14:16Z",
-  "published_snapshot_id": "20261220T141416Z_855065aa22b4",
+  "published_generated_at": "2026-12-21T17:43:12Z",
+  "published_snapshot_id": "20261221T174312Z_0fe520b8ba66",
   "schema_version": "1.0.0",
   "status_only": false,
   "verification_state": "verified",
   "verified": true,
-  "verified_at": "2026-12-21T17:43:12Z"
+  "verified_at": "2026-12-22T15:43:11Z"
 }
