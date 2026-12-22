@@ -1,11 +1,11 @@
 {
-  "candidate_digest": "3739f036ac7d94f2fd809202bdd0cc3149ff3f5d7554046a6bfea38fd18ba913",
-  "collect_run_id": "41493683214",
-  "deployment_run_id": "41495894077",
-  "expected_previous_snapshot_id": "20261030T144825Z_de81c7ade146",
+  "candidate_digest": "00c3719b8378d26937e7a2f622aa03acd401b013a7c5bc60f9379b8183ad1624",
+  "collect_run_id": "51096289053",
+  "deployment_run_id": "51099478585",
+  "expected_previous_snapshot_id": "20261221T174312Z_0fe520b8ba66",
   "note": "Intent is recorded before Pages deploy. A successful deploy-pages job is not proof the public CDN serves this snapshot.",
   "schema_version": "1.0.0",
-  "snapshot_id": "20261102T175627Z_c3499a45d7d4",
+  "snapshot_id": "20261222T154311Z_739777448817",
   "state": "pending_deploy",
-  "updated_at": "2026-11-02T17:57:41Z"
+  "updated_at": "2026-12-22T15:47:00Z"
 }
