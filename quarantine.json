@@ -1,1 +1,1 @@
-{"entries":[{"first_seen":"2026-12-10","reason":"no package ecosystem or name","ref":"MAL-2025-49377"}],"schema_version":"1.0.0"}
+{"entries":[{"first_seen":"2026-12-10","reason":"no package ecosystem or name","ref":"MAL-2025-49377"},{"first_seen":"2026-12-25","reason":"no usable id","ref":"malicious/npm/@tfnb666/taffy-ver/MAL-0000-ghsa-malware-681df8c26861112d.json"}],"schema_version":"1.0.0"}
