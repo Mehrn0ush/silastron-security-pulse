@@ -1,7 +1,7 @@
 {
-  "comparison_snapshot_count": 35,
+  "comparison_snapshot_count": 36,
   "coverage": "complete_for_retained_snapshots",
-  "cve_count": 1865,
+  "cve_count": 1869,
   "cves": [
     {
       "cve_id": "CVE-2002-0367",
@@ -16344,6 +16344,16 @@
       "path": "cves/CVE-2026-125350.json"
     },
     {
+      "cve_id": "CVE-2026-125615",
+      "durable_event_count": 1,
+      "event_count": 1,
+      "first_observed_generated_at": "2026-12-25T15:42:34Z",
+      "first_observed_may_be_incomplete": false,
+      "first_observed_snapshot_id": "20261225T154234Z_afa3269565c1",
+      "kev_date_added": "2026-12-23",
+      "path": "cves/CVE-2026-125615.json"
+    },
+    {
       "cve_id": "CVE-2026-12569",
       "durable_event_count": 15,
       "event_count": 15,
@@ -16435,8 +16445,8 @@
     },
     {
       "cve_id": "CVE-2026-133146",
-      "durable_event_count": 3,
-      "event_count": 3,
+      "durable_event_count": 4,
+      "event_count": 4,
       "first_observed_generated_at": "2026-12-18T14:53:52Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261218T145352Z_37916264df5f",
@@ -16605,8 +16615,8 @@
     },
     {
       "cve_id": "CVE-2026-142748",
-      "durable_event_count": 13,
-      "event_count": 13,
+      "durable_event_count": 15,
+      "event_count": 15,
       "first_observed_generated_at": "2026-12-10T09:12:23Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261210T091223Z_e1a87679a293",
@@ -16622,6 +16632,16 @@
       "first_observed_snapshot_id": "20261210T091223Z_e1a87679a293",
       "kev_date_added": "2026-12-09",
       "path": "cves/CVE-2026-144435.json"
+    },
+    {
+      "cve_id": "CVE-2026-144980",
+      "durable_event_count": 1,
+      "event_count": 1,
+      "first_observed_generated_at": "2026-12-25T15:42:34Z",
+      "first_observed_may_be_incomplete": false,
+      "first_observed_snapshot_id": "20261225T154234Z_afa3269565c1",
+      "kev_date_added": "2026-12-23",
+      "path": "cves/CVE-2026-144980.json"
     },
     {
       "cve_id": "CVE-2026-145459",
@@ -16735,8 +16755,8 @@
     },
     {
       "cve_id": "CVE-2026-152070",
-      "durable_event_count": 2,
-      "event_count": 2,
+      "durable_event_count": 3,
+      "event_count": 3,
       "first_observed_generated_at": "2026-12-19T14:01:27Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261219T140127Z_c10dd4c11e3e",
@@ -16745,8 +16765,8 @@
     },
     {
       "cve_id": "CVE-2026-152079",
-      "durable_event_count": 1,
-      "event_count": 1,
+      "durable_event_count": 2,
+      "event_count": 2,
       "first_observed_generated_at": "2026-12-19T14:01:27Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261219T140127Z_c10dd4c11e3e",
@@ -16812,6 +16832,26 @@
       "first_observed_snapshot_id": "20261219T140127Z_c10dd4c11e3e",
       "kev_date_added": "2026-12-18",
       "path": "cves/CVE-2026-155117.json"
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "durable_event_count": 1,
+      "event_count": 1,
+      "first_observed_generated_at": "2026-12-25T15:42:34Z",
+      "first_observed_may_be_incomplete": false,
+      "first_observed_snapshot_id": "20261225T154234Z_afa3269565c1",
+      "kev_date_added": "2026-12-23",
+      "path": "cves/CVE-2026-156441.json"
+    },
+    {
+      "cve_id": "CVE-2026-156442",
+      "durable_event_count": 1,
+      "event_count": 1,
+      "first_observed_generated_at": "2026-12-25T15:42:34Z",
+      "first_observed_may_be_incomplete": false,
+      "first_observed_snapshot_id": "20261225T154234Z_afa3269565c1",
+      "kev_date_added": "2026-12-23",
+      "path": "cves/CVE-2026-156442.json"
     },
     {
       "cve_id": "CVE-2026-1603",
@@ -17805,8 +17845,8 @@
     },
     {
       "cve_id": "CVE-2026-52910",
-      "durable_event_count": 2,
-      "event_count": 2,
+      "durable_event_count": 4,
+      "event_count": 4,
       "first_observed_generated_at": "2026-12-10T09:12:23Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261210T091223Z_e1a87679a293",
@@ -18659,6 +18699,6 @@
   "max_snapshots": 36,
   "note": "History is published-to-published only. Collect-time candidate changes are excluded. Remediation and completeness events are extraction enrichment, not confirmed upstream vulnerability changes. Values absent from earlier snapshots are marked unavailable, not invented. first_observed and events persist in history/ledger after older immutable snapshots are no longer compared. Frontend CVE files keep at most 48 events plus first_observed.",
   "omitted_older_snapshot_count": 0,
-  "retained_snapshot_count": 35,
+  "retained_snapshot_count": 36,
   "schema_version": "1.1.0"
 }
