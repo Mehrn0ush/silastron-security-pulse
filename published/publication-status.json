@@ -1,16 +1,16 @@
 {
-  "classification": "persistence_succeeded_and_consistent",
-  "collect_run_id": "51368690826",
-  "deployment_run_id": "51372048632",
+  "classification": "intent_recorded_pending_deploy",
+  "collect_run_id": "51806760419",
+  "deployment_run_id": "51808986125",
   "legacy_missing_status": false,
-  "manifest_digest": "24d9cbf1b0ebb0ba8ede49abe578a86b58d813b158b2b639eab5a379a6961cc2",
-  "note": "Persistence succeeded and matches the deployed snapshot. GitHub Pages deploy and pulse-state persist are still not atomic.",
+  "manifest_digest": "e8fe6fe9d8fb7209f4a1b13e342c1340a9941c77e214a610b0ff86761790f202",
+  "note": "Intent recorded before Pages deploy. A successful deploy-pages job is not proof the CDN serves this snapshot.",
   "page_url": null,
-  "persisted_manifest_digest": "24d9cbf1b0ebb0ba8ede49abe578a86b58d813b158b2b639eab5a379a6961cc2",
-  "persisted_snapshot_id": "20261223T154159Z_314eef11bad1",
+  "persisted_manifest_digest": null,
+  "persisted_snapshot_id": null,
   "recovery": null,
   "schema_version": "1.0.0",
-  "snapshot_id": "20261223T154159Z_314eef11bad1",
-  "state": "consistent",
-  "updated_at": "2026-12-23T15:47:37Z"
+  "snapshot_id": "20261225T154234Z_afa3269565c1",
+  "state": "pending_deploy",
+  "updated_at": "2026-12-25T15:45:59Z"
 }
