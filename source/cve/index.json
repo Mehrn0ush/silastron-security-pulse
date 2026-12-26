@@ -1,10 +1,10 @@
 {
-  "delta_fetch_time": "2026-12-25T15:11:44.750Z",
-  "delta_log_bytes": 26858924,
-  "delta_log_etag": "W/\"a2abbe8890ce83f968c22be8263ca776585247ccef4e01f1867a80d45c591e0c\"",
-  "delta_log_sha256": "41ba24460432cff44676c5721df54a0a5b352f1828b899e93fb51bd12b034dde",
+  "delta_fetch_time": "2026-12-26T13:46:39.266Z",
+  "delta_log_bytes": 26485000,
+  "delta_log_etag": "W/\"4964da1d41c69399196114664e5c6f5d20d0eccc4f13d512674feb6baa0a03c8\"",
+  "delta_log_sha256": "5cc411f714553f0b4e8eba8f7200cf9318834109f059160be6759560b74ba14e",
   "delta_log_skipped": false,
-  "delta_sha256": "c7a1ae6cc3ab1c185abd4296022289bf653ebc2175e9832d0372b18ebc6b3d44",
+  "delta_sha256": "50b93a3f3d4cb0407d78b25ef5e6ba42b6e0e0a9ce7c5ffd67fbda3397e9bc84",
   "records": {
     "CVE-2002-0367": {
       "date_updated": "2025-10-22T00:05:57.464Z",
@@ -8561,10 +8561,10 @@
       "status": "ok"
     },
     "CVE-2023-7028": {
-      "date_updated": "2026-08-15T04:10:51.207Z",
-      "etag": "W/\"090300a2fd702ed38c18dbaa24d1a65fc3451dbf8c8608e88c1828b763d75f2a\"",
-      "retrieved_at": "2026-12-25T15:27:20Z",
-      "sha256": "fbadb46aceecaa85f8df184abc18830baadf577a09d20c98a801ae4ca077dfcd",
+      "date_updated": "2026-12-26T04:09:22.878Z",
+      "etag": "W/\"13394a82f5e55c84e2e9157968ce02e932f794513f50b6c98f397b9a600d4672\"",
+      "retrieved_at": "2026-12-26T14:38:14Z",
+      "sha256": "f8d3b27d0f1c3d919d68905ef76e1d2bbb1574fc8651ee4c13602d4897736c92",
       "status": "ok"
     },
     "CVE-2023-7101": {
@@ -13082,6 +13082,6 @@
     "max_products": 200,
     "max_versions_per_product": 200
   },
-  "strategy": "resync",
-  "updated_at": "2026-12-25T15:42:34Z"
+  "strategy": "delta",
+  "updated_at": "2026-12-26T14:51:58Z"
 }
