@@ -1,10 +1,10 @@
 {
   "collector_commit_sha": "b824352c3c09a79297cd86e6f7a63ca4937418ea",
-  "cve_revision": "2026-12-26T13:46:39.266Z",
+  "cve_revision": "2026-12-27T14:47:29.458Z",
   "kev_revision": "2026.12.23",
-  "nvd_revision": "ab8c443d4e8a35c79c5bffb4d81faf67cd25606ee4e25e86e71c1258578accd5",
+  "nvd_revision": "bf479266afdbb97ff1466d1263cef2b3d5ebbbe5f3b87d673cb110aa5292f43f",
   "record_count": 1867,
   "schema_version": "1.0.0",
-  "source_state_revision": "2026.12.23:2026-12-26T13:46:39.266Z:ab8c443d4e8a35c79c5bffb4d81faf67cd25606ee4e25e86e71c1258578accd5",
-  "updated_at": "2026-12-26T14:51:58Z"
+  "source_state_revision": "2026.12.23:2026-12-27T14:47:29.458Z:bf479266afdbb97ff1466d1263cef2b3d5ebbbe5f3b87d673cb110aa5292f43f",
+  "updated_at": "2026-12-27T15:12:58Z"
 }
