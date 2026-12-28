@@ -1,22 +1,22 @@
 {
-  "candidate_digest": "21d82d48adacfc62e8fbf069ce5c189939da4b1700d66d0fd5ce69c25b2d0b59",
-  "candidate_snapshot_id": "20261227T151258Z_b74d950b2910",
+  "candidate_digest": "45ac9fd2989138e1843b4ab2b5f772ef509d969bb9a380a43450019a7a9a4fde",
+  "candidate_snapshot_id": "20261228T184147Z_163ea1b49bf6",
   "collect_event": "schedule",
-  "collect_run_id": "52126589501",
-  "collection_completed_at": "2026-12-27T15:12:58Z",
+  "collect_run_id": "52357866368",
+  "collection_completed_at": "2026-12-28T18:41:47Z",
   "collection_outcome": "degraded",
-  "collection_started_at": "2026-12-27T14:59:56Z",
-  "content_sha256": "bc0491492e14b3a7132e33e9321c48deb8a4da57f01acd3631b2afba3c9037f2",
+  "collection_started_at": "2026-12-28T18:26:49Z",
+  "content_sha256": "1b5e3bb89fa5cd1e9814e451cd56c624913bdd7f2bb59345aee29375d1245096",
   "cve": {
-    "content_sha256": "e6b3a8489b6131bd485e2ed582349c0d7341e5b162512db28105ddf4da955bb3",
-    "retrieved_at": "2026-12-27T14:59:59Z",
-    "source_updated_at": "2026-12-27T04:08:10.107Z",
+    "content_sha256": "6afc8d6905408069efd2cb425062a99c99995a4d4ca7c247bac0cc58c85a5407",
+    "retrieved_at": "2026-12-28T18:26:53Z",
+    "source_updated_at": "2026-12-28T16:18:02.557Z",
     "status": "degraded",
     "validated": false
   },
   "kev": {
     "content_sha256": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
-    "retrieved_at": "2026-12-27T14:59:58Z",
+    "retrieved_at": "2026-12-28T18:26:51Z",
     "source_updated_at": "2026-12-23T17:48:01.4745Z",
     "status": "ok",
     "validated": true
@@ -25,7 +25,7 @@
   "note": "KEV was independently validated and a new snapshot was published.",
   "nvd": {
     "content_sha256": "bf479266afdbb97ff1466d1263cef2b3d5ebbbe5f3b87d673cb110aa5292f43f",
-    "retrieved_at": "2026-12-25T15:38:08Z",
+    "retrieved_at": "2026-12-27T15:05:37Z",
     "source_updated_at": null,
     "status": "ok",
     "validated": false
@@ -36,7 +36,7 @@
     "fetched": 120,
     "ok": 1867,
     "pending_backfill": 1147,
-    "processing_ms": 776027,
+    "processing_ms": 889361,
     "rate_limited": 0,
     "records_refreshed": 120,
     "requests_attempted": 120,
@@ -46,11 +46,11 @@
   "publication_decision": "publish",
   "publication_reason": "enrichment_update",
   "publication_state": "consistent",
-  "published_generated_at": "2026-12-26T14:51:58Z",
-  "published_snapshot_id": "20261226T145158Z_a356758ad736",
+  "published_generated_at": "2026-12-27T15:12:58Z",
+  "published_snapshot_id": "20261227T151258Z_b74d950b2910",
   "schema_version": "1.0.0",
   "status_only": false,
   "verification_state": "verified",
   "verified": true,
-  "verified_at": "2026-12-27T15:12:58Z"
+  "verified_at": "2026-12-28T18:41:47Z"
 }
