@@ -1,17 +1,17 @@
 {
   "meta": {
-    "content_sha256": "064544b5096a35db842b66a90c38cd6f38388380507640fc98fefe19a4fe7ab2",
+    "content_sha256": "170adaf75666c6544ed07d34c2332c1d440c660fd5c02048f319a155f35821bc",
     "error": null,
     "id": "cisa-kev",
     "license": "CC0-1.0",
     "name": "CISA Known Exploited Vulnerabilities Catalog",
     "notes": "The CISA Known Exploited Vulnerabilities catalog is dedicated to the public domain under CC0 1.0. Use does not authorize use of the CISA logo or DHS seal and is not an endorsement by CISA or DHS. See https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
     "parser_version": "1.0.0",
-    "retrieved_at": "2026-12-29T16:10:06Z",
+    "retrieved_at": "2026-12-30T15:43:57Z",
     "schema_version": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities_schema.json",
-    "source_published_at": "2026-12-28T18:50:03.3861Z",
-    "source_revision": "2026.12.28",
-    "source_updated_at": "2026-12-28T18:50:03.3861Z",
+    "source_published_at": "2026-12-29T17:48:43.0698Z",
+    "source_revision": "2026.12.29",
+    "source_updated_at": "2026-12-29T17:48:43.0698Z",
     "status": "ok",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
@@ -12596,6 +12596,27 @@
       "truncated_fields": [],
       "vendor_project": "Sophos",
       "vulnerability_name": "Sophos XG Firewall Buffer Overflow Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2020-15175",
+      "cwes": [
+        "CWE-552"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "product": "GLPI",
+      "record_sha256": "4510ba8081c04c0f0744b3be7e194fd5b099752d0b74c97f4a2f451f4152f4ec",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "GLPI Project / Teclib",
+      "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
     },
     {
       "cve_id": "CVE-2020-15415",
@@ -34973,6 +34994,27 @@
       "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
     },
     {
+      "cve_id": "CVE-2026-149358",
+      "cwes": [
+        "CWE-1391"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "product": "boss Supervisors",
+      "record_sha256": "22c7e3355b968ecbe130accb380c46fd3bade7ea992d73b30fb25cdbb062a50d",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "CAREL",
+      "vulnerability_name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+    },
+    {
       "cve_id": "CVE-2026-151754",
       "cwes": [
         "CWE-306",
@@ -35267,6 +35309,28 @@
       "truncated_fields": [],
       "vendor_project": "Ivanti",
       "vulnerability_name": "Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "cwes": [
+        "CWE-73",
+        "CWE-94"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "product": "Nu.Validator",
+      "record_sha256": "e994746669e6936ebac9aebe3a314cc68e72bb0a1bb029876d8d03cf9b405252",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "Validator",
+      "vulnerability_name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
     },
     {
       "cve_id": "CVE-2026-16232",
@@ -37309,6 +37373,28 @@
       "truncated_fields": [],
       "vendor_project": "Check Point",
       "vulnerability_name": "Check Point Security Gateway Improper Authentication Vulnerability"
+    },
+    {
+      "cve_id": "CVE-2026-52728",
+      "cwes": [
+        "CWE-78",
+        "CWE-94"
+      ],
+      "cwes_incomplete": false,
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "forensic_triage": "Yes",
+      "known_ransomware_campaign_use": "Unknown",
+      "listed": true,
+      "notes": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "product": "GenericObject",
+      "record_sha256": "365bd1c3e4e8f05036ef399f99bed72246d0c44b2558d77fc9086d6d6ef05183",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "short_description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truncated_fields": [],
+      "vendor_project": "pluginsGLPI",
+      "vulnerability_name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
     },
     {
       "cve_id": "CVE-2026-5281",
