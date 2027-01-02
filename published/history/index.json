@@ -16425,8 +16425,8 @@
     },
     {
       "cve_id": "CVE-2026-131524",
-      "durable_event_count": 2,
-      "event_count": 2,
+      "durable_event_count": 4,
+      "event_count": 4,
       "first_observed_generated_at": "2026-12-16T18:52:40Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261216T185240Z_7dd5db7ca686",
@@ -16655,8 +16655,8 @@
     },
     {
       "cve_id": "CVE-2026-142383",
-      "durable_event_count": 5,
-      "event_count": 5,
+      "durable_event_count": 7,
+      "event_count": 7,
       "first_observed_generated_at": "2026-12-16T18:52:40Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261216T185240Z_7dd5db7ca686",
@@ -16715,8 +16715,8 @@
     },
     {
       "cve_id": "CVE-2026-145705",
-      "durable_event_count": 9,
-      "event_count": 9,
+      "durable_event_count": 11,
+      "event_count": 11,
       "first_observed_generated_at": "2026-12-17T15:08:47Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261217T150847Z_22d58dd55ee1",
@@ -18115,8 +18115,8 @@
     },
     {
       "cve_id": "CVE-2026-58073",
-      "durable_event_count": 3,
-      "event_count": 3,
+      "durable_event_count": 6,
+      "event_count": 6,
       "first_observed_generated_at": "2026-12-16T18:52:40Z",
       "first_observed_may_be_incomplete": false,
       "first_observed_snapshot_id": "20261216T185240Z_7dd5db7ca686",
@@ -18858,7 +18858,7 @@
   "max_frontend_events_per_cve": 48,
   "max_snapshots": 36,
   "note": "History is published-to-published only. Collect-time candidate changes are excluded. Remediation and completeness events are extraction enrichment, not confirmed upstream vulnerability changes. Values absent from earlier snapshots are marked unavailable, not invented. first_observed and events persist in history/ledger after older immutable snapshots are no longer compared. Frontend CVE files keep at most 48 events plus first_observed.",
-  "omitted_older_snapshot_count": 6,
-  "retained_snapshot_count": 42,
+  "omitted_older_snapshot_count": 7,
+  "retained_snapshot_count": 43,
   "schema_version": "1.1.0"
 }
